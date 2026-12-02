@@ -6,5 +6,5 @@
 *.png binary
 *.pdf binary
 # These self-contained viewers are checksummed as delivered.
-**/assembly_instructions.html -text
-docs/*/index.html -text
+**/assembly_instructions.html binary
+docs/*/index.html binary

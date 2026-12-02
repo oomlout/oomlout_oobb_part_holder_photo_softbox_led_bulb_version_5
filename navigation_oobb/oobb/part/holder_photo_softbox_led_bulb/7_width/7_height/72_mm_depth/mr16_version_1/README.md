@@ -14,22 +14,22 @@ This is an entirely AI-generated coding project. The source code is largely unre
 
 Full OOMP ID `oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1`
 
-[Part folder](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/) · [Taxonomy leaf](./) · [Complete metadata](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/working.yaml)
+[Part folder](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/) Â· [Taxonomy leaf](./) Â· [Complete metadata](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/working.yaml)
 
 | Feature | Dimension |
 | --- | --- |
-| Flange | 7 × 7 OOBB on 15 mm centres (104 × 104 mm) |
-| Light opening | 74 × 74 mm |
+| Flange | 7 Ã— 7 OOBB on 15 mm centres (104 Ã— 104 mm) |
+| Light opening | 74 Ã— 74 mm |
 | Overall depth / diffuser | 72 mm / 0.5 mm |
-| Bulb groove | Ø51 mm pocket, Ø47 mm shoulders, 2 mm bulb lip |
+| Bulb groove | Ã˜51 mm pocket, Ã˜47 mm shoulders, 2 mm bulb lip |
 | Clamp tabs | 3 mm thick at the screw seats |
-| Clamp attachment | Two shared M3 × 16 mm countersunk screws through the bulb-end rail holes |
+| Clamp attachment | Two shared M3 Ã— 16 mm countersunk screws through the bulb-end rail holes |
 | Jaw print orientation | Place the flat bulb-end face on the bed with the tabs pointing up. |
 | Bulb groove allowance / nominal jaw split | 0.2 mm axially / 0 mm |
 
 [![Sections through the bulb seat and shared joining screw](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/thumbnails/clamp_section.png)](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/renders/clamp_section.png)
 
-[Assembly contact sheet](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/renders/assembly_contact_sheet.png) · [Parts and fit contact sheet](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/renders/parts_contact_sheet.png) · [Individual renders](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/renders/)
+[Assembly contact sheet](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/renders/assembly_contact_sheet.png) Â· [Parts and fit contact sheet](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/renders/parts_contact_sheet.png) Â· [Individual renders](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/renders/)
 
 <details><summary>Full part metadata</summary>
 
@@ -275,21 +275,33 @@ Quantities are for one complete softbox.
 | --- | ---: | --- |
 | Left horn half | 1 | [horn_left.stl](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/horn_left.stl) |
 | Right horn half | 1 | [horn_right.stl](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/horn_right.stl) |
-| Clamp jaw | 2 | [clamp_left.stl](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/clamp_left.stl) · [clamp_right.stl](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/clamp_right.stl) |
+| Clamp jaw | 2 | [clamp_left.stl](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/clamp_left.stl) Â· [clamp_right.stl](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/clamp_right.stl) |
 | Diffuser sheet | 1 | [diffuser.stl](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/diffuser.stl) |
-| M3 × 16 countersunk screw | 4 | [OOMP record](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length) · 5j422 |
-| M3 × 8 countersunk screw | 4 | [OOMP record](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length) · 93f5s |
-| M3 hex nut | 8 | [OOMP record](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3) · 3vb5b |
-| M3 flat washer | 4 | [OOMP record](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_washer_m3) · 4ggc6 |
+| M3 × 16 countersunk screw | 4 | [OOMP record](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length) Â· 5j422 |
+| M3 × 8 countersunk screw | 4 | [OOMP record](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length) Â· 93f5s |
+| M3 hex nut | 8 | [OOMP record](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3) Â· 3vb5b |
+| M3 flat washer | 4 | [OOMP record](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_washer_m3) Â· 4ggc6 |
 | MR16 LED bulb | 1 | Supply a bulb matching the rim dimensions above. |
 
-[Combined print STL](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/3dpr.stl) · [OpenSCAD](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/3dpr.scad) · [Assembled CAD](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly.scad) · [Kit 3MF](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/working.3mf)
+[Combined print STL](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/3dpr.stl) Â· [OpenSCAD](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/3dpr.scad) Â· [Assembled CAD](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly.scad) Â· [Kit 3MF](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/working.3mf)
 
-[Design printer project](../../../../../../../../output/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_main/working.3mf) · [Plate settings and slice report](../../../../../../../../output/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_main/plates.yaml) · [Parts CSV](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/parts.csv)
+[Design printer project](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/working.3mf) Â· [Plate settings and slice report](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/plates.yaml) Â· [Parts CSV](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/parts.csv)
+
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | MR16 7x7 softbox | 5 | Print the horns flange-down, the jaws on their flat bulb-end faces and the sheet flat. Load translucent PLA in slot 3. |
+
+[Plate details (YAML)](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/plates.yaml)
 
 ## Assembly
 
-[Open the assembly guide](https://oomlout.github.io/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/) · [Download PDF](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/assembly_instructions.pdf?raw=1) · [Download offline HTML](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/assembly_instructions.html?raw=1)
+[Open the assembly guide](https://oomlout.github.io/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/) Â· [Download PDF](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/assembly_instructions.pdf?raw=1) Â· [Download offline HTML](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/assembly_instructions.html?raw=1)
 
 The seam screws seat in countersinks. Each opposite tab or rail has a shallow hex pocket that holds its nut while you tighten the screw. The diffuser screws seat in the horn flange and the washers spread the load on the sheet.
 

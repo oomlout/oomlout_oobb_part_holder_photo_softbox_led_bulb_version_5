@@ -17,13 +17,13 @@ Populate writes the active specifications under `parts_source/`. The OOMP stage 
 
 ## Printer projects
 
-The P1S project has separate editable objects for the two horn halves, two identical jaws with flat bulb-end faces and translucent diffuser. Use black for the jaws, teal for the horn and translucent filament for the diffuser. Slicing is automatic during make-all when Bambu Studio is available. Set `BAMBU_STUDIO_EXE` if it is installed outside the default Windows location or PATH. Running `python working_3mf.py --slice` explicitly rebuilds and verifies the combined and per-design files. Their neighbouring `plates.yaml` files record archive hashes, source mesh hashes, selected filaments, object counts, G-code sizes and slicer warnings.
+The P1S project has separate editable objects for the two horn halves, two identical jaws with flat bulb-end faces and translucent diffuser. Use black for the jaws, teal for the horn and translucent filament for the diffuser. Slicing is automatic during make-all when Bambu Studio is available. Set `BAMBU_STUDIO_EXE` if it is installed outside the default Windows location or PATH. Running `python working_3mf.py --slice` explicitly rebuilds and verifies the combined and per-design files. The combined files live in `output/main/`; each design has its own files in `parts/<part-id>/`. Their neighbouring `plates.yaml` files record archive hashes, source mesh hashes, selected filaments, object counts, G-code sizes and slicer warnings.
 
 ## Book, images and hosting
 
 Run `python working_renders.py` to rebuild the studio images. Run `python working_assembly.py` for the A4 PDF, offline reader, page and panel PNGs, CSV inventory, editable Blender scene and validation report. Run `python working_readmes.py` to refresh the section drawing, thumbnails, Markdown, taxonomy and hosted copies after those files exist. The page and panel layout and logo come from the [OOBB publishing workflow](https://github.com/oomlout/oomlout_oobb_version_5/tree/main/presentation). Hardware counts include the face fasteners and clamp screws. The part README and page 2 of the guide link directly to the four verified GitHub catalogue records.
 
-GitHub Pages serves `docs/` from `main`. Each guide embeds its pages and link targets, opens at steps 1–4, and works offline after download. The MakerWorld data under `output/project_summary/` is a local listing draft.
+GitHub Pages serves `docs/` from `main`. Each guide embeds its pages and link targets, opens at steps 1â€“4, and works offline after download. The older MakerWorld data under `output/project_summary/` is retained as a reference.
 
 AI-generated CAD images and instructions. Errors possible. The print files and virtual fits were checked digitally. Physical assembly, light diffusion and operating temperatures have yet to be tested.
 

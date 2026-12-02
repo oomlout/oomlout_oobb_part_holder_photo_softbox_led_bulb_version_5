@@ -2,7 +2,6 @@
 import argparse
 import json
 from pathlib import Path
-import shutil
 import sys
 from zipfile import ZipFile
 
@@ -61,15 +60,6 @@ def main(**kwargs):
                                      template=template, full_catalogue=not selected)
     if slice_profiles:
         slice_print_projects(indexes)
-    for index in indexes:
-        if index.parent.name.endswith("_main"):
-            part_id = index.parent.name.removesuffix("_main")
-            shutil.copyfile(index.parent/"working.3mf", ROOT/"parts"/part_id/"working.3mf")
-    if not selected:
-        summary = ROOT/"output/project_summary"
-        summary.mkdir(exist_ok=True)
-        for filename in ("working.3mf", "plates.yaml"):
-            shutil.copyfile(ROOT/"output/main"/filename, summary/filename)
 
 
 if __name__ == "__main__":

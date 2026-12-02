@@ -281,7 +281,7 @@ def make_scad_generic(part):
         part_new["kwargs"] = kwargs_new
         import os
         cwd = os.getcwd()
-        part_new["project_name"] = Path(cwd).name
+        part_new["project_name"] = part.get("project_name", Path(cwd).name)
         part_new["id_oobb"] = thing["id"]
         #part_new["thing"] = thing
         part_new.pop("thing", "")
@@ -296,7 +296,7 @@ def make_scad_generic(part):
         part_new["kwargs"] = kwargs_new
         import os
         cwd = os.getcwd()
-        part_new["project_name"] = Path(cwd).name
+        part_new["project_name"] = part.get("project_name", Path(cwd).name)
         part_new["id_oobb"] = thing["id"]
         part_new["thing"] = thing
         yaml.safe_dump(part_new, file)

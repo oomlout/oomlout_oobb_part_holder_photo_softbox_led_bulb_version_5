@@ -60,7 +60,7 @@ def part_readme(**kwargs):
         if item.get("files"):
             source = " · ".join(f"[{name}.stl]({link(folder/(name+'.stl'))})" for name in item["files"])
         elif item.get("catalogue"):
-            source = f"[OOMP record]({item['identity_source']}) · [{item['md5_6_alpha']}]({item['short_url']})"
+            source = f"[OOMP record]({item['identity_source']}) · {item['md5_6_alpha']}"
         else:
             source = "Supply a bulb matching the rim dimensions above."
         lines.append(f'| {item["name"]} | {item["quantity"]} | {source} |')

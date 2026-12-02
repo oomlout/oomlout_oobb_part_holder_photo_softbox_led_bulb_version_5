@@ -86,12 +86,17 @@ def build(**kwargs):
     style = dict(page_mm=[297,210], columns=2, rows=2, margin_mm=6, gutter_mm=4, border="000000",
                  border_radius_mm=3, border_width_pt=3, component_border_width_pt=1.1, thumbnail_height_mm=8.5,
                  quantity_shift_mm=1, font_body_pt=7, font_code_pt=6.4, font_url_prefix_pt=4.8, quantity_pt=5.8)
+    catalogue_links = [
+        f'<a href="{item["identity_source"]}"><u>{item["name"]}</u></a>'
+        for item in inventory.values() if item.get("catalogue")
+    ]
     book = dict(cover_title=recipe["title"], cover_subtitle=f'{part["width"]} × {part["height"]} OOBB grid / {part["depth"]} mm deep',
                 project_name=REPO, project_url=GITHUB, logo_svg="source_file/assembly/oomlout-LOGO-unshaded-vector.svg",
                 logo_symbol_subpaths=3, details_title="Print and assembly",
                 details=["Print the horn halves flange-down, the two jaws on edge and the translucent sheet flat.",
                          *[step["action"] for step in steps],
                          "The bulb illustration shows its measured rim. Physical print, fit and thermal performance remain untested.",
+                         "Hardware catalogue records: " + " · ".join(catalogue_links),
                          "AI-generated CAD images and instructions. Errors possible."],
                 summary_title="Printed pieces", hardware_title="Bulb and hardware", summary_view="book_cover",
                 signature_pages=4, summary_step=True, viewer_layout="a4-landscape-four-step")

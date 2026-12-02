@@ -273,10 +273,10 @@ Quantities are for one complete softbox.
 | Right horn half | 1 | [horn_right.stl](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/horn_right.stl) |
 | Clamp jaw | 2 | [clamp_left.stl](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/clamp_left.stl) · [clamp_right.stl](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/clamp_right.stl) |
 | Diffuser sheet | 1 | [diffuser.stl](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/diffuser.stl) |
-| M3 × 16 socket screw | 6 | [OOMP record](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_16_mm_length) · [9c4u5](https://oom.lt/a/9c4u5) |
-| M3 × 8 socket screw | 4 | [OOMP record](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_8_mm_length) · [6kasl](https://oom.lt/a/6kasl) |
-| M3 hex nut | 10 | [OOMP record](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3) · [3vb5b](https://oom.lt/a/3vb5b) |
-| M3 flat washer | 4 | [OOMP record](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_washer_m3) · [4ggc6](https://oom.lt/a/4ggc6) |
+| M3 × 16 socket screw | 6 | [OOMP record](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_16_mm_length) · 9c4u5 |
+| M3 × 8 socket screw | 4 | [OOMP record](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_8_mm_length) · 6kasl |
+| M3 hex nut | 10 | [OOMP record](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3) · 3vb5b |
+| M3 flat washer | 4 | [OOMP record](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_washer_m3) · 4ggc6 |
 | MR16 LED bulb | 1 | Supply a bulb matching the rim dimensions above. |
 
 [Combined print STL](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/3dpr.stl) · [OpenSCAD](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/3dpr.scad) · [Assembled CAD](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly.scad) · [Kit 3MF](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/working.3mf)

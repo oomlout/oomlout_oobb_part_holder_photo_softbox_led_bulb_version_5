@@ -1,0 +1,5473 @@
+bulb_type: mr16_version_1
+clamp_diameter: 47
+clearance_diameter: 51
+depth: 72
+directory: parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
+height: 7
+horn_ring_depth: 2.4
+horn_ring_projection: 1.8
+id: oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
+id_oobb: oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
+jaw_gap: 0.3
+kwargs:
+  bulb_type: mr16_version_1
+  clamp_diameter: 47
+  clearance_diameter: 51
+  depth: 72
+  filter: ''
+  height: 7
+  horn_ring_depth: 2.4
+  horn_ring_projection: 1.8
+  jaw_gap: 0.3
+  lip_axial_play: 0.2
+  lip_depth: 2
+  modes:
+  - 3dpr
+  navigation: true
+  oomp_mode: project
+  oomp_run: true
+  overwrite: true
+  ring_axial_play: 0.4
+  ring_radial_play: 0.25
+  sheet_thickness: 0.5
+  studio_renders: true
+  taxonomy_1: oobb
+  taxonomy_2: part
+  taxonomy_3: holder_photo_softbox_led_bulb
+  taxonomy_4: 7_width
+  taxonomy_5: 7_height
+  taxonomy_6: 72_mm_depth
+  taxonomy_7: mr16_version_1
+  typ: all
+  width: 7
+link_github: https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
+lip_axial_play: 0.2
+lip_depth: 2
+md5: ae84ef3f528d46341525a0f9bf4d80e8
+md5_6_alpha: 6t52n
+name: MR16 LED bulb softbox
+oobb_details:
+  bulb_type: mr16_version_1
+  clamp_diameter: 47
+  clearance_diameter: 51
+  depth: 72
+  height: 7
+  horn_ring_depth: 2.4
+  horn_ring_projection: 1.8
+  jaw_gap: 0.3
+  lip_axial_play: 0.2
+  lip_depth: 2
+  oobb_type: softbox
+  ring_axial_play: 0.4
+  ring_radial_play: 0.25
+  run_scad: true
+  run_solidcraft: false
+  sheet_thickness: 0.5
+  taxonomy_1: oobb
+  taxonomy_2: part
+  taxonomy_3: holder_photo_softbox_led_bulb
+  taxonomy_4: 7_width
+  taxonomy_5: 7_height
+  taxonomy_6: 72_mm_depth
+  taxonomy_7: mr16_version_1
+  width: 7
+oobb_name: softbox
+oobb_type: softbox
+project_name: oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5
+publication:
+  credit: "The split bulb clamp and bolt-on diffuser follow Martin McDoozle\u2019\
+    s design brief."
+  description: A printable photographic softbox that clamps onto the lip of an MR16
+    LED bulb and carries a bolt-on translucent diffuser.
+  inventory:
+  - files:
+    - horn_left
+    key: horn_left
+    name: Left horn half
+    quantity: 1
+  - files:
+    - horn_right
+    key: horn_right
+    name: Right horn half
+    quantity: 1
+  - files:
+    - clamp_left
+    - clamp_right
+    key: jaw
+    name: Clamp jaw
+    quantity: 2
+  - files:
+    - diffuser
+    key: diffuser
+    name: Diffuser sheet
+    quantity: 1
+  - catalogue: oomp_hardware_screw_version_5
+    id: hardware_screw_socket_cap_hex_head_black_m3_diameter_16_mm_length
+    key: screw16
+    name: "M3 \xD7 16 socket screw"
+    quantity: 6
+  - catalogue: oomp_hardware_screw_version_5
+    id: hardware_screw_socket_cap_hex_head_black_m3_diameter_8_mm_length
+    key: screw8
+    name: "M3 \xD7 8 socket screw"
+    quantity: 4
+  - catalogue: oomlout_oomp_version_1_messy
+    id: hardware_nut_m3
+    key: nut
+    name: M3 hex nut
+    quantity: 10
+  - catalogue: oomlout_oomp_version_1_messy
+    id: hardware_washer_m3
+    key: washer
+    name: M3 flat washer
+    quantity: 4
+  - catalogue: null
+    id: light_bulb_led_mr16_version_1
+    key: bulb
+    name: MR16 LED bulb
+    quantity: 1
+  steps:
+  - action: "Align the two halves of the trumpet. Fit four M3 \xD7 16 mm screws and\
+      \ four nuts through its two seam rails. Their top edges form one circular retaining\
+      \ ring."
+    add:
+    - horn_left
+    - horn_right
+    - horn_bolts
+    lift:
+      horn_right:
+      - 7
+      - 0
+      - 0
+    loose_parts:
+      horn_left: 1
+      horn_right: 1
+      nut: 4
+      screw16: 4
+    title: Join the horn
+    travel: 8
+  - action: Hold the bulb on the horn axis with its light-emitting face toward the
+      diffuser. Bring the bulb rim close to the horn ring, leaving space for the centre
+      rib of the clamp.
+    add:
+    - bulb
+    lift:
+      bulb:
+      - 0
+      - 0
+      - 7
+    loose_parts:
+      bulb: 1
+    title: Line up the rims
+  - action: "Bring one jaw in from each side. Seat the bulb lip in the smaller groove\
+      \ and the horn ring in the larger groove. Close the jaws evenly with two M3\
+      \ \xD7 16 mm screws and two nuts."
+    add:
+    - clamp_left
+    - clamp_right
+    - jaw_bolts
+    lift:
+      clamp_left:
+      - -10
+      - 0
+      - 0
+      clamp_right:
+      - 10
+      - 0
+      - 0
+    loose_parts:
+      jaw: 2
+      nut: 2
+      screw16: 2
+    title: Close the two-groove clamp
+    travel: 14
+  - action: "Lay the sheet on the flange. Use the four M3 half-pitch stations nearest\
+      \ the corners. Fit M3 \xD7 8 mm screws with washers against the sheet and nuts\
+      \ behind the flange."
+    add:
+    - diffuser
+    - face_bolts
+    eye:
+    - 0.75
+    - 1.4
+    - 0.9
+    lift:
+      diffuser:
+      - 0
+      - 0
+      - -6
+    loose_parts:
+      diffuser: 1
+      nut: 4
+      screw8: 4
+      washer: 4
+    pose: 125
+    title: Bolt on the diffuser
+    travel: 9
+  title: MR16 LED bulb softbox
+ring_axial_play: 0.4
+ring_radial_play: 0.25
+sheet_thickness: 0.5
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: holder_photo_softbox_led_bulb
+taxonomy_4: 7_width
+taxonomy_5: 7_height
+taxonomy_6: 72_mm_depth
+taxonomy_7: mr16_version_1
+taxonomy_8: ''
+taxonomy_9: ''
+thing:
+  assembly:
+  - objects: &id013
+    - objects: &id001
+      - h: 2.4
+        pos:
+        - 0
+        - 0
+        - 7.000000000000001
+        r: 29.7
+        shape: cylinder
+        type: positive
+      - h: 6.8994949366116645
+        pos:
+        - 0
+        - 0
+        - 7.000000000000001
+        r: 27.9
+        shape: cylinder
+        type: positive
+      - objects:
+        - pos:
+          - -6
+          - -35.9
+          - 12.200000000000001
+          shape: cube
+          size:
+          - 12
+          - 10.4
+          - 0.05
+          type: positive
+        - pos:
+          - -6
+          - -35.9
+          - 13.849494936611665
+          shape: cube
+          size:
+          - 12
+          - 10.4
+          - 0.05
+          type: positive
+        type: hull
+      - objects:
+        - pos:
+          - -6
+          - -35.9
+          - 13.899494936611665
+          shape: cube
+          size:
+          - 12
+          - 10.4
+          - 0.05
+          type: positive
+        - pos:
+          - -6
+          - -44.44077828927736
+          - 54.45
+          shape: cube
+          size:
+          - 12
+          - 10.4
+          - 0.05
+          type: positive
+        type: hull
+      - objects:
+        - pos:
+          - -6
+          - -44.451309327393815
+          - 54.5
+          shape: cube
+          size:
+          - 12
+          - 10.4
+          - 0.05
+          type: positive
+        - pos:
+          - -6
+          - -38.12574438790947
+          - 62.45
+          shape: cube
+          size:
+          - 12
+          - 2.4
+          - 0.05
+          type: positive
+        type: hull
+      - objects:
+        - pos:
+          - -6
+          - 25.5
+          - 12.200000000000001
+          shape: cube
+          size:
+          - 12
+          - 10.4
+          - 0.05
+          type: positive
+        - pos:
+          - -6
+          - 25.5
+          - 13.849494936611665
+          shape: cube
+          size:
+          - 12
+          - 10.4
+          - 0.05
+          type: positive
+        type: hull
+      - objects:
+        - pos:
+          - -6
+          - 25.5
+          - 13.899494936611665
+          shape: cube
+          size:
+          - 12
+          - 10.4
+          - 0.05
+          type: positive
+        - pos:
+          - -6
+          - 34.04077828927736
+          - 54.45
+          shape: cube
+          size:
+          - 12
+          - 10.4
+          - 0.05
+          type: positive
+        type: hull
+      - objects:
+        - pos:
+          - -6
+          - 34.05130932739382
+          - 54.5
+          shape: cube
+          size:
+          - 12
+          - 10.4
+          - 0.05
+          type: positive
+        - pos:
+          - -6
+          - 35.72574438790947
+          - 62.45
+          shape: cube
+          size:
+          - 12
+          - 2.4
+          - 0.05
+          type: positive
+        type: hull
+      - h: 12.1
+        pos:
+        - -6.05
+        - -32.384534130192606
+        - 16.200000000000003
+        r: 1.7
+        rot:
+        - 0
+        - 90
+        - 0
+        shape: cylinder
+        type: negative
+      - h: 12.1
+        pos:
+        - -6.05
+        - 32.384534130192606
+        - 16.200000000000003
+        r: 1.7
+        rot:
+        - 0
+        - 90
+        - 0
+        shape: cylinder
+        type: negative
+      - h: 12.1
+        pos:
+        - -6.05
+        - -39.60882627807776
+        - 50.5
+        r: 1.7
+        rot:
+        - 0
+        - 90
+        - 0
+        shape: cylinder
+        type: negative
+      - h: 12.1
+        pos:
+        - -6.05
+        - 39.60882627807776
+        - 50.5
+        r: 1.7
+        rot:
+        - 0
+        - 90
+        - 0
+        shape: cylinder
+        type: negative
+      - objects:
+        - h: 0.05
+          pos:
+          - 0
+          - 0
+          - 13.849494936611665
+          r: 27.9
+          shape: cylinder
+          type: positive
+        - pos:
+          - 0
+          - 0
+          - 68.5
+          r: 5.4
+          shape: rounded_rectangle
+          size:
+          - 78.8
+          - 78.8
+          - 0.05
+          type: positive
+        type: hull
+        typetype: positive
+      - objects:
+        - - depth: 3
+            height: 7
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 7
+            shape: rounded_rectangle
+            size:
+            - 104
+            - 104
+            - 3
+            type: positive
+            width: 7
+        - - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -45.0
+              - -45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -45.0
+              - -45.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -45.0
+              - -45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -45.0
+              - -30.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -45.0
+              - -30.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -45.0
+              - -30.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -45.0
+              - -15.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -45.0
+              - -15.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -45.0
+              - -15.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -45.0
+              - 0.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -45.0
+              - 0.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -45.0
+              - 0.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -45.0
+              - 15.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -45.0
+              - 15.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -45.0
+              - 15.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -45.0
+              - 30.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -45.0
+              - 30.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -45.0
+              - 30.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -45.0
+              - 45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -45.0
+              - 45.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -45.0
+              - 45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -30.0
+              - -45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -30.0
+              - -45.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -30.0
+              - -45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -30.0
+              - 45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -30.0
+              - 45.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -30.0
+              - 45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -15.0
+              - -45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -15.0
+              - -45.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -15.0
+              - -45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -15.0
+              - 45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -15.0
+              - 45.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -15.0
+              - 45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 0.0
+              - -45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 0.0
+              - -45.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 0.0
+              - -45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 0.0
+              - 45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 0.0
+              - 45.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 0.0
+              - 45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 15.0
+              - -45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 15.0
+              - -45.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 15.0
+              - -45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 15.0
+              - 45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 15.0
+              - 45.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 15.0
+              - 45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 30.0
+              - -45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 30.0
+              - -45.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 30.0
+              - -45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 30.0
+              - 45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 30.0
+              - 45.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 30.0
+              - 45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 45.0
+              - -45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 45.0
+              - -45.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 45.0
+              - -45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 45.0
+              - -30.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 45.0
+              - -30.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 45.0
+              - -30.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 45.0
+              - -15.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 45.0
+              - -15.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 45.0
+              - -15.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 45.0
+              - 0.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 45.0
+              - 0.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 45.0
+              - 0.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 45.0
+              - 15.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 45.0
+              - 15.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 45.0
+              - 15.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 45.0
+              - 30.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 45.0
+              - 30.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 45.0
+              - 30.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 45.0
+              - 45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 45.0
+              - 45.0
+              - -100.0
+              r: 3.25
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 45.0
+              - 45.0
+              - -100.0
+              r: 3.0
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -45.0
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -45.0
+              - -45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -45.0
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -45.0
+              - -37.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -45.0
+              - -37.5
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -45.0
+              - -37.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -45.0
+              - -30.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -45.0
+              - -30.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -45.0
+              - -30.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -45.0
+              - -22.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -45.0
+              - -22.5
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -45.0
+              - -22.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -45.0
+              - -15.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -45.0
+              - -15.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -45.0
+              - -15.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -45.0
+              - -7.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -45.0
+              - -7.5
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -45.0
+              - -7.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -45.0
+              - 0.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -45.0
+              - 0.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -45.0
+              - 0.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -45.0
+              - 7.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -45.0
+              - 7.5
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -45.0
+              - 7.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -45.0
+              - 15.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -45.0
+              - 15.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -45.0
+              - 15.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -45.0
+              - 22.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -45.0
+              - 22.5
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -45.0
+              - 22.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -45.0
+              - 30.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -45.0
+              - 30.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -45.0
+              - 30.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -45.0
+              - 37.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -45.0
+              - 37.5
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -45.0
+              - 37.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -45.0
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -45.0
+              - 45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -45.0
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -37.5
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -37.5
+              - -45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -37.5
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -37.5
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -37.5
+              - 45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -37.5
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -30.0
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -30.0
+              - -45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -30.0
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -30.0
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -30.0
+              - 45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -30.0
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -22.5
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -22.5
+              - -45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -22.5
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -22.5
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -22.5
+              - 45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -22.5
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -15.0
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -15.0
+              - -45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -15.0
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -15.0
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -15.0
+              - 45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -15.0
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -7.5
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -7.5
+              - -45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -7.5
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - -7.5
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - -7.5
+              - 45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - -7.5
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 0.0
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 0.0
+              - -45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 0.0
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 0.0
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 0.0
+              - 45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 0.0
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 7.5
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 7.5
+              - -45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 7.5
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 7.5
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 7.5
+              - 45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 7.5
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 15.0
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 15.0
+              - -45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 15.0
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 15.0
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 15.0
+              - 45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 15.0
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 22.5
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 22.5
+              - -45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 22.5
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 22.5
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 22.5
+              - 45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 22.5
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 30.0
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 30.0
+              - -45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 30.0
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 30.0
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 30.0
+              - 45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 30.0
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 37.5
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 37.5
+              - -45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 37.5
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 37.5
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 37.5
+              - 45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 37.5
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 45.0
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 45.0
+              - -45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 45.0
+              - -45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 45.0
+              - -37.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 45.0
+              - -37.5
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 45.0
+              - -37.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 45.0
+              - -30.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 45.0
+              - -30.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 45.0
+              - -30.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 45.0
+              - -22.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 45.0
+              - -22.5
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 45.0
+              - -22.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 45.0
+              - -15.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 45.0
+              - -15.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 45.0
+              - -15.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 45.0
+              - -7.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 45.0
+              - -7.5
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 45.0
+              - -7.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 45.0
+              - 0.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 45.0
+              - 0.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 45.0
+              - 0.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 45.0
+              - 7.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 45.0
+              - 7.5
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 45.0
+              - 7.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 45.0
+              - 15.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 45.0
+              - 15.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 45.0
+              - 15.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 45.0
+              - 22.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 45.0
+              - 22.5
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 45.0
+              - 22.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 45.0
+              - 30.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 45.0
+              - 30.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 45.0
+              - 30.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 45.0
+              - 37.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 45.0
+              - 37.5
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 45.0
+              - 37.5
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+          - - h: 200
+              inclusion: laser
+              m: ''
+              pos:
+              - 45.0
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 3dpr
+              m: ''
+              pos:
+              - 45.0
+              - 45.0
+              - -100.0
+              r: 1.8
+              shape: cylinder
+              type: negative
+            - h: 200
+              inclusion: 'true'
+              m: ''
+              pos:
+              - 45.0
+              - 45.0
+              - -100.0
+              r: 1.5
+              shape: cylinder
+              type: negative
+        pos:
+        - 0
+        - 0
+        - 68.5
+        type: rotation
+      - h: 6.999494936611664
+        pos:
+        - 0
+        - 0
+        - 6.950000000000001
+        r: 23.5
+        shape: cylinder
+        type: negative
+      - objects:
+        - h: 0.05
+          pos:
+          - 0
+          - 0
+          - 13.849494936611665
+          r: 23.5
+          shape: cylinder
+          type: positive
+        - pos:
+          - 0
+          - 0
+          - 68.5
+          r: 3
+          shape: rounded_rectangle
+          size:
+          - 74
+          - 74
+          - 0.05
+          type: positive
+        type: hull
+        typetype: negative
+      - pos:
+        - 0
+        - 0
+        - 68.5
+        r: 3
+        shape: rounded_rectangle
+        size:
+        - 74
+        - 74
+        - 3.05
+        type: negative
+      - pos:
+        - 0
+        - -109.8
+        - -0.05
+        shape: cube
+        size:
+        - 109.8
+        - 219.6
+        - 72.1
+        type: negative
+      pos:
+      - 0
+      - 0
+      - 71.5
+      rot:
+      - 180
+      - 0
+      - 0
+      type: rotation
+    pos: &id009
+    - 0
+    - 0
+    - 0.5
+    rot: &id010
+    - 0
+    - 0
+    - 0
+    type: rotation
+  - objects: &id014
+    - &id002
+      objects:
+      - h: 11.8
+        r: 32.35
+        shape: cylinder
+        type: positive
+      - pos:
+        - -6
+        - -38.35
+        - 0
+        shape: cube
+        size:
+        - 6
+        - 9.0
+        - 11.8
+        type: positive
+      - pos:
+        - -6
+        - 29.35
+        - 0
+        shape: cube
+        size:
+        - 6
+        - 9.0
+        - 11.8
+        type: positive
+      - h: 11.9
+        pos:
+        - 0
+        - 0
+        - -0.05
+        r: 23.5
+        shape: cylinder
+        type: negative
+      - h: 2.2
+        pos:
+        - 0
+        - 0
+        - 3
+        r: 25.5
+        shape: cylinder
+        type: negative
+      - pos:
+        - 0
+        - 0
+        - -6.899494936611665
+        r: 25.5
+        shape: sphere
+        type: negative
+      - h: 2.8
+        pos:
+        - 0
+        - 0
+        - 6.800000000000001
+        r: 29.95
+        shape: cylinder
+        type: negative
+      - h: 5.05
+        pos:
+        - 0
+        - 0
+        - 6.800000000000001
+        r: 28.15
+        shape: cylinder
+        type: negative
+      - h: 32.45
+        pos:
+        - -32.4
+        - -33.85
+        - 5.9
+        r: 1.7
+        rot:
+        - 0
+        - 90
+        - 0
+        shape: cylinder
+        type: negative
+      - h: 32.45
+        pos:
+        - -32.4
+        - 33.85
+        - 5.9
+        r: 1.7
+        rot:
+        - 0
+        - 90
+        - 0
+        shape: cylinder
+        type: negative
+      - h: 26.400000000000002
+        pos:
+        - -32.4
+        - -33.85
+        - 5.9
+        r: 3.25
+        rot:
+        - 0
+        - 90
+        - 0
+        shape: cylinder
+        type: negative
+      - h: 26.400000000000002
+        points:
+        - - 3.3486315612998294
+          - 0.0
+        - - 1.6743157806499152
+          - 2.9
+        - - -1.674315780649914
+          - 2.9000000000000004
+        - - -3.3486315612998294
+          - 4.10089092306964e-16
+        - - -1.6743157806499163
+          - -2.8999999999999995
+        - - 1.6743157806499152
+          - -2.9
+        pos:
+        - -32.4
+        - 33.85
+        - 5.9
+        rot:
+        - 0
+        - 90
+        - 0
+        shape: polygon
+        type: negative
+      - pos:
+        - -0.15
+        - -141.4
+        - -0.05
+        shape: cube
+        size:
+        - 141.4
+        - 282.8
+        - 11.9
+        type: negative
+      - pos:
+        - -172.75
+        - -141.4
+        - -0.05
+        shape: cube
+        size:
+        - 141.4
+        - 282.8
+        - 11.9
+        type: negative
+      pos:
+      - 5.9
+      - 0
+      - 31.35
+      rot:
+      - 0
+      - -90
+      - 0
+      type: rotation
+    pos: &id003
+    - -31.35
+    - 0
+    - 66.1
+    rot: &id004
+    - 180
+    - -90
+    - 0
+    type: rotation
+  - objects: &id015
+    - objects: *id001
+      pos:
+      - 0
+      - 0
+      - 71.5
+      rot:
+      - 180
+      - 0
+      - 180
+      type: rotation
+    pos: &id011
+    - 0
+    - 0
+    - 0.5
+    rot: &id012
+    - 0
+    - 0
+    - 0
+    type: rotation
+  - objects: &id016
+    - *id002
+    pos: &id005
+    - 31.35
+    - 0
+    - 66.1
+    rot: &id006
+    - 180
+    - -90
+    - 180
+    type: rotation
+  - objects: &id017
+    - objects:
+      - - depth: 0.5
+          height: 7
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 7
+          shape: rounded_rectangle
+          size:
+          - 104
+          - 104
+          - 0.5
+          type: positive
+          width: 7
+      - - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -45.0
+            - -45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -45.0
+            - -45.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -45.0
+            - -45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -45.0
+            - -30.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -45.0
+            - -30.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -45.0
+            - -30.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -45.0
+            - -15.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -45.0
+            - -15.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -45.0
+            - -15.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -45.0
+            - 0.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -45.0
+            - 0.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -45.0
+            - 0.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -45.0
+            - 15.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -45.0
+            - 15.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -45.0
+            - 15.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -45.0
+            - 30.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -45.0
+            - 30.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -45.0
+            - 30.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -45.0
+            - 45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -45.0
+            - 45.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -45.0
+            - 45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -30.0
+            - -45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -30.0
+            - -45.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -30.0
+            - -45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -30.0
+            - 45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -30.0
+            - 45.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -30.0
+            - 45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -15.0
+            - -45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -15.0
+            - -45.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -15.0
+            - -45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -15.0
+            - 45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -15.0
+            - 45.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -15.0
+            - 45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 0.0
+            - -45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 0.0
+            - -45.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 0.0
+            - -45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 0.0
+            - 45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 0.0
+            - 45.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 0.0
+            - 45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 15.0
+            - -45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 15.0
+            - -45.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 15.0
+            - -45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 15.0
+            - 45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 15.0
+            - 45.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 15.0
+            - 45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 30.0
+            - -45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 30.0
+            - -45.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 30.0
+            - -45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 30.0
+            - 45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 30.0
+            - 45.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 30.0
+            - 45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 45.0
+            - -45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 45.0
+            - -45.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 45.0
+            - -45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 45.0
+            - -30.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 45.0
+            - -30.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 45.0
+            - -30.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 45.0
+            - -15.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 45.0
+            - -15.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 45.0
+            - -15.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 45.0
+            - 0.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 45.0
+            - 0.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 45.0
+            - 0.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 45.0
+            - 15.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 45.0
+            - 15.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 45.0
+            - 15.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 45.0
+            - 30.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 45.0
+            - 30.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 45.0
+            - 30.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 45.0
+            - 45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 45.0
+            - 45.0
+            - -100.0
+            r: 3.25
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 45.0
+            - 45.0
+            - -100.0
+            r: 3.0
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -45.0
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -45.0
+            - -45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -45.0
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -45.0
+            - -37.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -45.0
+            - -37.5
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -45.0
+            - -37.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -45.0
+            - -30.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -45.0
+            - -30.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -45.0
+            - -30.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -45.0
+            - -22.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -45.0
+            - -22.5
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -45.0
+            - -22.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -45.0
+            - -15.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -45.0
+            - -15.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -45.0
+            - -15.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -45.0
+            - -7.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -45.0
+            - -7.5
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -45.0
+            - -7.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -45.0
+            - 0.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -45.0
+            - 0.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -45.0
+            - 0.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -45.0
+            - 7.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -45.0
+            - 7.5
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -45.0
+            - 7.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -45.0
+            - 15.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -45.0
+            - 15.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -45.0
+            - 15.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -45.0
+            - 22.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -45.0
+            - 22.5
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -45.0
+            - 22.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -45.0
+            - 30.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -45.0
+            - 30.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -45.0
+            - 30.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -45.0
+            - 37.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -45.0
+            - 37.5
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -45.0
+            - 37.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -45.0
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -45.0
+            - 45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -45.0
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -37.5
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -37.5
+            - -45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -37.5
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -37.5
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -37.5
+            - 45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -37.5
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -30.0
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -30.0
+            - -45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -30.0
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -30.0
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -30.0
+            - 45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -30.0
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -22.5
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -22.5
+            - -45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -22.5
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -22.5
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -22.5
+            - 45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -22.5
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -15.0
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -15.0
+            - -45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -15.0
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -15.0
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -15.0
+            - 45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -15.0
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -7.5
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -7.5
+            - -45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -7.5
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - -7.5
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - -7.5
+            - 45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - -7.5
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 0.0
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 0.0
+            - -45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 0.0
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 0.0
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 0.0
+            - 45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 0.0
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 7.5
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 7.5
+            - -45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 7.5
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 7.5
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 7.5
+            - 45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 7.5
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 15.0
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 15.0
+            - -45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 15.0
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 15.0
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 15.0
+            - 45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 15.0
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 22.5
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 22.5
+            - -45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 22.5
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 22.5
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 22.5
+            - 45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 22.5
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 30.0
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 30.0
+            - -45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 30.0
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 30.0
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 30.0
+            - 45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 30.0
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 37.5
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 37.5
+            - -45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 37.5
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 37.5
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 37.5
+            - 45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 37.5
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 45.0
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 45.0
+            - -45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 45.0
+            - -45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 45.0
+            - -37.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 45.0
+            - -37.5
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 45.0
+            - -37.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 45.0
+            - -30.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 45.0
+            - -30.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 45.0
+            - -30.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 45.0
+            - -22.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 45.0
+            - -22.5
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 45.0
+            - -22.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 45.0
+            - -15.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 45.0
+            - -15.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 45.0
+            - -15.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 45.0
+            - -7.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 45.0
+            - -7.5
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 45.0
+            - -7.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 45.0
+            - 0.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 45.0
+            - 0.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 45.0
+            - 0.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 45.0
+            - 7.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 45.0
+            - 7.5
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 45.0
+            - 7.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 45.0
+            - 15.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 45.0
+            - 15.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 45.0
+            - 15.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 45.0
+            - 22.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 45.0
+            - 22.5
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 45.0
+            - 22.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 45.0
+            - 30.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 45.0
+            - 30.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 45.0
+            - 30.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 45.0
+            - 37.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 45.0
+            - 37.5
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 45.0
+            - 37.5
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+        - - h: 200
+            inclusion: laser
+            m: ''
+            pos:
+            - 45.0
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 3dpr
+            m: ''
+            pos:
+            - 45.0
+            - 45.0
+            - -100.0
+            r: 1.8
+            shape: cylinder
+            type: negative
+          - h: 200
+            inclusion: 'true'
+            m: ''
+            pos:
+            - 45.0
+            - 45.0
+            - -100.0
+            r: 1.5
+            shape: cylinder
+            type: negative
+      pos:
+      - 0
+      - 0
+      - 0
+      type: rotation
+    pos: &id007
+    - 0
+    - 0
+    - 0
+    rot: &id008
+    - 0
+    - 0
+    - 0
+    type: rotation
+  assembly_poses:
+    clamp_left:
+      pos: *id003
+      rot: *id004
+    clamp_right:
+      pos: *id005
+      rot: *id006
+    diffuser:
+      pos: *id007
+      rot: *id008
+    horn_left:
+      pos: *id009
+      rot: *id010
+    horn_right:
+      pos: *id011
+      rot: *id012
+  bulb_type: mr16_version_1
+  clamp_diameter: 47
+  clamp_hardware:
+  - axis:
+    - -1
+    - 0
+    - 0
+    grip: 12
+    group: jaw_bolts
+    length: 16
+    origin:
+    - -6
+    - 33.85
+    - 66.1
+  - axis:
+    - 1
+    - 0
+    - 0
+    grip: 12
+    group: jaw_bolts
+    length: 16
+    origin:
+    - 6
+    - -33.85
+    - 66.1
+  - axis:
+    - -1
+    - 0
+    - 0
+    grip: 12
+    group: horn_bolts
+    length: 16
+    origin:
+    - -6
+    - -32.384534130192606
+    - 55.8
+  - axis:
+    - 1
+    - 0
+    - 0
+    grip: 12
+    group: horn_bolts
+    length: 16
+    origin:
+    - 6
+    - 32.384534130192606
+    - 55.8
+  - axis:
+    - -1
+    - 0
+    - 0
+    grip: 12
+    group: horn_bolts
+    length: 16
+    origin:
+    - -6
+    - -39.60882627807776
+    - 21.5
+  - axis:
+    - 1
+    - 0
+    - 0
+    grip: 12
+    group: horn_bolts
+    length: 16
+    origin:
+    - 6
+    - 39.60882627807776
+    - 21.5
+  classification: oobb
+  clearance_diameter: 51
+  color: ''
+  components:
+  - objects: *id013
+    pos: &id021
+    - -4.0
+    - 0
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    type: rotation
+  - objects: *id014
+    pos: &id018
+    - 69.9
+    - 0
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    type: rotation
+  - objects: *id015
+    pos: &id022
+    - 4.0
+    - 0
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    type: rotation
+  - objects: *id016
+    pos: &id019
+    - 89.7
+    - 0
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    type: rotation
+  - objects: *id017
+    pos: &id020
+    - 0
+    - 112.0
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    type: rotation
+  components_objects: []
+  components_string: []
+  depth: 72
+  description: oomlout oobb part holder photo softbox led bulb version 5 softbox 7x7x0
+  description_extra: 72_depth
+  description_main: 7_width_7_height
+  directory: parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
+  height: 7
+  height_mm: 104
+  horn_ring_depth: 2.4
+  horn_ring_projection: 1.8
+  id: oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
+  jaw_gap: 0.3
+  kwargs:
+    bulb_type: mr16_version_1
+    clamp_diameter: 47
+    clearance_diameter: 51
+    depth: 72
+    filter: ''
+    height: 7
+    horn_ring_depth: 2.4
+    horn_ring_projection: 1.8
+    jaw_gap: 0.3
+    lip_axial_play: 0.2
+    lip_depth: 2
+    modes:
+    - 3dpr
+    navigation: true
+    oomp_mode: project
+    oomp_run: true
+    overwrite: true
+    ring_axial_play: 0.4
+    ring_radial_play: 0.25
+    save_type: all
+    sheet_thickness: 0.5
+    studio_renders: true
+    taxonomy_1: oobb
+    taxonomy_2: part
+    taxonomy_3: holder_photo_softbox_led_bulb
+    taxonomy_4: 7_width
+    taxonomy_5: 7_height
+    taxonomy_6: 72_mm_depth
+    taxonomy_7: mr16_version_1
+    typ: all
+    width: 7
+  link_github: https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
+  link_main: https://github.com/oomlout/oomlout_oobb_version_4_generated_parts/tree/main/navigation_oomp/oobb/part/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5_softbox/7_width_7_height/72_depth/part
+  link_redirect: https://github.com/oomlout/oomlout_oobb_version_4_generated_parts/tree/main/parts/_oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5_softbox_07_07_72
+  lip_axial_play: 0.2
+  lip_depth: 2
+  manufacturer: ''
+  md5: ae84ef3f528d46341525a0f9bf4d80e8
+  md5_6_alpha: 6t52n
+  name: MR16 LED bulb softbox
+  name_short: Oomlout Holder Photo Softbox Led Bulb
+  name_text: Oobb Part Oomlout Oobb Part Holder Photo Softbox Led Bulb Version 5 Softbox
+    7 Width 7 Height 72 Depth
+  oobb_details:
+    bulb_type: mr16_version_1
+    clamp_diameter: 47
+    clearance_diameter: 51
+    depth: 72
+    height: 7
+    horn_ring_depth: 2.4
+    horn_ring_projection: 1.8
+    jaw_gap: 0.3
+    lip_axial_play: 0.2
+    lip_depth: 2
+    oobb_type: softbox
+    ring_axial_play: 0.4
+    ring_radial_play: 0.25
+    run_scad: true
+    run_solidcraft: false
+    sheet_thickness: 0.5
+    taxonomy_1: oobb
+    taxonomy_2: part
+    taxonomy_3: holder_photo_softbox_led_bulb
+    taxonomy_4: 7_width
+    taxonomy_5: 7_height
+    taxonomy_6: 72_mm_depth
+    taxonomy_7: mr16_version_1
+    width: 7
+  oobb_name: softbox
+  oobb_type: softbox
+  part_number: ''
+  print_layout:
+    clamp_left: *id018
+    clamp_right: *id019
+    diffuser: *id020
+    horn_left: *id021
+    horn_right: *id022
+  print_pieces:
+    clamp_left: *id014
+    clamp_right: *id016
+    diffuser: *id017
+    horn_left: *id013
+    horn_right: *id015
+  project_name: oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5
+  publication:
+    credit: "The split bulb clamp and bolt-on diffuser follow Martin McDoozle\u2019\
+      s design brief."
+    description: A printable photographic softbox that clamps onto the lip of an MR16
+      LED bulb and carries a bolt-on translucent diffuser.
+    inventory:
+    - files:
+      - horn_left
+      key: horn_left
+      name: Left horn half
+      quantity: 1
+    - files:
+      - horn_right
+      key: horn_right
+      name: Right horn half
+      quantity: 1
+    - files:
+      - clamp_left
+      - clamp_right
+      key: jaw
+      name: Clamp jaw
+      quantity: 2
+    - files:
+      - diffuser
+      key: diffuser
+      name: Diffuser sheet
+      quantity: 1
+    - catalogue: oomp_hardware_screw_version_5
+      id: hardware_screw_socket_cap_hex_head_black_m3_diameter_16_mm_length
+      key: screw16
+      name: "M3 \xD7 16 socket screw"
+      quantity: 6
+    - catalogue: oomp_hardware_screw_version_5
+      id: hardware_screw_socket_cap_hex_head_black_m3_diameter_8_mm_length
+      key: screw8
+      name: "M3 \xD7 8 socket screw"
+      quantity: 4
+    - catalogue: oomlout_oomp_version_1_messy
+      id: hardware_nut_m3
+      key: nut
+      name: M3 hex nut
+      quantity: 10
+    - catalogue: oomlout_oomp_version_1_messy
+      id: hardware_washer_m3
+      key: washer
+      name: M3 flat washer
+      quantity: 4
+    - catalogue: null
+      id: light_bulb_led_mr16_version_1
+      key: bulb
+      name: MR16 LED bulb
+      quantity: 1
+    steps:
+    - action: "Align the two halves of the trumpet. Fit four M3 \xD7 16 mm screws\
+        \ and four nuts through its two seam rails. Their top edges form one circular\
+        \ retaining ring."
+      add:
+      - horn_left
+      - horn_right
+      - horn_bolts
+      lift:
+        horn_right:
+        - 7
+        - 0
+        - 0
+      loose_parts:
+        horn_left: 1
+        horn_right: 1
+        nut: 4
+        screw16: 4
+      title: Join the horn
+      travel: 8
+    - action: Hold the bulb on the horn axis with its light-emitting face toward the
+        diffuser. Bring the bulb rim close to the horn ring, leaving space for the
+        centre rib of the clamp.
+      add:
+      - bulb
+      lift:
+        bulb:
+        - 0
+        - 0
+        - 7
+      loose_parts:
+        bulb: 1
+      title: Line up the rims
+    - action: "Bring one jaw in from each side. Seat the bulb lip in the smaller groove\
+        \ and the horn ring in the larger groove. Close the jaws evenly with two M3\
+        \ \xD7 16 mm screws and two nuts."
+      add:
+      - clamp_left
+      - clamp_right
+      - jaw_bolts
+      lift:
+        clamp_left:
+        - -10
+        - 0
+        - 0
+        clamp_right:
+        - 10
+        - 0
+        - 0
+      loose_parts:
+        jaw: 2
+        nut: 2
+        screw16: 2
+      title: Close the two-groove clamp
+      travel: 14
+    - action: "Lay the sheet on the flange. Use the four M3 half-pitch stations nearest\
+        \ the corners. Fit M3 \xD7 8 mm screws with washers against the sheet and\
+        \ nuts behind the flange."
+      add:
+      - diffuser
+      - face_bolts
+      eye:
+      - 0.75
+      - 1.4
+      - 0.9
+      lift:
+        diffuser:
+        - 0
+        - 0
+        - -6
+      loose_parts:
+        diffuser: 1
+        nut: 4
+        screw8: 4
+        washer: 4
+      pose: 125
+      title: Bolt on the diffuser
+      travel: 9
+    title: MR16 LED bulb softbox
+  ring_axial_play: 0.4
+  ring_radial_play: 0.25
+  sheet_thickness: 0.5
+  short_name: ''
+  size: oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5_softbox
+  taxonomy_1: oobb
+  taxonomy_10: ''
+  taxonomy_11: ''
+  taxonomy_12: ''
+  taxonomy_13: ''
+  taxonomy_14: ''
+  taxonomy_15: ''
+  taxonomy_2: part
+  taxonomy_3: holder_photo_softbox_led_bulb
+  taxonomy_4: 7_width
+  taxonomy_5: 7_height
+  taxonomy_6: 72_mm_depth
+  taxonomy_7: mr16_version_1
+  taxonomy_8: ''
+  taxonomy_9: ''
+  type: part
+  width: 7
+  width_mm: 104
+width: 7

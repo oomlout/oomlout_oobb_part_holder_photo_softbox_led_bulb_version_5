@@ -1,0 +1,117 @@
+project: MR16 LED bulb softbox
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 3194d274a9cd81737f14ead126caaab593cf16112d1b3579db95b0dab4c10648
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
+    name: MR16 7x7 softbox
+    source_stls:
+    - parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/horn_left.stl
+    - parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/horn_right.stl
+    - parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/clamp_left.stl
+    - parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/clamp_right.stl
+    - parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/diffuser.stl
+    source_sha256:
+    - 31bd5e3331ed5c4558e6cfa5c60a58ae510ae2720ccd8b7903ba63419c9fb7ca
+    - aa83eb704a7d2fa66d994755253a536b4a4f90fc8a567e99b156586fcd4a00de
+    - 9e68944fb153c7ed8450311059668a13c3d19f67e1ac3641dabc6ce5de309cbc
+    - 9e68944fb153c7ed8450311059668a13c3d19f67e1ac3641dabc6ce5de309cbc
+    - 6c3f80d9754bec1ba146fa9bc60d0cc2e9ae9cf2001f350393005a78e855870d
+    objects:
+    - name: Left horn half
+      filament: 2
+    - name: Right horn half
+      filament: 2
+    - name: Clamp jaw 1
+      filament: 1
+    - name: Clamp jaw 2
+      filament: 1
+    - name: Diffuser sheet
+      filament: 3
+    printed_pieces: 5
+    notes: Print the horns flange-down, the jaws on edge and the sheet flat. Load
+      translucent PLA in slot 3.
+makerworld:
+  category: null
+  license: null
+  design_type: Original
+  design_credits: The MR16 lip clamp and bolt-on diffuser follow Martin McDoozle’s
+    brief for the oomlout OOBB system.
+  original_model_url: null
+  assembly: Join the split horn, close the two-groove jaws around the bulb lip and
+    circular horn ring and bolt the translucent sheet onto the flange.
+  hardware: Six M3 × 16 mm and four M3 × 8 mm socket screws, ten M3 hex nuts and four
+    M3 flat washers. Supply a compatible MR16 LED bulb.
+  category_browser_url: https://makerworld.com/en/3d-models
+  category_list_url: https://github.com/iamdjem/modelprep/blob/main/deploy/src/data/makerworld-categories.json
+  field_inputs:
+    category: single_category_choice
+    license: license_permission_choices
+    design_type: upload_type_choice
+    design_credits: description_text
+    original_model_url: source_link_for_remix
+    printer: 3mf_profile
+    nozzle_diameter_mm: 3mf_profile
+    material: 3mf_profile
+    print_settings: 3mf_profile
+    profile_name: text
+    profile_description: text
+    assembly: description_text
+    hardware: description_text
+  model_name: MR16 LED bulb softbox
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  - slot: 2
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  - slot: 3
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#F4F3EC'
+  material: PLA
+  filament_preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+  filament_colour: '#000000, #00B1B7, #F4F3EC'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  print_profiles:
+  - file: working.3mf
+    name: MR16 LED bulb softbox · 1
+    description: Catalogue plate 1. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: catalogue
+description: MR16 LED bulb softbox
+template: source_file/print_profiles/softbox.3mf
+template_sha256: 84de9bc40bfefd31c8104742fd70fe2f74284f2fae4735bc0013fee4fe14ad41
+slice_validation:
+- file: working.3mf
+  sha256: 3194d274a9cd81737f14ead126caaab593cf16112d1b3579db95b0dab4c10648
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 5
+    filament_changes: 158
+    filament_slots:
+    - 1
+    - 2
+    - 3
+    gcode_bytes: 10546551
+    warnings: ''

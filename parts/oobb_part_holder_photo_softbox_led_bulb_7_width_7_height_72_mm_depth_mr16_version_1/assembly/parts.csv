@@ -1,0 +1,10 @@
+key,name,quantity,id,md5,md5_6_alpha,short_url,identity_source
+horn_left,Left horn half,1,oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1__horn_left,,,,Production STL in this part folder
+horn_right,Right horn half,1,oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1__horn_right,,,,Production STL in this part folder
+jaw,Clamp jaw,2,oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1__jaw,,,,Production STL in this part folder
+diffuser,Diffuser sheet,1,oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1__diffuser,,,,Production STL in this part folder
+screw16,M3 × 16 socket screw,6,hardware_screw_socket_cap_hex_head_black_m3_diameter_16_mm_length,ef4c7df78c5ea997996466fd8dc7e8c5,9c4u5,https://oom.lt/a/9c4u5,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_16_mm_length
+screw8,M3 × 8 socket screw,4,hardware_screw_socket_cap_hex_head_black_m3_diameter_8_mm_length,a839a5cbb3621b27a6dfeffb447d57db,6kasl,https://oom.lt/a/6kasl,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_8_mm_length
+nut,M3 hex nut,10,hardware_nut_m3,632d2f1cf592d38bafebf6dcced02499,3vb5b,https://oom.lt/a/3vb5b,https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3
+washer,M3 flat washer,4,hardware_washer_m3,723ab6c63a09d9a8c4eb81703da86eb6,4ggc6,https://oom.lt/a/4ggc6,https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_washer_m3
+bulb,MR16 LED bulb,1,light_bulb_led_mr16_version_1,,,,Owner-supplied dimensional specification. CAD shows the rim and neck.

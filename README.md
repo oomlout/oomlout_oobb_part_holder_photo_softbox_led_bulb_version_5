@@ -1,0 +1,35 @@
+# MR16 LED bulb softbox
+
+A printable photographic softbox that clamps onto the lip of an MR16 LED bulb and carries a bolt-on translucent diffuser.
+
+The split bulb clamp and bolt-on diffuser follow Martin McDoozle’s design brief. The flange and hole pattern use the [OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) by [oomlout](https://github.com/oomlout).
+
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
+
+AI-generated CAD images and instructions. Errors possible.
+
+## Versions
+
+| CAD view | Version and fit | Part folder | HTML guide | Printable PDF |
+| --- | --- | --- | --- | --- |
+| [![CAD of MR16 LED bulb softbox](parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/thumbnails/assembly.png)](parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/) | MR16 VERSION 1. 7 × 7 OOBB, 72 mm deep. Split circular collar with separate bulb and horn grooves. | [Design files](parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/) | [Read online](https://oomlout.github.io/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/) | [Download PDF](https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/raw/refs/heads/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/assembly_instructions.pdf) |
+
+## 3D Print
+
+Print one complete five-piece kit. The plate contains two horn halves, two side-printable jaws and one flat diffuser. Load translucent material for the sheet.
+
+[Combined printer project](output/main/) · [Download P1S 3MF](output/main/working.3mf?raw=1) · [Plate inventory and slice validation](output/main/plates.yaml)
+
+Each design also has its own printer files under `output/<part-id>_main/`. The part folder links the individual STLs, clamp section and render contact sheets.
+
+## Regeneration
+
+Edit the dimensions, hardware or steps in [populate](working_oomp_populate.py) and run `python action_make_all.py` from the project root. [Build setup](presentation/) · [OOBB navigation](navigation_oobb/)
+
+## Assembly
+
+The guide shows the hardware, the two retaining grooves and the bolted diffuser. Physical fit and thermal performance remain untested.
+
+| Design | Hosted guide | PDF |
+| --- | --- | --- |
+| [MR16 VERSION 1](parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/) | [Open illustrated guide](https://oomlout.github.io/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/) | [Download A4 booklet](https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/raw/refs/heads/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/assembly_instructions.pdf) |

@@ -1,2 +1,10 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+*.stl binary
+*.3mf binary
+*.blend binary
+*.png binary
+*.pdf binary
+# These self-contained viewers are checksummed as delivered.
+**/assembly_instructions.html -text
+docs/*/index.html -text

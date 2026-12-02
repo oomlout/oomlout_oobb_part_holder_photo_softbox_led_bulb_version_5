@@ -1,0 +1,7 @@
+-r components/print_profiles/requirements.txt
+solidpython2
+matplotlib
+PyMuPDF
+reportlab
+svglib
+

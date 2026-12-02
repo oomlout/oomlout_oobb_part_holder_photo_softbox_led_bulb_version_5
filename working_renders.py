@@ -15,14 +15,14 @@ def get_views(**kwargs):
     clamp = details.get("clamp_diameter", 47)
     lip = details.get("lip_depth", 2)
     views = []
-    views.append(dict(name="bulb_side", title="Removable bulb clamp", caption="Two jaws capture both the bulb lip and the circular horn ring.", pose=0, eye=[1.1, -1.65, 1.1], show="assembled"))
+    views.append(dict(name="bulb_side", title="Removable bulb clamp", caption="Two horn joining screws also fasten the clamp tabs.", pose=0, eye=[1.1, -1.65, 1.1], show="assembled"))
     views.append(dict(name="diffuser_side", title="Diffuser side", caption="Four M3 bolts and washers secure the sheet to the front flange.", pose=115, eye=[0.95, 1.5, 0.85], show="assembled"))
     views.append(dict(name="profile", title="Side profile", caption=f"The assembled body is {depth:g} mm deep, including the sheet.", pose=0, eye=[1, -0.18, 0.12], show="assembled"))
     views.append(dict(name="open_face", title="Open face", caption="Removing the sheet exposes the light opening and perimeter holes.", pose=147, eye=[0.5, 1.1, 1.65], show="open"))
     views.append(dict(name="exploded", title="Exploded assembly", caption="Two jaws, two horn halves and the bolted diffuser.", pose=12, eye=[0.70, -1.85, 0.86], show="exploded"))
-    views.append(dict(name="horn_inside", title="Inside the horn", caption="A circular ring around the throat seats in the horn-side groove.", pose=23, eye=[1.7, -0.75, 0.93], show="left"))
+    views.append(dict(name="horn_inside", title="Inside the horn", caption="Each narrow rail has a flat seat for a clamp tab.", pose=23, eye=[1.7, -0.75, 0.93], show="left"))
     views.append(dict(name="diffuser_sheet", title="Diffuser sheet", caption=f"The {sheet:g} mm sheet carries the same perimeter holes as the horn.", pose=0, eye=[0.5, -1.5, 1.45], show="sheet"))
-    views.append(dict(name="bulb_seat", title="Side-printed jaws", caption=f"One groove seats the {lip:g} mm bulb lip. The other seats the horn ring.", pose=0, eye=[0.62, -1.65, 1.42], show="seat"))
+    views.append(dict(name="bulb_seat", title="Side-printed jaws", caption=f"The groove seats the {lip:g} mm bulb lip. The tabs share the horn screws.", pose=0, eye=[0.62, -1.65, 1.42], show="seat"))
     return views
 
 

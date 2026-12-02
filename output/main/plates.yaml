@@ -4,7 +4,7 @@ max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: 3194d274a9cd81737f14ead126caaab593cf16112d1b3579db95b0dab4c10648
+  sha256: 1fcbfdb7dbf91b418ef94dbf60cc29c8f59ead4cfa017ed13778d57e011f023e
   plates:
   - plate: 1
     catalogue_plate: 1
@@ -17,10 +17,10 @@ files:
     - parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/clamp_right.stl
     - parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/diffuser.stl
     source_sha256:
-    - 31bd5e3331ed5c4558e6cfa5c60a58ae510ae2720ccd8b7903ba63419c9fb7ca
-    - aa83eb704a7d2fa66d994755253a536b4a4f90fc8a567e99b156586fcd4a00de
-    - 9e68944fb153c7ed8450311059668a13c3d19f67e1ac3641dabc6ce5de309cbc
-    - 9e68944fb153c7ed8450311059668a13c3d19f67e1ac3641dabc6ce5de309cbc
+    - 2adf6fa6fce09f7a2fd5654ee29994ff6b450dfe8f0859a939f29ffd945c87e6
+    - 8a72e7563f3658184e3e423051a96cf781287044f79bbf7acc758f0719a0b91b
+    - 1806ddc4fc11bee5110aed85ab144640e9256d51a398421de5f230947d7c3c86
+    - 1806ddc4fc11bee5110aed85ab144640e9256d51a398421de5f230947d7c3c86
     - 6c3f80d9754bec1ba146fa9bc60d0cc2e9ae9cf2001f350393005a78e855870d
     objects:
     - name: Left horn half
@@ -43,10 +43,11 @@ makerworld:
   design_credits: The MR16 lip clamp and bolt-on diffuser follow Martin McDoozle’s
     brief for the oomlout OOBB system.
   original_model_url: null
-  assembly: Join the split horn, close the two-groove jaws around the bulb lip and
-    circular horn ring and bolt the translucent sheet onto the flange.
-  hardware: Six M3 × 16 mm and four M3 × 8 mm socket screws, ten M3 hex nuts and four
-    M3 flat washers. Supply a compatible MR16 LED bulb.
+  assembly: Join the split horn, seat the jaws around the bulb lip, secure their tabs
+    with the two bulb-end horn joining screws and bolt the translucent sheet onto
+    the flange.
+  hardware: Four M3 × 16 mm and four M3 × 8 mm socket screws, eight M3 hex nuts and
+    four M3 flat washers. Supply a compatible MR16 LED bulb.
   category_browser_url: https://makerworld.com/en/3d-models
   category_list_url: https://github.com/iamdjem/modelprep/blob/main/deploy/src/data/makerworld-categories.json
   field_inputs:
@@ -89,7 +90,7 @@ makerworld:
     wall_loops: 2
     infill_density: 30%
     infill_pattern: tri-hexagon
-    supports_enabled: true
+    supports_enabled: false
     support_type: tree(auto)
   print_profiles:
   - file: working.3mf
@@ -100,18 +101,18 @@ format: oobb-print-projects-v1
 scope: catalogue
 description: MR16 LED bulb softbox
 template: source_file/print_profiles/softbox.3mf
-template_sha256: 84de9bc40bfefd31c8104742fd70fe2f74284f2fae4735bc0013fee4fe14ad41
+template_sha256: a05ea1295ee40b8337a74a3b4d7f3ea381a0a32e9fd801d0ab97b6cda6b30e3f
 slice_validation:
 - file: working.3mf
-  sha256: 3194d274a9cd81737f14ead126caaab593cf16112d1b3579db95b0dab4c10648
+  sha256: 1fcbfdb7dbf91b418ef94dbf60cc29c8f59ead4cfa017ed13778d57e011f023e
   slicer: Bambu Studio 02.09.02.62
   plates:
   - plate: 1
     objects: 5
-    filament_changes: 158
+    filament_changes: 270
     filament_slots:
     - 1
     - 2
     - 3
-    gcode_bytes: 10546551
+    gcode_bytes: 10459578
     warnings: ''

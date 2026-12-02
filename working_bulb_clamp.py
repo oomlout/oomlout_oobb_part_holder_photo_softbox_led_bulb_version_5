@@ -1,70 +1,63 @@
-"""Two side-printed circular jaws retain the bulb lip and the horn ring."""
+"""Side-printed bulb clamp with two tabs that share the horn seam screws."""
 import math
-
-
-def seam_bolts(**kwargs):
-    """One half carries one recessed head and one anti-rotation nut channel."""
-    half_width = kwargs["outer_jaw_radius"]
-    y = kwargs["cross_y"]
-    z = kwargs["bolt_z"]
-    half_grip = kwargs.get("half_grip", 6)
-    bore_radius = kwargs.get("bolt_radius", 1.7)
-    head_radius = kwargs.get("head_access_radius", 3.25)
-    nut_flats = kwargs.get("nut_flats", 5.8)
-    overlap = kwargs.get("overlap", 0.05)
-    start = -half_width - overlap
-    cut_depth = half_width - half_grip + overlap
-    nut_radius = nut_flats / math.sqrt(3)
-    points = [(nut_radius * math.cos(i * math.pi / 3),
-               nut_radius * math.sin(i * math.pi / 3)) for i in range(6)]
-    cutters = []
-    for ordinate in (-y, y):
-        cutters.append(dict(type="negative", shape="cylinder", r=bore_radius, h=half_width + 2*overlap,
-                            pos=[start, ordinate, z], rot=[0, 90, 0]))
-    cutters.append(dict(type="negative", shape="cylinder", r=head_radius, h=cut_depth,
-                        pos=[start, -y, z], rot=[0, 90, 0]))
-    cutters.append(dict(type="negative", shape="polygon", points=points, h=cut_depth,
-                        pos=[start, y, z], rot=[0, 90, 0]))
-    return cutters
 
 
 def clamp_jaw(**kwargs):
     clearance = kwargs["clearance_radius"]
     clamp = kwargs["clamp_radius"]
-    ring = kwargs["ring_radius"]
-    neck = kwargs["outer_neck_radius"]
     radius = kwargs["outer_jaw_radius"]
     flat = kwargs["print_flat_x"]
-    ring_z = kwargs["ring_groove_z"]
-    ring_depth = kwargs["ring_groove_depth"]
-    thickness = kwargs["jaw_depth"]
-    cross_y = kwargs["cross_y"]
+    collar_depth = kwargs["collar_depth"]
+    depth = kwargs["jaw_depth"]
+    shared_y = kwargs["shared_y"]
+    shared_z = kwargs["shared_z"]
+    inner_x = kwargs["tab_inner_x"]
+    edge = kwargs["tab_edge"]
+    half_grip = kwargs.get("half_grip", 6)
     rear_land = kwargs.get("rear_land", 3)
     bulb_depth = kwargs["lip_depth"] + kwargs.get("lip_axial_play", 0.2)
-    radial_play = kwargs.get("ring_radial_play", 0.25)
-    half_grip = kwargs.get("half_grip", 6)
     gap = kwargs.get("jaw_gap", 0.3)
     overlap = kwargs.get("overlap", 0.05)
-    ear_edge = kwargs.get("ear_edge", 4.5)
-    span = 2*(radius+ear_edge+cross_y)
+    bolt_radius = kwargs.get("bolt_radius", 1.7)
+    tool_radius = kwargs.get("tool_radius", 4.5)
+    bed_angle = kwargs.get("jaw_print_angle", 45)
+    neck = kwargs["outer_neck_radius"]
+    span = 2*(radius + shared_y + edge)
     pieces = []
-    pieces.append(dict(type="positive", shape="cylinder", r=radius, h=thickness))
-    # Each pair of small ears carries a transverse M3 fastener at the split.
+    pieces.append(dict(type="positive", shape="cylinder", r=radius, h=collar_depth))
+
+    # In print coordinates, layers grow from the flat back toward the split.
+    # Ramp from the collar to each screw pad so the tabs grow out of the body.
+    root_x = 0.76 * flat
+    mid_x = (root_x + half_grip)/2
+    root_y = math.sqrt((radius-2.6)**2 - root_x**2)
+    mid_y = math.sqrt((neck+1.4)**2 - mid_x**2)
+    stations = [(root_x, root_y, 3.4, collar_depth),
+                (mid_x, mid_y, 5.6, (collar_depth+depth)/2),
+                (half_grip, shared_y-edge, 2*edge, depth),
+                (inner_x, shared_y-edge, 2*edge, depth)]
     for side in (-1, 1):
-        y = radius-3 if side == 1 else -cross_y-ear_edge
-        pieces.append(dict(type="positive", shape="cube", size=[half_grip, cross_y+ear_edge-radius+3, thickness],
-                           pos=[-half_grip, y, 0]))
-    pieces.append(dict(type="negative", shape="cylinder", r=clamp, h=thickness+2*overlap, pos=[0,0,-overlap]))
+        for start, end in zip(stations, stations[1:]):
+            profiles = []
+            for x, ordinate, width, reach in (start, end):
+                y = ordinate if side > 0 else -ordinate-width
+                profiles.append(dict(type="positive", shape="cube", pos=[-x-overlap,y,0],
+                                     size=[overlap,width,reach]))
+            pieces.append(dict(type="hull", objects=profiles))
+        # Keep a flat seat and straight tool access from the outside of each pad.
+        pieces.append(dict(type="negative", shape="cylinder", r=tool_radius, h=radius-half_grip+overlap,
+                           pos=[-radius-overlap,side*shared_y,shared_z], rot=[0,90,0]))
+        pieces.append(dict(type="negative", shape="cylinder", r=bolt_radius, h=radius+overlap,
+                           pos=[-radius,side*shared_y,shared_z], rot=[0,90,0]))
+
+    pieces.append(dict(type="negative", shape="cylinder", r=clamp, h=collar_depth+2*overlap, pos=[0,0,-overlap]))
     pieces.append(dict(type="negative", shape="cylinder", r=clearance, h=bulb_depth, pos=[0,0,rear_land]))
     sphere_z = rear_land - math.sqrt(clearance**2 - clamp**2)
     pieces.append(dict(type="negative", shape="sphere", r=clearance, pos=[0,0,sphere_z]))
-    pieces.append(dict(type="negative", shape="cylinder", r=ring+radial_play, h=ring_depth, pos=[0,0,ring_z]))
-    pieces.append(dict(type="negative", shape="cylinder", r=neck+radial_play, h=thickness-ring_z+overlap,
-                       pos=[0,0,ring_z]))
-    pieces.extend(seam_bolts(**dict(kwargs, bolt_z=thickness/2)))
-    pieces.append(dict(type="negative", shape="cube", size=[span,2*span,thickness+2*overlap],
+    pieces.append(dict(type="negative", shape="cube", size=[span,2*span,depth+2*overlap],
                        pos=[-gap/2,-span,-overlap]))
-    # A shallow chord provides a stable bed contact while retaining the circular silhouette.
-    pieces.append(dict(type="negative", shape="cube", size=[span,2*span,thickness+2*overlap],
-                       pos=[-span-flat,-span,-overlap]))
+    flat_cutter = []
+    flat_cutter.append(dict(type="positive", shape="cube", size=[span,2*span,depth+2*overlap],
+                            pos=[-span-flat,-span,-overlap]))
+    pieces.append(dict(type="rotation", typetype="negative", objects=flat_cutter, rot=[0,0,-bed_angle]))
     return pieces

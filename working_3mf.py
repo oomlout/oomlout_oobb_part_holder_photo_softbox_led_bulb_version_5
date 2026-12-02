@@ -24,6 +24,7 @@ def printer_template(**kwargs):
             if member.filename == "Metadata/project_settings.config":
                 settings = json.loads(content)
                 settings["filament_colour"][2] = "#F4F3EC"
+                settings["enable_support"] = "0"
                 settings["wipe_tower_x"] = ["201"]
                 settings["wipe_tower_y"] = ["179"]
                 content = json.dumps(settings, ensure_ascii=False, indent=4).encode()

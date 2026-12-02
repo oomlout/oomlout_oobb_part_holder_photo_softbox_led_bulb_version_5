@@ -12,7 +12,7 @@ AI-generated CAD images and instructions. Errors possible.
 
 | CAD view | Version and fit | Part folder | HTML guide | Printable PDF |
 | --- | --- | --- | --- | --- |
-| [![CAD of MR16 LED bulb softbox](parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/thumbnails/assembly.png)](parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/) | MR16 VERSION 1. 7 × 7 OOBB, 72 mm deep. Split circular collar with separate bulb and horn grooves. | [Design files](parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/) | [Read online](https://oomlout.github.io/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/) | [Download PDF](https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/raw/refs/heads/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/assembly_instructions.pdf) |
+| [![CAD of MR16 LED bulb softbox](parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/thumbnails/assembly.png)](parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/) | MR16 VERSION 1. 7 × 7 OOBB, 72 mm deep. Split circular clamp secured through the horn joining holes. | [Design files](parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/) | [Read online](https://oomlout.github.io/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/) | [Download PDF](https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/raw/refs/heads/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/assembly_instructions.pdf) |
 
 ## 3D Print
 
@@ -28,7 +28,7 @@ Edit the dimensions, hardware or steps in [populate](working_oomp_populate.py) a
 
 ## Assembly
 
-The guide shows the hardware, the two retaining grooves and the bolted diffuser. Physical fit and thermal performance remain untested.
+The guide shows the hardware, the shared clamp screws and the bolted diffuser. Physical fit and thermal performance remain untested.
 
 | Design | Hosted guide | PDF |
 | --- | --- | --- |

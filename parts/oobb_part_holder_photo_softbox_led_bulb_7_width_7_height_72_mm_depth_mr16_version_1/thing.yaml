@@ -4,11 +4,10 @@ clearance_diameter: 51
 depth: 72
 directory: parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
 height: 7
-horn_ring_depth: 2.4
-horn_ring_projection: 1.8
 id: oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
 id_oobb: oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
 jaw_gap: 0.3
+jaw_print_angle: 45
 kwargs:
   bulb_type: mr16_version_1
   clamp_diameter: 47
@@ -16,21 +15,22 @@ kwargs:
   depth: 72
   filter: ''
   height: 7
-  horn_ring_depth: 2.4
-  horn_ring_projection: 1.8
   jaw_gap: 0.3
+  jaw_print_angle: 45
   lip_axial_play: 0.2
   lip_depth: 2
   modes:
   - 3dpr
   navigation: true
+  neck_end_clearance: 0.3
   oomp_mode: project
   oomp_run: true
   overwrite: true
-  ring_axial_play: 0.4
-  ring_radial_play: 0.25
+  print_flat_depth: 2.1
   sheet_thickness: 0.5
   studio_renders: true
+  tab_pocket_clearance: 0.25
+  tab_thickness: 3
   taxonomy_1: oobb
   taxonomy_2: part
   taxonomy_3: holder_photo_softbox_led_bulb
@@ -46,23 +46,25 @@ lip_depth: 2
 md5: ae84ef3f528d46341525a0f9bf4d80e8
 md5_6_alpha: 6t52n
 name: MR16 LED bulb softbox
+neck_end_clearance: 0.3
 oobb_details:
   bulb_type: mr16_version_1
   clamp_diameter: 47
   clearance_diameter: 51
   depth: 72
   height: 7
-  horn_ring_depth: 2.4
-  horn_ring_projection: 1.8
   jaw_gap: 0.3
+  jaw_print_angle: 45
   lip_axial_play: 0.2
   lip_depth: 2
+  neck_end_clearance: 0.3
   oobb_type: softbox
-  ring_axial_play: 0.4
-  ring_radial_play: 0.25
+  print_flat_depth: 2.1
   run_scad: true
   run_solidcraft: false
   sheet_thickness: 0.5
+  tab_pocket_clearance: 0.25
+  tab_thickness: 3
   taxonomy_1: oobb
   taxonomy_2: part
   taxonomy_3: holder_photo_softbox_led_bulb
@@ -73,6 +75,7 @@ oobb_details:
   width: 7
 oobb_name: softbox
 oobb_type: softbox
+print_flat_depth: 2.1
 project_name: oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5
 publication:
   credit: "The split bulb clamp and bolt-on diffuser follow Martin McDoozle\u2019\
@@ -105,7 +108,7 @@ publication:
     id: hardware_screw_socket_cap_hex_head_black_m3_diameter_16_mm_length
     key: screw16
     name: "M3 \xD7 16 socket screw"
-    quantity: 6
+    quantity: 4
   - catalogue: oomp_hardware_screw_version_5
     id: hardware_screw_socket_cap_hex_head_black_m3_diameter_8_mm_length
     key: screw8
@@ -115,7 +118,7 @@ publication:
     id: hardware_nut_m3
     key: nut
     name: M3 hex nut
-    quantity: 10
+    quantity: 8
   - catalogue: oomlout_oomp_version_1_messy
     id: hardware_washer_m3
     key: washer
@@ -127,9 +130,9 @@ publication:
     name: MR16 LED bulb
     quantity: 1
   steps:
-  - action: "Align the two halves of the trumpet. Fit four M3 \xD7 16 mm screws and\
-      \ four nuts through its two seam rails. Their top edges form one circular retaining\
-      \ ring."
+  - action: "Bring the horn halves together. Fit two M3 \xD7 16 mm screws and nuts\
+      \ in the seam holes nearest the diffuser. Leave the two holes nearest the bulb\
+      \ open."
     add:
     - horn_left
     - horn_right
@@ -142,44 +145,43 @@ publication:
     loose_parts:
       horn_left: 1
       horn_right: 1
-      nut: 4
-      screw16: 4
-    title: Join the horn
+      nut: 2
+      screw16: 2
+    title: Join the horn at the wide end
     travel: 8
-  - action: Hold the bulb on the horn axis with its light-emitting face toward the
-      diffuser. Bring the bulb rim close to the horn ring, leaving space for the centre
-      rib of the clamp.
+  - action: Centre the bulb over the round throat with its light-emitting face toward
+      the diffuser. Hold it there while you fit the jaws.
     add:
     - bulb
     lift:
       bulb:
       - 0
       - 0
-      - 7
+      - 5
     loose_parts:
       bulb: 1
-    title: Line up the rims
-  - action: "Bring one jaw in from each side. Seat the bulb lip in the smaller groove\
-      \ and the horn ring in the larger groove. Close the jaws evenly with two M3\
-      \ \xD7 16 mm screws and two nuts."
+    title: Position the bulb
+  - action: "Bring a jaw around each side of the bulb lip and seat its tabs on the\
+      \ rail flats. At each of the two open holes, pass one M3 \xD7 16 mm screw through\
+      \ a jaw tab, both horn halves and the opposite tab. Fit a nut and tighten evenly."
     add:
     - clamp_left
     - clamp_right
-    - jaw_bolts
+    - shared_bolts
     lift:
       clamp_left:
-      - -10
+      - -8
       - 0
       - 0
       clamp_right:
-      - 10
+      - 8
       - 0
       - 0
     loose_parts:
       jaw: 2
       nut: 2
       screw16: 2
-    title: Close the two-groove clamp
+    title: Fasten the jaws through the horn
     travel: 14
   - action: "Lay the sheet on the flange. Use the four M3 half-pitch stations nearest\
       \ the corners. Fit M3 \xD7 8 mm screws with washers against the sheet and nuts\
@@ -205,9 +207,9 @@ publication:
     title: Bolt on the diffuser
     travel: 9
   title: MR16 LED bulb softbox
-ring_axial_play: 0.4
-ring_radial_play: 0.25
 sheet_thickness: 0.5
+tab_pocket_clearance: 0.25
+tab_thickness: 3
 taxonomy_1: oobb
 taxonomy_10: ''
 taxonomy_11: ''
@@ -227,19 +229,11 @@ thing:
   assembly:
   - objects: &id013
     - objects: &id001
-      - h: 2.4
+      - h: 6.199494936611665
         pos:
         - 0
         - 0
-        - 7.000000000000001
-        r: 29.7
-        shape: cylinder
-        type: positive
-      - h: 6.8994949366116645
-        pos:
-        - 0
-        - 0
-        - 7.000000000000001
+        - 7.7
         r: 27.9
         shape: cylinder
         type: positive
@@ -247,7 +241,7 @@ thing:
         - pos:
           - -6
           - -35.9
-          - 12.200000000000001
+          - 12.2
           shape: cube
           size:
           - 12
@@ -313,7 +307,7 @@ thing:
         - pos:
           - -6
           - 25.5
-          - 12.200000000000001
+          - 12.2
           shape: cube
           size:
           - 12
@@ -375,11 +369,31 @@ thing:
           - 0.05
           type: positive
         type: hull
+      - pos:
+        - -36.9
+        - -62.034534130192604
+        - 7.65
+        shape: cube
+        size:
+        - 33.9
+        - 33.9
+        - 12.8
+        type: negative
+      - pos:
+        - -36.9
+        - 28.134534130192606
+        - 7.65
+        shape: cube
+        size:
+        - 33.9
+        - 33.9
+        - 12.8
+        type: negative
       - h: 12.1
         pos:
         - -6.05
         - -32.384534130192606
-        - 16.200000000000003
+        - 16.2
         r: 1.7
         rot:
         - 0
@@ -391,7 +405,7 @@ thing:
         pos:
         - -6.05
         - 32.384534130192606
-        - 16.200000000000003
+        - 16.2
         r: 1.7
         rot:
         - 0
@@ -2625,11 +2639,11 @@ thing:
         - 0
         - 68.5
         type: rotation
-      - h: 6.999494936611664
+      - h: 6.299494936611665
         pos:
         - 0
         - 0
-        - 6.950000000000001
+        - 7.65
         r: 23.5
         shape: cylinder
         type: negative
@@ -2697,164 +2711,291 @@ thing:
   - objects: &id014
     - &id002
       objects:
-      - h: 11.8
-        r: 32.35
-        shape: cylinder
-        type: positive
-      - pos:
-        - -6
-        - -38.35
-        - 0
-        shape: cube
-        size:
-        - 6
-        - 9.0
-        - 11.8
-        type: positive
-      - pos:
-        - -6
-        - 29.35
-        - 0
-        shape: cube
-        size:
-        - 6
-        - 9.0
-        - 11.8
-        type: positive
-      - h: 11.9
-        pos:
-        - 0
-        - 0
-        - -0.05
-        r: 23.5
-        shape: cylinder
-        type: negative
-      - h: 2.2
-        pos:
-        - 0
-        - 0
-        - 3
-        r: 25.5
-        shape: cylinder
-        type: negative
-      - pos:
-        - 0
-        - 0
-        - -6.899494936611665
-        r: 25.5
-        shape: sphere
-        type: negative
-      - h: 2.8
-        pos:
-        - 0
-        - 0
-        - 6.800000000000001
-        r: 29.95
-        shape: cylinder
-        type: negative
-      - h: 5.05
-        pos:
-        - 0
-        - 0
-        - 6.800000000000001
-        r: 28.15
-        shape: cylinder
-        type: negative
-      - h: 32.45
-        pos:
-        - -32.4
-        - -33.85
-        - 5.9
-        r: 1.7
+      - objects:
+        - h: 7.4
+          r: 32.3
+          shape: cylinder
+          type: positive
+        - objects:
+          - pos:
+            - -23.002
+            - -22.249289005158783
+            - 0
+            shape: cube
+            size:
+            - 0.05
+            - 3.4
+            - 7.4
+            type: positive
+          - pos:
+            - -14.526
+            - -31.074210959321192
+            - 0
+            shape: cube
+            size:
+            - 0.05
+            - 5.6
+            - 13.8
+            type: positive
+          type: hull
+        - objects:
+          - pos:
+            - -14.526
+            - -31.074210959321192
+            - 0
+            shape: cube
+            size:
+            - 0.05
+            - 5.6
+            - 13.8
+            type: positive
+          - pos:
+            - -6.05
+            - -36.384534130192606
+            - 0
+            shape: cube
+            size:
+            - 0.05
+            - 8
+            - 20.2
+            type: positive
+          type: hull
+        - objects:
+          - pos:
+            - -6.05
+            - -36.384534130192606
+            - 0
+            shape: cube
+            size:
+            - 0.05
+            - 8
+            - 20.2
+            type: positive
+          - pos:
+            - -3.05
+            - -36.384534130192606
+            - 0
+            shape: cube
+            size:
+            - 0.05
+            - 8
+            - 20.2
+            type: positive
+          type: hull
+        - h: 26.349999999999998
+          pos:
+          - -32.349999999999994
+          - -32.384534130192606
+          - 16.2
+          r: 4.5
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+        - h: 32.349999999999994
+          pos:
+          - -32.3
+          - -32.384534130192606
+          - 16.2
+          r: 1.7
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+        - objects:
+          - pos:
+            - -23.002
+            - 18.849289005158784
+            - 0
+            shape: cube
+            size:
+            - 0.05
+            - 3.4
+            - 7.4
+            type: positive
+          - pos:
+            - -14.526
+            - 25.47421095932119
+            - 0
+            shape: cube
+            size:
+            - 0.05
+            - 5.6
+            - 13.8
+            type: positive
+          type: hull
+        - objects:
+          - pos:
+            - -14.526
+            - 25.47421095932119
+            - 0
+            shape: cube
+            size:
+            - 0.05
+            - 5.6
+            - 13.8
+            type: positive
+          - pos:
+            - -6.05
+            - 28.384534130192606
+            - 0
+            shape: cube
+            size:
+            - 0.05
+            - 8
+            - 20.2
+            type: positive
+          type: hull
+        - objects:
+          - pos:
+            - -6.05
+            - 28.384534130192606
+            - 0
+            shape: cube
+            size:
+            - 0.05
+            - 8
+            - 20.2
+            type: positive
+          - pos:
+            - -3.05
+            - 28.384534130192606
+            - 0
+            shape: cube
+            size:
+            - 0.05
+            - 8
+            - 20.2
+            type: positive
+          type: hull
+        - h: 26.349999999999998
+          pos:
+          - -32.349999999999994
+          - 32.384534130192606
+          - 16.2
+          r: 4.5
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+        - h: 32.349999999999994
+          pos:
+          - -32.3
+          - 32.384534130192606
+          - 16.2
+          r: 1.7
+          rot:
+          - 0
+          - 90
+          - 0
+          shape: cylinder
+          type: negative
+        - h: 7.5
+          pos:
+          - 0
+          - 0
+          - -0.05
+          r: 23.5
+          shape: cylinder
+          type: negative
+        - h: 2.2
+          pos:
+          - 0
+          - 0
+          - 3
+          r: 25.5
+          shape: cylinder
+          type: negative
+        - pos:
+          - 0
+          - 0
+          - -6.899494936611665
+          r: 25.5
+          shape: sphere
+          type: negative
+        - pos:
+          - -0.15
+          - -137.3690682603852
+          - -0.05
+          shape: cube
+          size:
+          - 137.3690682603852
+          - 274.7381365207704
+          - 20.3
+          type: negative
+        - objects:
+          - pos:
+            - -167.5690682603852
+            - -137.3690682603852
+            - -0.05
+            shape: cube
+            size:
+            - 137.3690682603852
+            - 274.7381365207704
+            - 20.3
+            type: positive
+          rot:
+          - 0
+          - 0
+          - -45
+          type: rotation
+          typetype: negative
+        - h: 6.449494936611665
+          pos:
+          - 0
+          - 0
+          - 7.45
+          r: 28.15
+          shape: cylinder
+          type: negative
+        - objects:
+          - h: 0.05
+            pos:
+            - 0
+            - 0
+            - 13.849494936611665
+            r: 28.15
+            shape: cylinder
+            type: positive
+          - pos:
+            - 0
+            - 0
+            - 68.5
+            r: 5.65
+            shape: rounded_rectangle
+            size:
+            - 79.3
+            - 79.3
+            - 0.05
+            type: positive
+          type: hull
+          typetype: negative
         rot:
         - 0
-        - 90
         - 0
-        shape: cylinder
-        type: negative
-      - h: 32.45
-        pos:
-        - -32.4
-        - 33.85
-        - 5.9
-        r: 1.7
-        rot:
-        - 0
-        - 90
-        - 0
-        shape: cylinder
-        type: negative
-      - h: 26.400000000000002
-        pos:
-        - -32.4
-        - -33.85
-        - 5.9
-        r: 3.25
-        rot:
-        - 0
-        - 90
-        - 0
-        shape: cylinder
-        type: negative
-      - h: 26.400000000000002
-        points:
-        - - 3.3486315612998294
-          - 0.0
-        - - 1.6743157806499152
-          - 2.9
-        - - -1.674315780649914
-          - 2.9000000000000004
-        - - -3.3486315612998294
-          - 4.10089092306964e-16
-        - - -1.6743157806499163
-          - -2.8999999999999995
-        - - 1.6743157806499152
-          - -2.9
-        pos:
-        - -32.4
-        - 33.85
-        - 5.9
-        rot:
-        - 0
-        - 90
-        - 0
-        shape: polygon
-        type: negative
-      - pos:
-        - -0.15
-        - -141.4
-        - -0.05
-        shape: cube
-        size:
-        - 141.4
-        - 282.8
-        - 11.9
-        type: negative
-      - pos:
-        - -172.75
-        - -141.4
-        - -0.05
-        shape: cube
-        size:
-        - 141.4
-        - 282.8
-        - 11.9
-        type: negative
+        - 45
+        type: rotation
       pos:
-      - 5.9
+      - 10.1
       - 0
-      - 31.35
+      - 30.199999999999996
       rot:
       - 0
       - -90
       - 0
       type: rotation
     pos: &id003
-    - -31.35
-    - 0
-    - 66.1
+    - -21.354624791833732
+    - -21.354624791833732
+    - 61.9
     rot: &id004
-    - 180
+    - 225
     - -90
     - 0
     type: rotation
@@ -2881,11 +3022,11 @@ thing:
   - objects: &id016
     - *id002
     pos: &id005
-    - 31.35
-    - 0
-    - 66.1
+    - 21.354624791833732
+    - 21.354624791833732
+    - 61.9
     rot: &id006
-    - 180
+    - 225
     - -90
     - 180
     type: rotation
@@ -5103,29 +5244,7 @@ thing:
     - 0
     - 0
     grip: 12
-    group: jaw_bolts
-    length: 16
-    origin:
-    - -6
-    - 33.85
-    - 66.1
-  - axis:
-    - 1
-    - 0
-    - 0
-    grip: 12
-    group: jaw_bolts
-    length: 16
-    origin:
-    - 6
-    - -33.85
-    - 66.1
-  - axis:
-    - -1
-    - 0
-    - 0
-    grip: 12
-    group: horn_bolts
+    group: shared_bolts
     length: 16
     origin:
     - -6
@@ -5136,7 +5255,7 @@ thing:
     - 0
     - 0
     grip: 12
-    group: horn_bolts
+    group: shared_bolts
     length: 16
     origin:
     - 6
@@ -5180,7 +5299,7 @@ thing:
     type: rotation
   - objects: *id014
     pos: &id018
-    - 69.9
+    - 74.1
     - 0
     - 0
     rot:
@@ -5200,7 +5319,7 @@ thing:
     type: rotation
   - objects: *id016
     pos: &id019
-    - 89.7
+    - 102.3
     - 0
     - 0
     rot:
@@ -5227,10 +5346,9 @@ thing:
   directory: parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
   height: 7
   height_mm: 104
-  horn_ring_depth: 2.4
-  horn_ring_projection: 1.8
   id: oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
   jaw_gap: 0.3
+  jaw_print_angle: 45
   kwargs:
     bulb_type: mr16_version_1
     clamp_diameter: 47
@@ -5238,22 +5356,23 @@ thing:
     depth: 72
     filter: ''
     height: 7
-    horn_ring_depth: 2.4
-    horn_ring_projection: 1.8
     jaw_gap: 0.3
+    jaw_print_angle: 45
     lip_axial_play: 0.2
     lip_depth: 2
     modes:
     - 3dpr
     navigation: true
+    neck_end_clearance: 0.3
     oomp_mode: project
     oomp_run: true
     overwrite: true
-    ring_axial_play: 0.4
-    ring_radial_play: 0.25
+    print_flat_depth: 2.1
     save_type: all
     sheet_thickness: 0.5
     studio_renders: true
+    tab_pocket_clearance: 0.25
+    tab_thickness: 3
     taxonomy_1: oobb
     taxonomy_2: part
     taxonomy_3: holder_photo_softbox_led_bulb
@@ -5275,23 +5394,25 @@ thing:
   name_short: Oomlout Holder Photo Softbox Led Bulb
   name_text: Oobb Part Oomlout Oobb Part Holder Photo Softbox Led Bulb Version 5 Softbox
     7 Width 7 Height 72 Depth
+  neck_end_clearance: 0.3
   oobb_details:
     bulb_type: mr16_version_1
     clamp_diameter: 47
     clearance_diameter: 51
     depth: 72
     height: 7
-    horn_ring_depth: 2.4
-    horn_ring_projection: 1.8
     jaw_gap: 0.3
+    jaw_print_angle: 45
     lip_axial_play: 0.2
     lip_depth: 2
+    neck_end_clearance: 0.3
     oobb_type: softbox
-    ring_axial_play: 0.4
-    ring_radial_play: 0.25
+    print_flat_depth: 2.1
     run_scad: true
     run_solidcraft: false
     sheet_thickness: 0.5
+    tab_pocket_clearance: 0.25
+    tab_thickness: 3
     taxonomy_1: oobb
     taxonomy_2: part
     taxonomy_3: holder_photo_softbox_led_bulb
@@ -5303,6 +5424,7 @@ thing:
   oobb_name: softbox
   oobb_type: softbox
   part_number: ''
+  print_flat_depth: 2.1
   print_layout:
     clamp_left: *id018
     clamp_right: *id019
@@ -5347,7 +5469,7 @@ thing:
       id: hardware_screw_socket_cap_hex_head_black_m3_diameter_16_mm_length
       key: screw16
       name: "M3 \xD7 16 socket screw"
-      quantity: 6
+      quantity: 4
     - catalogue: oomp_hardware_screw_version_5
       id: hardware_screw_socket_cap_hex_head_black_m3_diameter_8_mm_length
       key: screw8
@@ -5357,7 +5479,7 @@ thing:
       id: hardware_nut_m3
       key: nut
       name: M3 hex nut
-      quantity: 10
+      quantity: 8
     - catalogue: oomlout_oomp_version_1_messy
       id: hardware_washer_m3
       key: washer
@@ -5369,9 +5491,9 @@ thing:
       name: MR16 LED bulb
       quantity: 1
     steps:
-    - action: "Align the two halves of the trumpet. Fit four M3 \xD7 16 mm screws\
-        \ and four nuts through its two seam rails. Their top edges form one circular\
-        \ retaining ring."
+    - action: "Bring the horn halves together. Fit two M3 \xD7 16 mm screws and nuts\
+        \ in the seam holes nearest the diffuser. Leave the two holes nearest the\
+        \ bulb open."
       add:
       - horn_left
       - horn_right
@@ -5384,44 +5506,44 @@ thing:
       loose_parts:
         horn_left: 1
         horn_right: 1
-        nut: 4
-        screw16: 4
-      title: Join the horn
+        nut: 2
+        screw16: 2
+      title: Join the horn at the wide end
       travel: 8
-    - action: Hold the bulb on the horn axis with its light-emitting face toward the
-        diffuser. Bring the bulb rim close to the horn ring, leaving space for the
-        centre rib of the clamp.
+    - action: Centre the bulb over the round throat with its light-emitting face toward
+        the diffuser. Hold it there while you fit the jaws.
       add:
       - bulb
       lift:
         bulb:
         - 0
         - 0
-        - 7
+        - 5
       loose_parts:
         bulb: 1
-      title: Line up the rims
-    - action: "Bring one jaw in from each side. Seat the bulb lip in the smaller groove\
-        \ and the horn ring in the larger groove. Close the jaws evenly with two M3\
-        \ \xD7 16 mm screws and two nuts."
+      title: Position the bulb
+    - action: "Bring a jaw around each side of the bulb lip and seat its tabs on the\
+        \ rail flats. At each of the two open holes, pass one M3 \xD7 16 mm screw\
+        \ through a jaw tab, both horn halves and the opposite tab. Fit a nut and\
+        \ tighten evenly."
       add:
       - clamp_left
       - clamp_right
-      - jaw_bolts
+      - shared_bolts
       lift:
         clamp_left:
-        - -10
+        - -8
         - 0
         - 0
         clamp_right:
-        - 10
+        - 8
         - 0
         - 0
       loose_parts:
         jaw: 2
         nut: 2
         screw16: 2
-      title: Close the two-groove clamp
+      title: Fasten the jaws through the horn
       travel: 14
     - action: "Lay the sheet on the flange. Use the four M3 half-pitch stations nearest\
         \ the corners. Fit M3 \xD7 8 mm screws with washers against the sheet and\
@@ -5447,11 +5569,11 @@ thing:
       title: Bolt on the diffuser
       travel: 9
     title: MR16 LED bulb softbox
-  ring_axial_play: 0.4
-  ring_radial_play: 0.25
   sheet_thickness: 0.5
   short_name: ''
   size: oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5_softbox
+  tab_pocket_clearance: 0.25
+  tab_thickness: 3
   taxonomy_1: oobb
   taxonomy_10: ''
   taxonomy_11: ''

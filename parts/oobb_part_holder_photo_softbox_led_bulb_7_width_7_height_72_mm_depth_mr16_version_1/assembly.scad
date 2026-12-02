@@ -255,7 +255,7 @@ difference() {
 												hull() {
 													difference() {
 														union() {
-															translate(v = [-6, -35.9, 12.200000000000001]) {
+															translate(v = [-6, -35.9, 12.2]) {
 																cube(size = [12, 10.4, 0.05]);
 															}
 															translate(v = [-6, -35.9, 13.849494936611665]) {
@@ -306,7 +306,7 @@ difference() {
 												hull() {
 													difference() {
 														union() {
-															translate(v = [-6, 25.5, 12.200000000000001]) {
+															translate(v = [-6, 25.5, 12.2]) {
 																cube(size = [12, 10.4, 0.05]);
 															}
 															translate(v = [-6, 25.5, 13.849494936611665]) {
@@ -382,11 +382,8 @@ difference() {
 												}
 											}
 										}
-										translate(v = [0, 0, 7.000000000000001]) {
-											cylinder(h = 2.4, r = 29.7);
-										}
-										translate(v = [0, 0, 7.000000000000001]) {
-											cylinder(h = 6.8994949366116645, r = 27.9);
+										translate(v = [0, 0, 7.7]) {
+											cylinder(h = 6.199494936611665, r = 27.9);
 										}
 									}
 									union() {
@@ -420,12 +417,18 @@ difference() {
 												}
 											}
 										}
-										translate(v = [-6.05, -32.384534130192606, 16.200000000000003]) {
+										translate(v = [-36.9, -62.034534130192604, 7.65]) {
+											cube(size = [33.9, 33.9, 12.8]);
+										}
+										translate(v = [-36.9, 28.134534130192606, 7.65]) {
+											cube(size = [33.9, 33.9, 12.8]);
+										}
+										translate(v = [-6.05, -32.384534130192606, 16.2]) {
 											rotate(a = [0, 90, 0]) {
 												cylinder(h = 12.1, r = 1.7);
 											}
 										}
-										translate(v = [-6.05, 32.384534130192606, 16.200000000000003]) {
+										translate(v = [-6.05, 32.384534130192606, 16.2]) {
 											rotate(a = [0, 90, 0]) {
 												cylinder(h = 12.1, r = 1.7);
 											}
@@ -440,8 +443,8 @@ difference() {
 												cylinder(h = 12.1, r = 1.7);
 											}
 										}
-										translate(v = [0, 0, 6.950000000000001]) {
-											cylinder(h = 6.999494936611664, r = 23.5);
+										translate(v = [0, 0, 7.65]) {
+											cylinder(h = 6.299494936611665, r = 23.5);
 										}
 										translate(v = [0, 0, 68.5]) {
 											hull() {
@@ -471,67 +474,206 @@ difference() {
 				}
 			}
 		}
-		translate(v = [-31.35, 0, 66.1]) {
-			rotate(a = [180, -90, 0]) {
+		translate(v = [-21.354624791833732, -21.354624791833732, 61.9]) {
+			rotate(a = [225, -90, 0]) {
 				difference() {
 					union() {
-						translate(v = [5.9, 0, 31.35]) {
+						translate(v = [10.1, 0, 30.199999999999996]) {
 							rotate(a = [0, -90, 0]) {
 								difference() {
 									union() {
-										cylinder(h = 11.8, r = 32.35);
-										translate(v = [-6, -38.35, 0]) {
-											cube(size = [6, 9.0, 11.8]);
-										}
-										translate(v = [-6, 29.35, 0]) {
-											cube(size = [6, 9.0, 11.8]);
-										}
-									}
-									union() {
-										translate(v = [0, 0, -0.05]) {
-											cylinder(h = 11.9, r = 23.5);
-										}
-										translate(v = [0, 0, 3]) {
-											cylinder(h = 2.2, r = 25.5);
-										}
-										translate(v = [0, 0, -6.899494936611665]) {
-											sphere(r = 25.5);
-										}
-										translate(v = [0, 0, 6.800000000000001]) {
-											cylinder(h = 2.8, r = 29.95);
-										}
-										translate(v = [0, 0, 6.800000000000001]) {
-											cylinder(h = 5.05, r = 28.15);
-										}
-										translate(v = [-32.4, -33.85, 5.9]) {
-											rotate(a = [0, 90, 0]) {
-												cylinder(h = 32.45, r = 1.7);
-											}
-										}
-										translate(v = [-32.4, 33.85, 5.9]) {
-											rotate(a = [0, 90, 0]) {
-												cylinder(h = 32.45, r = 1.7);
-											}
-										}
-										translate(v = [-32.4, -33.85, 5.9]) {
-											rotate(a = [0, 90, 0]) {
-												cylinder(h = 26.400000000000002, r = 3.25);
-											}
-										}
-										translate(v = [-32.4, 33.85, 5.9]) {
-											rotate(a = [0, 90, 0]) {
-												linear_extrude(height = 26.400000000000002) {
-													polygon(points = [[3.3486315612998294, 0.0], [1.6743157806499152, 2.9], [-1.674315780649914, 2.9000000000000004], [-3.3486315612998294, 4.10089092306964e-16], [-1.6743157806499163, -2.8999999999999995], [1.6743157806499152, -2.9]]);
+										translate(v = [0, 0, 0]) {
+											rotate(a = [0, 0, 45]) {
+												difference() {
+													union() {
+														translate(v = [0, 0, 0]) {
+															rotate(a = [0, 0, 0]) {
+																hull() {
+																	difference() {
+																		union() {
+																			translate(v = [-23.002, -22.249289005158783, 0]) {
+																				cube(size = [0.05, 3.4, 7.4]);
+																			}
+																			translate(v = [-14.526, -31.074210959321192, 0]) {
+																				cube(size = [0.05, 5.6, 13.8]);
+																			}
+																		}
+																		union();
+																	}
+																}
+															}
+														}
+														translate(v = [0, 0, 0]) {
+															rotate(a = [0, 0, 0]) {
+																hull() {
+																	difference() {
+																		union() {
+																			translate(v = [-14.526, -31.074210959321192, 0]) {
+																				cube(size = [0.05, 5.6, 13.8]);
+																			}
+																			translate(v = [-6.05, -36.384534130192606, 0]) {
+																				cube(size = [0.05, 8, 20.2]);
+																			}
+																		}
+																		union();
+																	}
+																}
+															}
+														}
+														translate(v = [0, 0, 0]) {
+															rotate(a = [0, 0, 0]) {
+																hull() {
+																	difference() {
+																		union() {
+																			translate(v = [-6.05, -36.384534130192606, 0]) {
+																				cube(size = [0.05, 8, 20.2]);
+																			}
+																			translate(v = [-3.05, -36.384534130192606, 0]) {
+																				cube(size = [0.05, 8, 20.2]);
+																			}
+																		}
+																		union();
+																	}
+																}
+															}
+														}
+														translate(v = [0, 0, 0]) {
+															rotate(a = [0, 0, 0]) {
+																hull() {
+																	difference() {
+																		union() {
+																			translate(v = [-23.002, 18.849289005158784, 0]) {
+																				cube(size = [0.05, 3.4, 7.4]);
+																			}
+																			translate(v = [-14.526, 25.47421095932119, 0]) {
+																				cube(size = [0.05, 5.6, 13.8]);
+																			}
+																		}
+																		union();
+																	}
+																}
+															}
+														}
+														translate(v = [0, 0, 0]) {
+															rotate(a = [0, 0, 0]) {
+																hull() {
+																	difference() {
+																		union() {
+																			translate(v = [-14.526, 25.47421095932119, 0]) {
+																				cube(size = [0.05, 5.6, 13.8]);
+																			}
+																			translate(v = [-6.05, 28.384534130192606, 0]) {
+																				cube(size = [0.05, 8, 20.2]);
+																			}
+																		}
+																		union();
+																	}
+																}
+															}
+														}
+														translate(v = [0, 0, 0]) {
+															rotate(a = [0, 0, 0]) {
+																hull() {
+																	difference() {
+																		union() {
+																			translate(v = [-6.05, 28.384534130192606, 0]) {
+																				cube(size = [0.05, 8, 20.2]);
+																			}
+																			translate(v = [-3.05, 28.384534130192606, 0]) {
+																				cube(size = [0.05, 8, 20.2]);
+																			}
+																		}
+																		union();
+																	}
+																}
+															}
+														}
+														cylinder(h = 7.4, r = 32.3);
+													}
+													union() {
+														translate(v = [0, 0, 0]) {
+															rotate(a = [0, 0, -45]) {
+																difference() {
+																	union() {
+																		translate(v = [-167.5690682603852, -137.3690682603852, -0.05]) {
+																			cube(size = [137.3690682603852, 274.7381365207704, 20.3]);
+																		}
+																	}
+																	union();
+																}
+															}
+														}
+														translate(v = [0, 0, 0]) {
+															rotate(a = [0, 0, 0]) {
+																hull() {
+																	difference() {
+																		union() {
+																			translate(v = [0, 0, 13.849494936611665]) {
+																				cylinder(h = 0.05, r = 28.15);
+																			}
+																			translate(v = [0, 0, 68.5]) {
+																				hull() {
+																					translate(v = [-34.0, 34.0, 0]) {
+																						cylinder(h = 0.05, r = 5.65);
+																					}
+																					translate(v = [34.0, 34.0, 0]) {
+																						cylinder(h = 0.05, r = 5.65);
+																					}
+																					translate(v = [-34.0, -34.0, 0]) {
+																						cylinder(h = 0.05, r = 5.65);
+																					}
+																					translate(v = [34.0, -34.0, 0]) {
+																						cylinder(h = 0.05, r = 5.65);
+																					}
+																				}
+																			}
+																		}
+																		union();
+																	}
+																}
+															}
+														}
+														translate(v = [-32.349999999999994, -32.384534130192606, 16.2]) {
+															rotate(a = [0, 90, 0]) {
+																cylinder(h = 26.349999999999998, r = 4.5);
+															}
+														}
+														translate(v = [-32.3, -32.384534130192606, 16.2]) {
+															rotate(a = [0, 90, 0]) {
+																cylinder(h = 32.349999999999994, r = 1.7);
+															}
+														}
+														translate(v = [-32.349999999999994, 32.384534130192606, 16.2]) {
+															rotate(a = [0, 90, 0]) {
+																cylinder(h = 26.349999999999998, r = 4.5);
+															}
+														}
+														translate(v = [-32.3, 32.384534130192606, 16.2]) {
+															rotate(a = [0, 90, 0]) {
+																cylinder(h = 32.349999999999994, r = 1.7);
+															}
+														}
+														translate(v = [0, 0, -0.05]) {
+															cylinder(h = 7.5, r = 23.5);
+														}
+														translate(v = [0, 0, 3]) {
+															cylinder(h = 2.2, r = 25.5);
+														}
+														translate(v = [0, 0, -6.899494936611665]) {
+															sphere(r = 25.5);
+														}
+														translate(v = [-0.15, -137.3690682603852, -0.05]) {
+															cube(size = [137.3690682603852, 274.7381365207704, 20.3]);
+														}
+														translate(v = [0, 0, 7.45]) {
+															cylinder(h = 6.449494936611665, r = 28.15);
+														}
+													}
 												}
 											}
 										}
-										translate(v = [-0.15, -141.4, -0.05]) {
-											cube(size = [141.4, 282.8, 11.9]);
-										}
-										translate(v = [-172.75, -141.4, -0.05]) {
-											cube(size = [141.4, 282.8, 11.9]);
-										}
 									}
+									union();
 								}
 							}
 						}
@@ -793,7 +935,7 @@ difference() {
 												hull() {
 													difference() {
 														union() {
-															translate(v = [-6, -35.9, 12.200000000000001]) {
+															translate(v = [-6, -35.9, 12.2]) {
 																cube(size = [12, 10.4, 0.05]);
 															}
 															translate(v = [-6, -35.9, 13.849494936611665]) {
@@ -844,7 +986,7 @@ difference() {
 												hull() {
 													difference() {
 														union() {
-															translate(v = [-6, 25.5, 12.200000000000001]) {
+															translate(v = [-6, 25.5, 12.2]) {
 																cube(size = [12, 10.4, 0.05]);
 															}
 															translate(v = [-6, 25.5, 13.849494936611665]) {
@@ -920,11 +1062,8 @@ difference() {
 												}
 											}
 										}
-										translate(v = [0, 0, 7.000000000000001]) {
-											cylinder(h = 2.4, r = 29.7);
-										}
-										translate(v = [0, 0, 7.000000000000001]) {
-											cylinder(h = 6.8994949366116645, r = 27.9);
+										translate(v = [0, 0, 7.7]) {
+											cylinder(h = 6.199494936611665, r = 27.9);
 										}
 									}
 									union() {
@@ -958,12 +1097,18 @@ difference() {
 												}
 											}
 										}
-										translate(v = [-6.05, -32.384534130192606, 16.200000000000003]) {
+										translate(v = [-36.9, -62.034534130192604, 7.65]) {
+											cube(size = [33.9, 33.9, 12.8]);
+										}
+										translate(v = [-36.9, 28.134534130192606, 7.65]) {
+											cube(size = [33.9, 33.9, 12.8]);
+										}
+										translate(v = [-6.05, -32.384534130192606, 16.2]) {
 											rotate(a = [0, 90, 0]) {
 												cylinder(h = 12.1, r = 1.7);
 											}
 										}
-										translate(v = [-6.05, 32.384534130192606, 16.200000000000003]) {
+										translate(v = [-6.05, 32.384534130192606, 16.2]) {
 											rotate(a = [0, 90, 0]) {
 												cylinder(h = 12.1, r = 1.7);
 											}
@@ -978,8 +1123,8 @@ difference() {
 												cylinder(h = 12.1, r = 1.7);
 											}
 										}
-										translate(v = [0, 0, 6.950000000000001]) {
-											cylinder(h = 6.999494936611664, r = 23.5);
+										translate(v = [0, 0, 7.65]) {
+											cylinder(h = 6.299494936611665, r = 23.5);
 										}
 										translate(v = [0, 0, 68.5]) {
 											hull() {
@@ -1009,67 +1154,206 @@ difference() {
 				}
 			}
 		}
-		translate(v = [31.35, 0, 66.1]) {
-			rotate(a = [180, -90, 180]) {
+		translate(v = [21.354624791833732, 21.354624791833732, 61.9]) {
+			rotate(a = [225, -90, 180]) {
 				difference() {
 					union() {
-						translate(v = [5.9, 0, 31.35]) {
+						translate(v = [10.1, 0, 30.199999999999996]) {
 							rotate(a = [0, -90, 0]) {
 								difference() {
 									union() {
-										cylinder(h = 11.8, r = 32.35);
-										translate(v = [-6, -38.35, 0]) {
-											cube(size = [6, 9.0, 11.8]);
-										}
-										translate(v = [-6, 29.35, 0]) {
-											cube(size = [6, 9.0, 11.8]);
-										}
-									}
-									union() {
-										translate(v = [0, 0, -0.05]) {
-											cylinder(h = 11.9, r = 23.5);
-										}
-										translate(v = [0, 0, 3]) {
-											cylinder(h = 2.2, r = 25.5);
-										}
-										translate(v = [0, 0, -6.899494936611665]) {
-											sphere(r = 25.5);
-										}
-										translate(v = [0, 0, 6.800000000000001]) {
-											cylinder(h = 2.8, r = 29.95);
-										}
-										translate(v = [0, 0, 6.800000000000001]) {
-											cylinder(h = 5.05, r = 28.15);
-										}
-										translate(v = [-32.4, -33.85, 5.9]) {
-											rotate(a = [0, 90, 0]) {
-												cylinder(h = 32.45, r = 1.7);
-											}
-										}
-										translate(v = [-32.4, 33.85, 5.9]) {
-											rotate(a = [0, 90, 0]) {
-												cylinder(h = 32.45, r = 1.7);
-											}
-										}
-										translate(v = [-32.4, -33.85, 5.9]) {
-											rotate(a = [0, 90, 0]) {
-												cylinder(h = 26.400000000000002, r = 3.25);
-											}
-										}
-										translate(v = [-32.4, 33.85, 5.9]) {
-											rotate(a = [0, 90, 0]) {
-												linear_extrude(height = 26.400000000000002) {
-													polygon(points = [[3.3486315612998294, 0.0], [1.6743157806499152, 2.9], [-1.674315780649914, 2.9000000000000004], [-3.3486315612998294, 4.10089092306964e-16], [-1.6743157806499163, -2.8999999999999995], [1.6743157806499152, -2.9]]);
+										translate(v = [0, 0, 0]) {
+											rotate(a = [0, 0, 45]) {
+												difference() {
+													union() {
+														translate(v = [0, 0, 0]) {
+															rotate(a = [0, 0, 0]) {
+																hull() {
+																	difference() {
+																		union() {
+																			translate(v = [-23.002, -22.249289005158783, 0]) {
+																				cube(size = [0.05, 3.4, 7.4]);
+																			}
+																			translate(v = [-14.526, -31.074210959321192, 0]) {
+																				cube(size = [0.05, 5.6, 13.8]);
+																			}
+																		}
+																		union();
+																	}
+																}
+															}
+														}
+														translate(v = [0, 0, 0]) {
+															rotate(a = [0, 0, 0]) {
+																hull() {
+																	difference() {
+																		union() {
+																			translate(v = [-14.526, -31.074210959321192, 0]) {
+																				cube(size = [0.05, 5.6, 13.8]);
+																			}
+																			translate(v = [-6.05, -36.384534130192606, 0]) {
+																				cube(size = [0.05, 8, 20.2]);
+																			}
+																		}
+																		union();
+																	}
+																}
+															}
+														}
+														translate(v = [0, 0, 0]) {
+															rotate(a = [0, 0, 0]) {
+																hull() {
+																	difference() {
+																		union() {
+																			translate(v = [-6.05, -36.384534130192606, 0]) {
+																				cube(size = [0.05, 8, 20.2]);
+																			}
+																			translate(v = [-3.05, -36.384534130192606, 0]) {
+																				cube(size = [0.05, 8, 20.2]);
+																			}
+																		}
+																		union();
+																	}
+																}
+															}
+														}
+														translate(v = [0, 0, 0]) {
+															rotate(a = [0, 0, 0]) {
+																hull() {
+																	difference() {
+																		union() {
+																			translate(v = [-23.002, 18.849289005158784, 0]) {
+																				cube(size = [0.05, 3.4, 7.4]);
+																			}
+																			translate(v = [-14.526, 25.47421095932119, 0]) {
+																				cube(size = [0.05, 5.6, 13.8]);
+																			}
+																		}
+																		union();
+																	}
+																}
+															}
+														}
+														translate(v = [0, 0, 0]) {
+															rotate(a = [0, 0, 0]) {
+																hull() {
+																	difference() {
+																		union() {
+																			translate(v = [-14.526, 25.47421095932119, 0]) {
+																				cube(size = [0.05, 5.6, 13.8]);
+																			}
+																			translate(v = [-6.05, 28.384534130192606, 0]) {
+																				cube(size = [0.05, 8, 20.2]);
+																			}
+																		}
+																		union();
+																	}
+																}
+															}
+														}
+														translate(v = [0, 0, 0]) {
+															rotate(a = [0, 0, 0]) {
+																hull() {
+																	difference() {
+																		union() {
+																			translate(v = [-6.05, 28.384534130192606, 0]) {
+																				cube(size = [0.05, 8, 20.2]);
+																			}
+																			translate(v = [-3.05, 28.384534130192606, 0]) {
+																				cube(size = [0.05, 8, 20.2]);
+																			}
+																		}
+																		union();
+																	}
+																}
+															}
+														}
+														cylinder(h = 7.4, r = 32.3);
+													}
+													union() {
+														translate(v = [0, 0, 0]) {
+															rotate(a = [0, 0, -45]) {
+																difference() {
+																	union() {
+																		translate(v = [-167.5690682603852, -137.3690682603852, -0.05]) {
+																			cube(size = [137.3690682603852, 274.7381365207704, 20.3]);
+																		}
+																	}
+																	union();
+																}
+															}
+														}
+														translate(v = [0, 0, 0]) {
+															rotate(a = [0, 0, 0]) {
+																hull() {
+																	difference() {
+																		union() {
+																			translate(v = [0, 0, 13.849494936611665]) {
+																				cylinder(h = 0.05, r = 28.15);
+																			}
+																			translate(v = [0, 0, 68.5]) {
+																				hull() {
+																					translate(v = [-34.0, 34.0, 0]) {
+																						cylinder(h = 0.05, r = 5.65);
+																					}
+																					translate(v = [34.0, 34.0, 0]) {
+																						cylinder(h = 0.05, r = 5.65);
+																					}
+																					translate(v = [-34.0, -34.0, 0]) {
+																						cylinder(h = 0.05, r = 5.65);
+																					}
+																					translate(v = [34.0, -34.0, 0]) {
+																						cylinder(h = 0.05, r = 5.65);
+																					}
+																				}
+																			}
+																		}
+																		union();
+																	}
+																}
+															}
+														}
+														translate(v = [-32.349999999999994, -32.384534130192606, 16.2]) {
+															rotate(a = [0, 90, 0]) {
+																cylinder(h = 26.349999999999998, r = 4.5);
+															}
+														}
+														translate(v = [-32.3, -32.384534130192606, 16.2]) {
+															rotate(a = [0, 90, 0]) {
+																cylinder(h = 32.349999999999994, r = 1.7);
+															}
+														}
+														translate(v = [-32.349999999999994, 32.384534130192606, 16.2]) {
+															rotate(a = [0, 90, 0]) {
+																cylinder(h = 26.349999999999998, r = 4.5);
+															}
+														}
+														translate(v = [-32.3, 32.384534130192606, 16.2]) {
+															rotate(a = [0, 90, 0]) {
+																cylinder(h = 32.349999999999994, r = 1.7);
+															}
+														}
+														translate(v = [0, 0, -0.05]) {
+															cylinder(h = 7.5, r = 23.5);
+														}
+														translate(v = [0, 0, 3]) {
+															cylinder(h = 2.2, r = 25.5);
+														}
+														translate(v = [0, 0, -6.899494936611665]) {
+															sphere(r = 25.5);
+														}
+														translate(v = [-0.15, -137.3690682603852, -0.05]) {
+															cube(size = [137.3690682603852, 274.7381365207704, 20.3]);
+														}
+														translate(v = [0, 0, 7.45]) {
+															cylinder(h = 6.449494936611665, r = 28.15);
+														}
+													}
 												}
 											}
 										}
-										translate(v = [-0.15, -141.4, -0.05]) {
-											cube(size = [141.4, 282.8, 11.9]);
-										}
-										translate(v = [-172.75, -141.4, -0.05]) {
-											cube(size = [141.4, 282.8, 11.9]);
-										}
 									}
+									union();
 								}
 							}
 						}

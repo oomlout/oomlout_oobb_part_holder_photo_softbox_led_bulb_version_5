@@ -22,11 +22,12 @@ Full OOMP ID `oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_dep
 | Light opening | 74 × 74 mm |
 | Overall depth / diffuser | 72 mm / 0.5 mm |
 | Bulb groove | Ø51 mm pocket, Ø47 mm shoulders, 2 mm bulb lip |
-| Horn ring | Ø59.4 × 2.4 mm |
-| Horn groove allowance | 0.25 mm per side, 0.4 mm total axially |
+| Clamp tabs | 3 mm thick at the screw seats |
+| Clamp attachment | Two shared M3 × 16 mm screws through the bulb-end rail holes |
+| Jaw print orientation | On the side flat, rotated 45° about the bulb axis. The bulb axis is parallel to the bed. |
 | Bulb groove allowance / nominal jaw split | 0.2 mm axially / 0.3 mm |
 
-[![Axial section through both retaining grooves](thumbnails/clamp_section.png)](renders/clamp_section.png)
+[![Sections through the bulb seat and shared joining screw](thumbnails/clamp_section.png)](renders/clamp_section.png)
 
 [Assembly contact sheet](renders/assembly_contact_sheet.png) · [Parts and fit contact sheet](renders/parts_contact_sheet.png) · [Individual renders](renders/)
 
@@ -39,11 +40,10 @@ clearance_diameter: 51
 depth: 72
 directory: parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
 height: 7
-horn_ring_depth: 2.4
-horn_ring_projection: 1.8
 id: oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
 id_oobb: oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
 jaw_gap: 0.3
+jaw_print_angle: 45
 kwargs:
   bulb_type: mr16_version_1
   clamp_diameter: 47
@@ -51,21 +51,22 @@ kwargs:
   depth: 72
   filter: ''
   height: 7
-  horn_ring_depth: 2.4
-  horn_ring_projection: 1.8
   jaw_gap: 0.3
+  jaw_print_angle: 45
   lip_axial_play: 0.2
   lip_depth: 2
   modes:
   - 3dpr
   navigation: true
+  neck_end_clearance: 0.3
   oomp_mode: project
   oomp_run: true
   overwrite: true
-  ring_axial_play: 0.4
-  ring_radial_play: 0.25
+  print_flat_depth: 2.1
   sheet_thickness: 0.5
   studio_renders: true
+  tab_pocket_clearance: 0.25
+  tab_thickness: 3
   taxonomy_1: oobb
   taxonomy_2: part
   taxonomy_3: holder_photo_softbox_led_bulb
@@ -81,23 +82,25 @@ lip_depth: 2
 md5: ae84ef3f528d46341525a0f9bf4d80e8
 md5_6_alpha: 6t52n
 name: MR16 LED bulb softbox
+neck_end_clearance: 0.3
 oobb_details:
   bulb_type: mr16_version_1
   clamp_diameter: 47
   clearance_diameter: 51
   depth: 72
   height: 7
-  horn_ring_depth: 2.4
-  horn_ring_projection: 1.8
   jaw_gap: 0.3
+  jaw_print_angle: 45
   lip_axial_play: 0.2
   lip_depth: 2
+  neck_end_clearance: 0.3
   oobb_type: softbox
-  ring_axial_play: 0.4
-  ring_radial_play: 0.25
+  print_flat_depth: 2.1
   run_scad: true
   run_solidcraft: false
   sheet_thickness: 0.5
+  tab_pocket_clearance: 0.25
+  tab_thickness: 3
   taxonomy_1: oobb
   taxonomy_2: part
   taxonomy_3: holder_photo_softbox_led_bulb
@@ -108,6 +111,7 @@ oobb_details:
   width: 7
 oobb_name: softbox
 oobb_type: softbox
+print_flat_depth: 2.1
 project_name: oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5
 publication:
   credit: "The split bulb clamp and bolt-on diffuser follow Martin McDoozle\u2019\
@@ -140,7 +144,7 @@ publication:
     id: hardware_screw_socket_cap_hex_head_black_m3_diameter_16_mm_length
     key: screw16
     name: "M3 \xD7 16 socket screw"
-    quantity: 6
+    quantity: 4
   - catalogue: oomp_hardware_screw_version_5
     id: hardware_screw_socket_cap_hex_head_black_m3_diameter_8_mm_length
     key: screw8
@@ -150,7 +154,7 @@ publication:
     id: hardware_nut_m3
     key: nut
     name: M3 hex nut
-    quantity: 10
+    quantity: 8
   - catalogue: oomlout_oomp_version_1_messy
     id: hardware_washer_m3
     key: washer
@@ -162,9 +166,9 @@ publication:
     name: MR16 LED bulb
     quantity: 1
   steps:
-  - action: "Align the two halves of the trumpet. Fit four M3 \xD7 16 mm screws and\
-      \ four nuts through its two seam rails. Their top edges form one circular retaining\
-      \ ring."
+  - action: "Bring the horn halves together. Fit two M3 \xD7 16 mm screws and nuts\
+      \ in the seam holes nearest the diffuser. Leave the two holes nearest the bulb\
+      \ open."
     add:
     - horn_left
     - horn_right
@@ -177,44 +181,43 @@ publication:
     loose_parts:
       horn_left: 1
       horn_right: 1
-      nut: 4
-      screw16: 4
-    title: Join the horn
+      nut: 2
+      screw16: 2
+    title: Join the horn at the wide end
     travel: 8
-  - action: Hold the bulb on the horn axis with its light-emitting face toward the
-      diffuser. Bring the bulb rim close to the horn ring, leaving space for the centre
-      rib of the clamp.
+  - action: Centre the bulb over the round throat with its light-emitting face toward
+      the diffuser. Hold it there while you fit the jaws.
     add:
     - bulb
     lift:
       bulb:
       - 0
       - 0
-      - 7
+      - 5
     loose_parts:
       bulb: 1
-    title: Line up the rims
-  - action: "Bring one jaw in from each side. Seat the bulb lip in the smaller groove\
-      \ and the horn ring in the larger groove. Close the jaws evenly with two M3\
-      \ \xD7 16 mm screws and two nuts."
+    title: Position the bulb
+  - action: "Bring a jaw around each side of the bulb lip and seat its tabs on the\
+      \ rail flats. At each of the two open holes, pass one M3 \xD7 16 mm screw through\
+      \ a jaw tab, both horn halves and the opposite tab. Fit a nut and tighten evenly."
     add:
     - clamp_left
     - clamp_right
-    - jaw_bolts
+    - shared_bolts
     lift:
       clamp_left:
-      - -10
+      - -8
       - 0
       - 0
       clamp_right:
-      - 10
+      - 8
       - 0
       - 0
     loose_parts:
       jaw: 2
       nut: 2
       screw16: 2
-    title: Close the two-groove clamp
+    title: Fasten the jaws through the horn
     travel: 14
   - action: "Lay the sheet on the flange. Use the four M3 half-pitch stations nearest\
       \ the corners. Fit M3 \xD7 8 mm screws with washers against the sheet and nuts\
@@ -240,9 +243,9 @@ publication:
     title: Bolt on the diffuser
     travel: 9
   title: MR16 LED bulb softbox
-ring_axial_play: 0.4
-ring_radial_play: 0.25
 sheet_thickness: 0.5
+tab_pocket_clearance: 0.25
+tab_thickness: 3
 taxonomy_1: oobb
 taxonomy_10: ''
 taxonomy_11: ''
@@ -273,9 +276,9 @@ Quantities are for one complete softbox.
 | Right horn half | 1 | [horn_right.stl](horn_right.stl) |
 | Clamp jaw | 2 | [clamp_left.stl](clamp_left.stl) · [clamp_right.stl](clamp_right.stl) |
 | Diffuser sheet | 1 | [diffuser.stl](diffuser.stl) |
-| M3 × 16 socket screw | 6 | [OOMP record](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_16_mm_length) · 9c4u5 |
+| M3 × 16 socket screw | 4 | [OOMP record](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_16_mm_length) · 9c4u5 |
 | M3 × 8 socket screw | 4 | [OOMP record](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_8_mm_length) · 6kasl |
-| M3 hex nut | 10 | [OOMP record](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3) · 3vb5b |
+| M3 hex nut | 8 | [OOMP record](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3) · 3vb5b |
 | M3 flat washer | 4 | [OOMP record](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_washer_m3) · 4ggc6 |
 | MR16 LED bulb | 1 | Supply a bulb matching the rim dimensions above. |
 
@@ -287,17 +290,19 @@ Quantities are for one complete softbox.
 
 [Open the assembly guide](https://oomlout.github.io/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/) · [Download PDF](assembly/assembly_instructions.pdf?raw=1) · [Download offline HTML](assembly/assembly_instructions.html?raw=1)
 
-Print the horns flange-down, the jaws on their outer flats and the diffuser flat in translucent material. Check the bulb rim against the stated dimensions. Physical fit and thermal performance have yet to be tested.
+Use the matching horn halves supplied here. Their narrow rail flats make room for the tabs within the original M3 × 16 mm screw length. The diffuser and its face hardware carry over from the previous design.
 
-1. **Join the horn.** Align the two halves of the trumpet. Fit four M3 × 16 mm screws and four nuts through its two seam rails. Their top edges form one circular retaining ring.
+Print the horns flange-down, the jaws on their side flats and the translucent diffuser flat. The supplied P1S plate has supports turned off. Check the bulb rim against the stated dimensions. Physical fit and thermal performance have yet to be tested.
+
+1. **Join the horn at the wide end.** Bring the horn halves together. Fit two M3 × 16 mm screws and nuts in the seam holes nearest the diffuser. Leave the two holes nearest the bulb open.
 
    [![CAD assembly step 1](thumbnails/step_01.png)](assembly/cards/step_01.png)
 
-2. **Line up the rims.** Hold the bulb on the horn axis with its light-emitting face toward the diffuser. Bring the bulb rim close to the horn ring, leaving space for the centre rib of the clamp.
+2. **Position the bulb.** Centre the bulb over the round throat with its light-emitting face toward the diffuser. Hold it there while you fit the jaws.
 
    [![CAD assembly step 2](thumbnails/step_02.png)](assembly/cards/step_02.png)
 
-3. **Close the two-groove clamp.** Bring one jaw in from each side. Seat the bulb lip in the smaller groove and the horn ring in the larger groove. Close the jaws evenly with two M3 × 16 mm screws and two nuts.
+3. **Fasten the jaws through the horn.** Bring a jaw around each side of the bulb lip and seat its tabs on the rail flats. At each of the two open holes, pass one M3 × 16 mm screw through a jaw tab, both horn halves and the opposite tab. Fit a nut and tighten evenly.
 
    [![CAD assembly step 3](thumbnails/step_03.png)](assembly/cards/step_03.png)
 

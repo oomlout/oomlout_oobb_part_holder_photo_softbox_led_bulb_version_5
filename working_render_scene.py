@@ -203,8 +203,8 @@ def render_view(**kwargs):
     eye = Vector(view["eye"]).normalized()
     groups = {
         "assembled": ("horn_left", "horn_right", "clamp_left", "clamp_right", "diffuser",
-                      "jaw_bolts", "horn_bolts", "mount_bolts", "face_bolts"),
-        "open": ("horn_left", "horn_right", "clamp_left", "clamp_right", "jaw_bolts", "horn_bolts", "mount_bolts"),
+                      "shared_bolts", "horn_bolts", "face_bolts"),
+        "open": ("horn_left", "horn_right", "clamp_left", "clamp_right", "shared_bolts", "horn_bolts"),
         "exploded": ("horn_left", "horn_right", "clamp_left", "clamp_right", "diffuser"),
         "left": ("horn_left",), "sheet": ("diffuser",), "seat": ("clamp_left", "clamp_right"),
     }

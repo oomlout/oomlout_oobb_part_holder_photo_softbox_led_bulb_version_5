@@ -23,7 +23,7 @@ The P1S project has separate editable objects for the two horn halves, two ident
 
 Run `python working_renders.py` to rebuild the studio images. Run `python working_assembly.py` for the A4 PDF, offline reader, page and panel PNGs, CSV inventory, editable Blender scene and validation report. Run `python working_readmes.py` to refresh the section drawing, thumbnails, Markdown, taxonomy and hosted copies after those files exist. The page and panel layout and logo come from the [OOBB publishing workflow](https://github.com/oomlout/oomlout_oobb_version_5/tree/main/presentation). Hardware counts include the face fasteners and clamp screws. The part README and page 2 of the guide link directly to the four verified GitHub catalogue records.
 
-GitHub Pages serves `docs/` from `main`. Each guide embeds its pages and link targets, opens at steps 1â€“4, and works offline after download. The older MakerWorld data under `output/project_summary/` is retained as a reference.
+GitHub Pages serves `docs/` from `main`. Each guide embeds its pages and link targets, opens on the cover, and works offline after download. The older MakerWorld data under `output/project_summary/` is retained as a reference.
 
 AI-generated CAD images and instructions. Errors possible. The print files and virtual fits were checked digitally. Physical assembly, light diffusion and operating temperatures have yet to be tested.
 

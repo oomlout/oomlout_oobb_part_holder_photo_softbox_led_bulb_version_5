@@ -37,24 +37,24 @@ def publication(**kwargs):
     inventory.append(dict(key="horn_right", name="Right horn half", quantity=1, files=["horn_right"]))
     inventory.append(dict(key="jaw", name="Clamp jaw", quantity=2, files=["clamp_left", "clamp_right"]))
     inventory.append(dict(key="diffuser", name="Diffuser sheet", quantity=1, files=["diffuser"]))
-    inventory.append(dict(key="screw16", name="M3 × 16 socket screw", quantity=4, id="hardware_screw_socket_cap_hex_head_black_m3_diameter_16_mm_length", catalogue="oomp_hardware_screw_version_5"))
-    inventory.append(dict(key="screw8", name="M3 × 8 socket screw", quantity=4, id="hardware_screw_socket_cap_hex_head_black_m3_diameter_8_mm_length", catalogue="oomp_hardware_screw_version_5"))
+    inventory.append(dict(key="screw16", name="M3 × 16 countersunk screw", quantity=4, id="hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length", catalogue="oomp_hardware_screw_version_5"))
+    inventory.append(dict(key="screw8", name="M3 × 8 countersunk screw", quantity=4, id="hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length", catalogue="oomp_hardware_screw_version_5"))
     inventory.append(dict(key="nut", name="M3 hex nut", quantity=8, id="hardware_nut_m3", catalogue="oomlout_oomp_version_1_messy"))
     inventory.append(dict(key="washer", name="M3 flat washer", quantity=4, id="hardware_washer_m3", catalogue="oomlout_oomp_version_1_messy"))
     inventory.append(dict(key="bulb", name="MR16 LED bulb", quantity=1, id="light_bulb_led_mr16_version_1", catalogue=None))
     steps = []
     steps.append(dict(title="Join the horn at the wide end",
-                      action="Bring the horn halves together. Fit two M3 × 16 mm screws and nuts in the seam holes nearest the diffuser. Leave the two holes nearest the bulb open.",
+                      action="Bring the horn halves together. Seat two M3 hex nuts in the shallow pockets and fit two M3 × 16 mm countersunk screws in the seam holes nearest the diffuser. Leave the two holes nearest the bulb open.",
                       add=["horn_left","horn_right","horn_bolts"], loose_parts=dict(horn_left=1,horn_right=1,screw16=2,nut=2),
                       lift={"horn_right":[7,0,0]}, travel=8))
     steps.append(dict(title="Position the bulb",
                       action="Centre the bulb over the round throat with its light-emitting face toward the diffuser. Hold it there while you fit the jaws.",
                       add=["bulb"], loose_parts=dict(bulb=1), lift={"bulb":[0,0,5]}))
     steps.append(dict(title="Fasten the jaws through the horn",
-                      action="Bring a jaw around each side of the bulb lip and seat its tabs on the rail flats. At each of the two open holes, pass one M3 × 16 mm screw through a jaw tab, both horn halves and the opposite tab. Fit a nut and tighten evenly.",
+                      action="Bring a jaw around each side of the bulb lip and seat its tabs on the rail flats. At each of the two open holes, pass one M3 × 16 mm screw through a jaw tab, both horn halves and the opposite tab. Seat the nut in the opposite pocket and tighten the two screws evenly.",
                       add=["clamp_left","clamp_right","shared_bolts"], loose_parts=dict(jaw=2,screw16=2,nut=2),
                       lift={"clamp_left":[-8,0,0],"clamp_right":[8,0,0]}, travel=14))
-    steps.append(dict(title="Bolt on the diffuser", action="Lay the sheet on the flange. Use the four M3 half-pitch stations nearest the corners. Fit M3 × 8 mm screws with washers against the sheet and nuts behind the flange.",
+    steps.append(dict(title="Bolt on the diffuser", action="Insert four M3 × 8 mm countersunk screws from the horn side at the half-pitch holes nearest the corners. Slide the sheet over the screws, then fit a flat washer and nut against the outside of the sheet.",
                       add=["diffuser","face_bolts"], loose_parts=dict(diffuser=1,screw8=4,washer=4,nut=4),
                       lift={"diffuser":[0,0,-6]}, travel=9, pose=125, eye=[0.75,1.4,0.9]))
     return dict(title=title, description="A printable photographic softbox that clamps onto the lip of an MR16 LED bulb and carries a bolt-on translucent diffuser.",
@@ -74,9 +74,9 @@ def softbox(**kwargs):
     tab_thickness = kwargs.get("tab_thickness", 3)
     tab_pocket_clearance = kwargs.get("tab_pocket_clearance", 0.25)
     neck_end_clearance = kwargs.get("neck_end_clearance", 0.3)
-    jaw_print_angle = kwargs.get("jaw_print_angle", 45)
-    print_flat_depth = kwargs.get("print_flat_depth", 2.1)
-    jaw_gap = kwargs.get("jaw_gap", 0.3)
+    rail_nut_recess = kwargs.get("rail_nut_recess", 1.6)
+    shoulder_land = kwargs.get("shoulder_land", 0.25)
+    jaw_gap = kwargs.get("jaw_gap", 0)
     lip_axial_play = kwargs.get("lip_axial_play", 0.2)
 
     part = dict(kwargs)
@@ -85,7 +85,7 @@ def softbox(**kwargs):
                 lip_depth=lip_depth, sheet_thickness=sheet_thickness)
     part.update(tab_thickness=tab_thickness, tab_pocket_clearance=tab_pocket_clearance,
                 neck_end_clearance=neck_end_clearance, jaw_gap=jaw_gap, lip_axial_play=lip_axial_play)
-    part.update(jaw_print_angle=jaw_print_angle, print_flat_depth=print_flat_depth)
+    part.update(rail_nut_recess=rail_nut_recess, shoulder_land=shoulder_land)
     part["oobb_type"] = "softbox"
     part["publication"] = publication(**kwargs)
     part["taxonomy_1"] = "oobb"

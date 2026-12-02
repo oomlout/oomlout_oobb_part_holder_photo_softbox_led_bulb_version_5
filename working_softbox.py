@@ -34,6 +34,29 @@ def horn_loft(**kwargs):
     return dict(type="hull", typetype=kind, objects=profiles)
 
 
+def countersunk(**kwargs):
+    head = kwargs["pos"]
+    rotation = kwargs["rot"]
+    depth = kwargs["depth"]
+    cutter = oobb.get_default_thing(type="softbox_fastener")
+    oobb.append_full(cutter, type="negative", shape="oobb_screw_countersunk", radius_name="m3",
+                     pos=head, rot=rotation, depth=depth, zz="top", nut_include=True,
+                     clearance=["top", "bottom"], overhang=True)
+    return cutter["components"]
+
+
+def rail_cutters(**kwargs):
+    half_grip = kwargs.get("half_grip", 6)
+    nut_recess = kwargs.get("rail_nut_recess", 1.6)
+    bolts = kwargs["rail_bolts"]
+    depth = 2*half_grip - nut_recess + oobb.gv("nut_depth_m3", "3dpr")
+    cuts = []
+    for z, y in bolts:
+        side = -1 if y > 0 else 1
+        cuts.extend(countersunk(pos=[side*half_grip, y, z], rot=[0, side*90, 0], depth=depth))
+    return cuts
+
+
 def mounting_plate(**kwargs):
     """The diffuser and the front flange use the same plate and perimeter grid."""
     width = kwargs.get("width", 7)
@@ -41,11 +64,19 @@ def mounting_plate(**kwargs):
     thickness = kwargs.get("thickness", 3)
     z = kwargs.get("z", 0)
 
+    face_hardware = kwargs["face_hardware"]
+    is_flange = kwargs.get("is_flange", False)
+
     plate = oobb.get_default_thing(type="softbox_face_plate")
     oobb.append_full(plate, type="positive", shape="oobb_plate",
                      width=width, height=height, depth=thickness)
     oobb.append_full(plate, type="negative", shape="oobb_holes", holes="perimeter",
                      width=width, height=height, both_holes=True)
+    for screw in face_hardware:
+        x, y, height = screw["origin"]
+        head = [x, y, 0 if is_flange else height]
+        rotation = [180 if is_flange else 0, 0, 0]
+        plate["components"].extend(countersunk(pos=head, rot=rotation, depth=screw["cutter_depth"]))
     return dict(type="rotation", objects=plate["components"], pos=[0, 0, z])
 
 
@@ -88,12 +119,9 @@ def horn_half(**kwargs):
         y = edge_y if side == 1 else -edge_y - relief_width
         pieces.append(dict(type="negative", shape="cube", pos=[-tab_inner_x-relief_width, y, neck_start-overlap],
                            size=[relief_width, relief_width, relief_depth+overlap]))
-    for z, ordinate in kwargs["rail_bolts"]:
-        pieces.append(dict(type="negative", shape="cylinder", r=kwargs.get("bolt_radius",1.7),
-                           h=2*(kwargs["half_grip"]+overlap), rot=[0,90,0],
-                           pos=[-kwargs["half_grip"]-overlap,ordinate,z]))
+    pieces.extend(rail_cutters(**kwargs))
     pieces.append(horn_loft(**dict(kwargs, neck_radius=neck, margin=wall)))
-    pieces.append(mounting_plate(**dict(kwargs, thickness=flange_depth, z=frame_z)))
+    pieces.append(mounting_plate(**dict(kwargs, thickness=flange_depth, z=frame_z, is_flange=True)))
     pieces.append(dict(type="negative", shape="cylinder", r=clamp, h=throat_z - neck_start + 2*overlap,
                        pos=[0, 0, neck_start - overlap]))
     pieces.append(horn_loft(**dict(kwargs, neck_radius=clamp, kind="negative")))
@@ -116,15 +144,17 @@ def get_softbox(thing, **kwargs):
     rear_land = kwargs.get("rear_land", 3)
     front_land = kwargs.get("front_land", 2.2)
     axial_play = kwargs.get("lip_axial_play", 0.2)
-    jaw_gap = kwargs.get("jaw_gap", 0.3)
+    jaw_gap = kwargs.get("jaw_gap", 0)
     jaw_wall = kwargs.get("jaw_wall", 6.8)
     tab_thickness = kwargs.get("tab_thickness", 3)
     tab_edge = kwargs.get("tab_edge", 4)
     tab_clearance = kwargs.get("tab_pocket_clearance", 0.25)
     end_clearance = kwargs.get("neck_end_clearance", 0.3)
     rail_start = kwargs.get("rail_start_z", rear_land + lip + axial_play + 7)
-    flat_depth = kwargs.get("print_flat_depth", 2.1)
-    bed_angle = kwargs.get("jaw_print_angle", 45)
+    shoulder_land = kwargs.get("shoulder_land", 0.25)
+    nut_recess = kwargs.get("rail_nut_recess", 1.6)
+    washer_depth = kwargs.get("washer_depth", 0.5)
+    head_inset = kwargs.get("head_inset", 0.47)  # Seated depth of the illustrated 6 mm diameter head.
     half_grip = kwargs.get("half_grip", 6)
     rail_extension = kwargs.get("rail_extension", 8)
     gap = kwargs.get("print_gap", 8)
@@ -135,9 +165,11 @@ def get_softbox(thing, **kwargs):
         raise ValueError("The mounting grid must have at least three whole OOBB units on each axis")
     if not 0 < clamp < clearance or min(lip, wall, sheet, flange_depth, rear_land, front_land) <= 0:
         raise ValueError("Check the bulb profile, jaw lands, wall, sheet and flange dimensions")
-    if min(jaw_gap, axial_play, tab_clearance, end_clearance) < 0 or not 0 < flat_depth < jaw_wall:
-        raise ValueError("Check the bulb clearance and the material behind the print flat")
-    if not 0 < tab_thickness < half_grip or tab_edge <= kwargs.get("bolt_radius", 1.7):
+    if min(jaw_gap, axial_play, tab_clearance, end_clearance) < 0 or jaw_wall <= 0:
+        raise ValueError("Check the bulb clearance and jaw wall thickness")
+    if not 0 < shoulder_land < clearance-clamp or front_land < clearance-clamp-shoulder_land:
+        raise ValueError("Leave room above the bulb lip for the 45 degree return")
+    if not 0 < nut_recess < tab_thickness < half_grip or tab_edge <= oobb.gv("screw_countersunk_radius_m3", "3dpr"):
         raise ValueError("Leave material for the clamp tabs and the shared rail holes")
     collar_depth = rear_land + lip + axial_play + front_land
     neck_start = collar_depth + end_clearance
@@ -147,7 +179,6 @@ def get_softbox(thing, **kwargs):
     frame_z = sheet_z - flange_depth
     outer_neck = clearance + wall
     jaw_radius = clearance + jaw_wall
-    flat = jaw_radius - flat_depth
     # These datums also locate the bulb-end joining screws in the original horn.
     throat_z = max(2*lip + math.sqrt(clearance**2-clamp**2), rail_start+0.6)
     if neck_start >= throat_z:
@@ -167,15 +198,27 @@ def get_softbox(thing, **kwargs):
             rail_bolts.append((z,side*(offset+rail_extension/2)))
     shared_y = abs(rail_bolts[0][1])
     jaw_depth = lower + tab_edge
+    # Seat the face screw in the horn. The washer and external nut bear on the thin sheet.
+    face_hardware = []
+    x_station = (width-2)*pitch/2
+    y_station = (height-1)*pitch/2
+    face_grip = sheet + flange_depth
+    for x in (-x_station, x_station):
+        for y in (-y_station, y_station):
+            face_hardware.append(dict(group="face_bolts", origin=[x,y,face_grip], axis=[0,0,1],
+                                      grip=face_grip, length=8, washer=True, washer_depth=washer_depth, head_inset=head_inset,
+                                      nut_bearing=face_grip+washer_depth,
+                                      cutter_depth=face_grip+washer_depth+oobb.gv("nut_depth_m3","3dpr")))
     options = dict(kwargs)
     options.update(width=width,height=height,depth=depth,lip_depth=lip,clamp_radius=clamp,clearance_radius=clearance,
                    outer_neck_radius=outer_neck,throat_z=throat_z,frame_z=frame_z,face_width=face_width,face_height=face_height,
-                   neck_start=neck_start, outer_jaw_radius=jaw_radius, print_flat_x=flat, jaw_depth=jaw_depth,
+                   neck_start=neck_start, outer_jaw_radius=jaw_radius, jaw_depth=jaw_depth, face_hardware=face_hardware,
                    collar_depth=collar_depth, shared_y=shared_y, shared_z=lower, tab_edge=tab_edge,
                    tab_inner_x=half_grip-tab_thickness, tab_pocket_clearance=tab_clearance,
                    half_grip=half_grip, rail_stations=rail_stations, rail_bolts=rail_bolts)
     half = horn_half(**options)
     jaw = bulb_clamp.clamp_jaw(**options)
+    jaw.extend(rail_cutters(**dict(options, rail_bolts=[bolt for bolt in rail_bolts if bolt[0] == lower])))
     # Trim the ribs against the actual flared shell, including the radial assembly clearance.
     jaw.append(dict(type="negative", shape="cylinder", r=outer_neck+tab_clearance,
                     h=throat_z-neck_start+tab_clearance, pos=[0,0,neck_start-tab_clearance]))
@@ -184,20 +227,12 @@ def get_softbox(thing, **kwargs):
     print_pieces = {}
     poses = {}
     layout = {}
-    # Both jaws are the same part. With the outer flat down the lip recess
-    # opens upwards and the circular bulb axis is parallel to the print bed.
-    # Yaw before tipping onto the side flat. The screw seats grow on a slope,
-    # and both the bulb axis and its groove remain parallel to the bed.
-    angled_jaw = dict(type="rotation", objects=jaw, rot=[0,0,bed_angle])
-    angled_parts = []
-    angled_parts.append(angled_jaw)
-    jaw_print = dict(type="rotation", objects=angled_parts, rot=[0,-90,0], pos=[jaw_depth/2,0,flat])
-    bed_radians = math.radians(bed_angle)
+    jaw_print = dict(type="rotation", objects=jaw, rot=[0,0,0], pos=[0,0,0])
     flange_width = width*pitch - grid_clearance
     flange_height = height*pitch - grid_clearance
-    envelope_w = max(flange_width, 2*flat)
+    envelope_w = max(flange_width, 2*jaw_radius)
     envelope_h = max(flange_height, 2*(shared_y+tab_edge), face_height+2*(wall+rail_extension))
-    first_jaw_x = envelope_w/2 + 1.5*gap + jaw_depth/2
+    first_jaw_x = envelope_w/2 + 1.5*gap + jaw_radius
     for side, label, angle in ((-1, "left", 0), (1, "right", 180)):
         horn_name = "horn_" + label
         jaw_name = "clamp_" + label
@@ -207,9 +242,8 @@ def get_softbox(thing, **kwargs):
         layout[horn_name] = [side*gap/2, 0, 0]
         print_pieces[jaw_name] = []
         print_pieces[jaw_name].append(jaw_print)
-        poses[jaw_name] = dict(pos=[side*flat*math.cos(bed_radians), side*flat*math.sin(bed_radians), depth-jaw_depth/2],
-                               rot=[180+bed_angle, -90, angle])
-        layout[jaw_name] = [first_jaw_x + (0 if side == -1 else jaw_depth + gap), 0, 0]
+        poses[jaw_name] = dict(pos=[0,0,depth], rot=[180,0,angle])
+        layout[jaw_name] = [first_jaw_x + (0 if side == -1 else jaw_radius + gap), 0, 0]
 
     print_pieces["diffuser"] = []
     print_pieces["diffuser"].append(mounting_plate(**dict(options, thickness=sheet)))
@@ -229,5 +263,6 @@ def get_softbox(thing, **kwargs):
         side = 1 if y > 0 else -1
         group = "shared_bolts" if z == lower else "horn_bolts"
         hardware.append(dict(group=group, origin=[side*half_grip,y,depth-z],
-                             axis=[side,0,0], grip=2*half_grip, length=16))
+                             axis=[side,0,0], grip=2*half_grip, length=16, head_inset=head_inset, nut_bearing=2*half_grip-nut_recess))
     thing["clamp_hardware"] = hardware
+    thing["face_hardware"] = face_hardware

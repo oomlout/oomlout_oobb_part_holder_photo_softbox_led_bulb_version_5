@@ -29,13 +29,13 @@
     "logo_symbol_subpaths": 3,
     "details_title": "Print and assembly",
     "details": [
-      "Print the horn halves flange-down, the two jaws on edge and the translucent sheet flat.",
-      "Bring the horn halves together. Fit two M3 \u00d7 16 mm screws and nuts in the seam holes nearest the diffuser. Leave the two holes nearest the bulb open.",
+      "Print the horn halves flange-down, the two jaws flat on their bulb-end faces and the translucent sheet flat.",
+      "Bring the horn halves together. Seat two M3 hex nuts in the shallow pockets and fit two M3 \u00d7 16 mm countersunk screws in the seam holes nearest the diffuser. Leave the two holes nearest the bulb open.",
       "Centre the bulb over the round throat with its light-emitting face toward the diffuser. Hold it there while you fit the jaws.",
-      "Bring a jaw around each side of the bulb lip and seat its tabs on the rail flats. At each of the two open holes, pass one M3 \u00d7 16 mm screw through a jaw tab, both horn halves and the opposite tab. Fit a nut and tighten evenly.",
-      "Lay the sheet on the flange. Use the four M3 half-pitch stations nearest the corners. Fit M3 \u00d7 8 mm screws with washers against the sheet and nuts behind the flange.",
+      "Bring a jaw around each side of the bulb lip and seat its tabs on the rail flats. At each of the two open holes, pass one M3 \u00d7 16 mm screw through a jaw tab, both horn halves and the opposite tab. Seat the nut in the opposite pocket and tighten the two screws evenly.",
+      "Insert four M3 \u00d7 8 mm countersunk screws from the horn side at the half-pitch holes nearest the corners. Slide the sheet over the screws, then fit a flat washer and nut against the outside of the sheet.",
       "The bulb illustration shows its measured rim. Physical print, fit and thermal performance remain untested.",
-      "Hardware catalogue records: <a href=\"https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_16_mm_length\"><u>M3 \u00d7 16 socket screw</u></a> \u00b7 <a href=\"https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_8_mm_length\"><u>M3 \u00d7 8 socket screw</u></a> \u00b7 <a href=\"https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3\"><u>M3 hex nut</u></a> \u00b7 <a href=\"https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_washer_m3\"><u>M3 flat washer</u></a>",
+      "Hardware catalogue records: <a href=\"https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length\"><u>M3 \u00d7 16 countersunk screw</u></a> \u00b7 <a href=\"https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length\"><u>M3 \u00d7 8 countersunk screw</u></a> \u00b7 <a href=\"https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3\"><u>M3 hex nut</u></a> \u00b7 <a href=\"https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_washer_m3\"><u>M3 flat washer</u></a>",
       "AI-generated CAD images and instructions. Errors possible."
     ],
     "summary_title": "Printed pieces",
@@ -90,27 +90,27 @@
     },
     "screw16": {
       "catalogue": "oomp_hardware_screw_version_5",
-      "id": "hardware_screw_socket_cap_hex_head_black_m3_diameter_16_mm_length",
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
       "key": "screw16",
-      "name": "M3 \u00d7 16 socket screw",
+      "name": "M3 \u00d7 16 countersunk screw",
       "quantity": 4,
-      "md5": "ef4c7df78c5ea997996466fd8dc7e8c5",
-      "md5_6_alpha": "9c4u5",
-      "short_label": "oom.lt/a/9c4u5",
-      "short_url": "https://oom.lt/a/9c4u5",
-      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_16_mm_length"
+      "md5": "8dc04ae0424362764ab344c4d6c2d0ef",
+      "md5_6_alpha": "5j422",
+      "short_label": "oom.lt/a/5j422",
+      "short_url": "https://oom.lt/a/5j422",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length"
     },
     "screw8": {
       "catalogue": "oomp_hardware_screw_version_5",
-      "id": "hardware_screw_socket_cap_hex_head_black_m3_diameter_8_mm_length",
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length",
       "key": "screw8",
-      "name": "M3 \u00d7 8 socket screw",
+      "name": "M3 \u00d7 8 countersunk screw",
       "quantity": 4,
-      "md5": "a839a5cbb3621b27a6dfeffb447d57db",
-      "md5_6_alpha": "6kasl",
-      "short_label": "oom.lt/a/6kasl",
-      "short_url": "https://oom.lt/a/6kasl",
-      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_8_mm_length"
+      "md5": "e91880b617c6f217bb01f9803b4bc21d",
+      "md5_6_alpha": "93f5s",
+      "short_label": "oom.lt/a/93f5s",
+      "short_url": "https://oom.lt/a/93f5s",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length"
     },
     "nut": {
       "catalogue": "oomlout_oomp_version_1_messy",
@@ -147,7 +147,7 @@
   },
   "steps": [
     {
-      "action": "Bring the horn halves together. Fit two M3 \u00d7 16 mm screws and nuts in the seam holes nearest the diffuser. Leave the two holes nearest the bulb open.",
+      "action": "Bring the horn halves together. Seat two M3 hex nuts in the shallow pockets and fit two M3 \u00d7 16 mm countersunk screws in the seam holes nearest the diffuser. Leave the two holes nearest the bulb open.",
       "add": [
         "horn_left",
         "horn_right",
@@ -191,7 +191,7 @@
       "key": "step_02"
     },
     {
-      "action": "Bring a jaw around each side of the bulb lip and seat its tabs on the rail flats. At each of the two open holes, pass one M3 \u00d7 16 mm screw through a jaw tab, both horn halves and the opposite tab. Fit a nut and tighten evenly.",
+      "action": "Bring a jaw around each side of the bulb lip and seat its tabs on the rail flats. At each of the two open holes, pass one M3 \u00d7 16 mm screw through a jaw tab, both horn halves and the opposite tab. Seat the nut in the opposite pocket and tighten the two screws evenly.",
       "add": [
         "clamp_left",
         "clamp_right",
@@ -220,7 +220,7 @@
       "key": "step_03"
     },
     {
-      "action": "Lay the sheet on the flange. Use the four M3 half-pitch stations nearest the corners. Fit M3 \u00d7 8 mm screws with washers against the sheet and nuts behind the flange.",
+      "action": "Insert four M3 \u00d7 8 mm countersunk screws from the horn side at the half-pitch holes nearest the corners. Slide the sheet over the screws, then fit a flat washer and nut against the outside of the sheet.",
       "add": [
         "diffuser",
         "face_bolts"
@@ -257,7 +257,7 @@
     "diffuser"
   ],
   "physical_item_count": 26,
-  "print_layout_sha256": "0dc13c23f41f47c1bb85fb4b4f1e196c490781bb29fe4e1336e851b7693ad5bb",
+  "print_layout_sha256": "af9dd05e9f0ed93d8de87205a006be1e6197d2c5d7ae9fedd63f9fd0a0ebb9b1",
   "summary_inventory": {
     "printed": [
       {
@@ -305,27 +305,27 @@
     "hardware": [
       {
         "catalogue": "oomp_hardware_screw_version_5",
-        "id": "hardware_screw_socket_cap_hex_head_black_m3_diameter_16_mm_length",
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
         "key": "screw16",
-        "name": "M3 \u00d7 16 socket screw",
+        "name": "M3 \u00d7 16 countersunk screw",
         "quantity": 4,
-        "md5": "ef4c7df78c5ea997996466fd8dc7e8c5",
-        "md5_6_alpha": "9c4u5",
-        "short_label": "oom.lt/a/9c4u5",
-        "short_url": "https://oom.lt/a/9c4u5",
-        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_16_mm_length"
+        "md5": "8dc04ae0424362764ab344c4d6c2d0ef",
+        "md5_6_alpha": "5j422",
+        "short_label": "oom.lt/a/5j422",
+        "short_url": "https://oom.lt/a/5j422",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length"
       },
       {
         "catalogue": "oomp_hardware_screw_version_5",
-        "id": "hardware_screw_socket_cap_hex_head_black_m3_diameter_8_mm_length",
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length",
         "key": "screw8",
-        "name": "M3 \u00d7 8 socket screw",
+        "name": "M3 \u00d7 8 countersunk screw",
         "quantity": 4,
-        "md5": "a839a5cbb3621b27a6dfeffb447d57db",
-        "md5_6_alpha": "6kasl",
-        "short_label": "oom.lt/a/6kasl",
-        "short_url": "https://oom.lt/a/6kasl",
-        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_8_mm_length"
+        "md5": "e91880b617c6f217bb01f9803b4bc21d",
+        "md5_6_alpha": "93f5s",
+        "short_label": "oom.lt/a/93f5s",
+        "short_url": "https://oom.lt/a/93f5s",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length"
       },
       {
         "catalogue": "oomlout_oomp_version_1_messy",

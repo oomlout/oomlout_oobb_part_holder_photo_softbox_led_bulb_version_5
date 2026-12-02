@@ -16,7 +16,7 @@ AI-generated CAD images and instructions. Errors possible.
 
 ## 3D Print
 
-Print one complete five-piece kit. The plate contains two horn halves, two side-printable jaws and one flat diffuser. Load translucent material for the sheet.
+Print one complete five-piece kit. The plate contains two horn halves, two flat-printing jaws and one flat diffuser. Load translucent material for the sheet.
 
 [Combined printer project](output/main/) · [Download P1S 3MF](output/main/working.3mf?raw=1) · [Plate inventory and slice validation](output/main/plates.yaml)
 

@@ -22,7 +22,7 @@ def get_views(**kwargs):
     views.append(dict(name="exploded", title="Exploded assembly", caption="Two jaws, two horn halves and the bolted diffuser.", pose=12, eye=[0.70, -1.85, 0.86], show="exploded"))
     views.append(dict(name="horn_inside", title="Inside the horn", caption="Each narrow rail has a flat seat for a clamp tab.", pose=23, eye=[1.7, -0.75, 0.93], show="left"))
     views.append(dict(name="diffuser_sheet", title="Diffuser sheet", caption=f"The {sheet:g} mm sheet carries the same perimeter holes as the horn.", pose=0, eye=[0.5, -1.5, 1.45], show="sheet"))
-    views.append(dict(name="bulb_seat", title="Side-printed jaws", caption=f"The groove seats the {lip:g} mm bulb lip. The tabs share the horn screws.", pose=0, eye=[0.62, -1.65, 1.42], show="seat"))
+    views.append(dict(name="bulb_seat", title="Flat-printed jaws", caption=f"The groove seats the {lip:g} mm bulb lip. The tabs share the horn screws.", pose=0, eye=[0.62, -1.65, 1.42], show="seat"))
     return views
 
 
@@ -81,7 +81,7 @@ def main(**kwargs):
     with TemporaryDirectory(dir=destination) as stage:
         stage = Path(stage)
         job = dict(part_folder=str(folder), output=str(stage), details=details, views=views,
-                   assembly_poses=thing["assembly_poses"], clamp_hardware=thing["clamp_hardware"])
+                   assembly_poses=thing["assembly_poses"], clamp_hardware=thing["clamp_hardware"], face_hardware=thing["face_hardware"])
         recipe = stage / "views.json"
         recipe.write_text(json.dumps(job), encoding="utf-8")
         scene = Path(__file__).with_name("working_render_scene.py")

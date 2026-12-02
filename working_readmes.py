@@ -50,8 +50,8 @@ def part_readme(**kwargs):
              f'| Overall depth / diffuser | {part["depth"]} mm / {part["sheet_thickness"]} mm |',
              f'| Bulb groove | Ø{part["clearance_diameter"]} mm pocket, Ø{part["clamp_diameter"]} mm shoulders, {part["lip_depth"]} mm bulb lip |',
              f'| Clamp tabs | {part["tab_thickness"]} mm thick at the screw seats |',
-             "| Clamp attachment | Two shared M3 × 16 mm screws through the bulb-end rail holes |",
-             f'| Jaw print orientation | On the side flat, rotated {part["jaw_print_angle"]}° about the bulb axis. The bulb axis is parallel to the bed. |',
+             "| Clamp attachment | Two shared M3 × 16 mm countersunk screws through the bulb-end rail holes |",
+             "| Jaw print orientation | Place the flat bulb-end face on the bed with the tabs pointing up. |",
              f'| Bulb groove allowance / nominal jaw split | {part["lip_axial_play"]} mm axially / {part["jaw_gap"]} mm |', "",
              picture(folder/"renders/clamp_section.png",thumbs/"clamp_section.png","Sections through the bulb seat and shared joining screw"), "",
              f"[Assembly contact sheet]({link(folder/'renders/assembly_contact_sheet.png')}) · [Parts and fit contact sheet]({link(folder/'renders/parts_contact_sheet.png')}) · [Individual renders]({link(folder/'renders')}/)", "",
@@ -69,8 +69,8 @@ def part_readme(**kwargs):
     lines.extend(["", f"[Combined print STL]({link(folder/'3dpr.stl')}) · [OpenSCAD]({link(folder/'3dpr.scad')}) · [Assembled CAD]({link(folder/'assembly.scad')}) · [Kit 3MF]({link(folder/'working.3mf')})",
                   "", f"[Design printer project]({link(design/'working.3mf')}) · [Plate settings and slice report]({link(design/'plates.yaml')}) · [Parts CSV]({link(book/'parts.csv')})",
                   "", "## Assembly", "", f"[Open the assembly guide]({PAGES}{folder.name}/) · [Download PDF]({link(book/'assembly_instructions.pdf')}?raw=1) · [Download offline HTML]({link(book/'assembly_instructions.html')}?raw=1)",
-                  "", "Use the matching horn halves supplied here. Their narrow rail flats make room for the tabs within the original M3 × 16 mm screw length. The diffuser and its face hardware carry over from the previous design.",
-                  "", "Print the horns flange-down, the jaws on their side flats and the translucent diffuser flat. The supplied P1S plate has supports turned off. Check the bulb rim against the stated dimensions. Physical fit and thermal performance have yet to be tested.", ""])
+                  "", "The seam screws seat in countersinks. Each opposite tab or rail has a shallow hex pocket that holds its nut while you tighten the screw. The diffuser screws seat in the horn flange and the washers spread the load on the sheet.",
+                  "", "Print the horns flange-down, the jaws on their flat bulb-end faces and the translucent diffuser flat. The supplied P1S plate has supports turned off. Check the bulb rim against the stated dimensions. Physical fit and thermal performance have yet to be tested.", ""])
     for number, step in enumerate(recipe["steps"],1):
         key = f"step_{number:02d}.png"
         lines.extend([f'{number}. **{step["title"]}.** {step["action"]}', "",
@@ -133,7 +133,7 @@ def main(**kwargs):
               active["credit"]+" The flange and hole pattern use the [OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) by [oomlout](https://github.com/oomlout).",
               "", AI, "", NOTICE, "", "## Versions", "", "| CAD view | Version and fit | Part folder | HTML guide | Printable PDF |",
               "| --- | --- | --- | --- | --- |", *version_rows, "",
-              "## 3D Print", "", "Print one complete five-piece kit. The plate contains two horn halves, two side-printable jaws and one flat diffuser. Load translucent material for the sheet.",
+              "## 3D Print", "", "Print one complete five-piece kit. The plate contains two horn halves, two flat-printing jaws and one flat diffuser. Load translucent material for the sheet.",
               "", "[Combined printer project](output/main/) · [Download P1S 3MF](output/main/working.3mf?raw=1) · [Plate inventory and slice validation](output/main/plates.yaml)",
               "", "Each design also has its own printer files under "+chr(96)+"output/<part-id>_main/"+chr(96)+". The part folder links the individual STLs, clamp section and render contact sheets.",
               "", "## Regeneration", "", "Edit the dimensions, hardware or steps in [populate](working_oomp_populate.py) and run "+chr(96)+"python action_make_all.py"+chr(96)+" from the project root. [Build setup](presentation/) · [OOBB navigation](navigation_oobb/)",

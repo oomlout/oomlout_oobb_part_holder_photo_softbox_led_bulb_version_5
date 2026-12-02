@@ -4,7 +4,7 @@ max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: 1fcbfdb7dbf91b418ef94dbf60cc29c8f59ead4cfa017ed13778d57e011f023e
+  sha256: 68343cafe9c11c87d0a4f7a9bc3aa7c8dd124902e4bfd2cb66a14b45ce37df48
   plates:
   - plate: 1
     catalogue_plate: 1
@@ -17,11 +17,11 @@ files:
     - parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/clamp_right.stl
     - parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/diffuser.stl
     source_sha256:
-    - 2adf6fa6fce09f7a2fd5654ee29994ff6b450dfe8f0859a939f29ffd945c87e6
-    - 8a72e7563f3658184e3e423051a96cf781287044f79bbf7acc758f0719a0b91b
-    - 1806ddc4fc11bee5110aed85ab144640e9256d51a398421de5f230947d7c3c86
-    - 1806ddc4fc11bee5110aed85ab144640e9256d51a398421de5f230947d7c3c86
-    - 6c3f80d9754bec1ba146fa9bc60d0cc2e9ae9cf2001f350393005a78e855870d
+    - a03987120e95696fa2848c615eabefc655cc33910274e8e9ee39f0099b8568d6
+    - b18abb6c9404a62b6c44562306bf6721c7bf414596c16e082ecc75e296800302
+    - 4f8ae94c190254624a80240b6d7447cccd35d806bdef4b801fdd3f09d7c2d653
+    - 4f8ae94c190254624a80240b6d7447cccd35d806bdef4b801fdd3f09d7c2d653
+    - 94e249cd878e275998e43ca613cf8f9d4dad2f7919f72b2898f783632fe49bec
     objects:
     - name: Left horn half
       filament: 2
@@ -34,8 +34,8 @@ files:
     - name: Diffuser sheet
       filament: 3
     printed_pieces: 5
-    notes: Print the horns flange-down, the jaws on edge and the sheet flat. Load
-      translucent PLA in slot 3.
+    notes: Print the horns flange-down, the jaws on their flat bulb-end faces and
+      the sheet flat. Load translucent PLA in slot 3.
 makerworld:
   category: null
   license: null
@@ -46,8 +46,8 @@ makerworld:
   assembly: Join the split horn, seat the jaws around the bulb lip, secure their tabs
     with the two bulb-end horn joining screws and bolt the translucent sheet onto
     the flange.
-  hardware: Four M3 × 16 mm and four M3 × 8 mm socket screws, eight M3 hex nuts and
-    four M3 flat washers. Supply a compatible MR16 LED bulb.
+  hardware: Four M3 × 16 mm and four M3 × 8 mm countersunk screws, eight M3 hex nuts
+    and four M3 flat washers. Supply a compatible MR16 LED bulb.
   category_browser_url: https://makerworld.com/en/3d-models
   category_list_url: https://github.com/iamdjem/modelprep/blob/main/deploy/src/data/makerworld-categories.json
   field_inputs:
@@ -104,15 +104,15 @@ template: source_file/print_profiles/softbox.3mf
 template_sha256: a05ea1295ee40b8337a74a3b4d7f3ea381a0a32e9fd801d0ab97b6cda6b30e3f
 slice_validation:
 - file: working.3mf
-  sha256: 1fcbfdb7dbf91b418ef94dbf60cc29c8f59ead4cfa017ed13778d57e011f023e
+  sha256: 68343cafe9c11c87d0a4f7a9bc3aa7c8dd124902e4bfd2cb66a14b45ce37df48
   slicer: Bambu Studio 02.09.02.62
   plates:
   - plate: 1
     objects: 5
-    filament_changes: 270
+    filament_changes: 104
     filament_slots:
     - 1
     - 2
     - 3
-    gcode_bytes: 10459578
+    gcode_bytes: 9390369
     warnings: ''

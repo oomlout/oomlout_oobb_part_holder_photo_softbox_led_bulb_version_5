@@ -59,33 +59,36 @@ def hardware(**kwargs):
     group = kwargs["group"]
     origin = Vector(kwargs["origin"])
     axis = Vector(kwargs["axis"])
-    grip = kwargs["grip"]
+    nut_bearing = kwargs["nut_bearing"]
     length = kwargs["length"]
     mat = kwargs["mat"]
     washer = kwargs.get("washer", False)
-    bearing = 0.5 if washer else 0
+    washer_depth = kwargs.get("washer_depth", 0.5)
+    head_inset = kwargs["head_inset"]
     stack = []
-    stack.append(dict(name="M3 socket screw", offset=bearing, close=False, profile=[
-        (1.25,-length,0), (1.5,-length+0.25,0), (1.5,0,0), (2.6,0,0), (2.75,0.15,0),
-        (2.75,2.8,0), (2.55,3,0), (1.44,3,6), (1.44,1.45,6)]))
-    stack.append(dict(name="M3 nut", offset=-grip-2.4, close=True, profile=[
+    stack.append(dict(name="M3 countersunk screw", offset=-head_inset, close=False, profile=[
+        (1.25,-length,0), (1.5,-length+0.25,0), (1.5,-1.65,0), (3,-0.15,0),
+        (3,0,0), (1.16,0,6), (1.16,-1.1,6)]))
+    stack.append(dict(name="M3 nut", offset=-nut_bearing-2.4, close=True, profile=[
         (2.85,0,6), (3.175,0.28,6), (3.175,2.12,6), (2.85,2.4,6), (1.56,2.4,0), (1.56,0,0)]))
     if washer:
-        stack.append(dict(name="M3 washer", offset=0, close=True, profile=[
-            (2.95,0,0), (3.1,0.1,0), (3.1,0.4,0), (2.95,0.5,0), (1.6,0.5,0), (1.6,0,0)]))
+        stack.append(dict(name="M3 washer", offset=-nut_bearing, close=True, profile=[
+            (2.95,0,0), (3.1,0.1,0), (3.1,washer_depth-0.1,0), (2.95,washer_depth,0), (1.6,washer_depth,0), (1.6,0,0)]))
     result = []
     for item in stack:
         mesh = turned_mesh(**item, mat=mat)
         obj = bpy.data.objects.new(item["name"], mesh)
         bpy.context.collection.objects.link(obj)
-        obj.rotation_euler = axis.to_track_quat("Z", "Y").to_euler()
+        if axis.x:
+            # Align the lateral nut flats to the same rotated hexagon as the CAD pocket.
+            obj.rotation_euler = (0, math.copysign(math.pi/2, axis.x), 0)
+        else:
+            obj.rotation_euler = axis.to_track_quat("Z", "Y").to_euler()
         obj.location = origin + axis * item["offset"]
-        form = {"M3 socket screw":"screw", "M3 nut":"nut", "M3 washer":"washer"}[item["name"]]
+        form = {"M3 countersunk screw":"screw", "M3 nut":"nut", "M3 washer":"washer"}[item["name"]]
         obj["bom"] = f"screw{length}" if form == "screw" else form
         obj["role"] = group + "." + form
-        direction = -axis if form == "nut" else axis
-        if group == "mount_bolts" and form == "nut":
-            direction = Vector((1 if origin.x > 0 else -1, 0, 0))
+        direction = axis if form == "screw" else -axis
         obj["insertion"] = list(direction)
         result.append((obj, group))
     return result
@@ -94,8 +97,6 @@ def hardware(**kwargs):
 def load_model(**kwargs):
     job = kwargs["job"]
     details = job["details"]
-    sheet = details.get("sheet_thickness", 0.5)
-    flange_depth = details.get("flange_depth", 3)
     folder = Path(job["part_folder"])
     shell = material(name="OOBB teal", color=(0, 0.4397, 0.4735), roughness=0.4)
     jaws = material(name="Black PLA", color=(0.009, 0.009, 0.009), roughness=0.40)
@@ -127,15 +128,8 @@ def load_model(**kwargs):
         obj.location.z = z
         obj["bom"] = "bulb"
         objects.append((obj, "bulb"))
-    for fastener in job["clamp_hardware"]:
+    for fastener in job["clamp_hardware"] + job["face_hardware"]:
         objects.extend(hardware(**fastener, mat=steel))
-    # The README specifies the M3 half-pitch stations adjacent to the corners.
-    xmax = (details["width"]-1)*7.5 - 7.5
-    ymax = (details["height"]-1)*7.5
-    for x in (-xmax, xmax):
-        for y in (-ymax, ymax):
-            objects.extend(hardware(group="face_bolts", origin=(x, y, 0), axis=(0, 0, -1),
-                                    grip=sheet+flange_depth, length=8, mat=steel, washer=True))
     return objects
 
 
@@ -233,10 +227,9 @@ def render_view(**kwargs):
             if group == "diffuser":
                 offset.z = -0.32 * opening
         elif show == "seat":
-            # The STL already stands on its flat outer edge in print coordinates.
-            placement = Matrix.Identity(4)
-            offset.x = (-0.13 if group == "clamp_left" else 0.13) * opening
-            offset.y = (-0.12 if group == "clamp_left" else 0.12) * opening
+            angle = 0 if group == "clamp_left" else math.pi
+            placement = Matrix.Rotation(angle, 4, "Z")
+            offset.x = (-0.06 if group == "clamp_left" else 0.06) * opening
         matrix = Matrix.Scale(mm, 4) @ rotation @ Matrix.Translation(offset) @ placement
         obj.matrix_world = matrix
         clouds.append(vertices @ np.array(matrix.to_3x3()).T + np.array(matrix.translation))

@@ -20,7 +20,8 @@ def main(**kwargs):
     rim_top = depth-rear_land-axial_play/2
     bolt = next(item for item in hardware if item["group"] == "shared_bolts" and item["axis"][0] > 0)
     head_x, bolt_y, bolt_z = bolt["origin"]
-    nut_x = head_x-bolt["grip"]
+    nut_x = head_x-bolt["nut_bearing"]
+    head_x -= bolt["head_inset"]
     teal, charcoal, amber, steel = "#008e96", "#39434c", "#e5ac51", "#c5cbd0"
 
     figure, (seat, joint) = plt.subplots(1, 2, figsize=(10,4.5), layout="constrained")
@@ -42,11 +43,12 @@ def main(**kwargs):
     seat.set_xlim(neck_radius-5, rim_radius+10)
     seat.set_ylim(depth-15, depth+2.5)
     seat.set_title("Bulb rim in the jaw groove")
-    # Socket screw and nut schematic, drawn at the actual CAD screw position and grip.
-    for x, z, width, height in ((head_x-bolt["length"], bolt_z-1.5, bolt["length"],3),
-                                (head_x,bolt_z-2.75,3,5.5),(nut_x-2.4,bolt_z-2.75,2.4,5.5)):
-        joint.add_patch(Rectangle((x,z),width,height,facecolor=steel,edgecolor="#525d65",linewidth=0.8))
-    joint.set_xlim(nut_x-5,head_x+5)
+    screw_profile = [(head_x-bolt["length"],bolt_z-1.5), (head_x-1.65,bolt_z-1.5),
+                     (head_x-0.15,bolt_z-3), (head_x,bolt_z-3), (head_x,bolt_z+3),
+                     (head_x-0.15,bolt_z+3), (head_x-1.65,bolt_z+1.5), (head_x-bolt["length"],bolt_z+1.5)]
+    joint.add_patch(Polygon(screw_profile, facecolor=steel,edgecolor="#525d65",linewidth=0.8))
+    joint.add_patch(Rectangle((nut_x-2.4,bolt_z-2.75),2.4,5.5,facecolor=steel,edgecolor="#525d65",linewidth=0.8))
+    joint.set_xlim(head_x-bolt["length"]-1.5,head_x+5)
     joint.set_ylim(bolt_z-7,bolt_z+8)
     joint.set_title("One screw through both tabs and rails")
     seat.set_xlabel("Radius from bulb axis (mm)")

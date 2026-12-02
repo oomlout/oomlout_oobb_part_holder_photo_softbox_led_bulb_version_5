@@ -63,7 +63,7 @@ def build(**kwargs):
     views.append(dict(name="book_cover", show="book", groups=groups, expected=quantities, pose=0, eye=eye))
     scene_file = assembly / "softbox.blend"
     job = dict(book=True, part_folder=str(folder), output=str(raw), details=thing["oobb_details"], views=views,
-               assembly_poses=thing["assembly_poses"], clamp_hardware=thing["clamp_hardware"],
+               assembly_poses=thing["assembly_poses"], clamp_hardware=thing["clamp_hardware"], face_hardware=thing["face_hardware"],
                scene_path=str(scene_file), studio=dict(resolution=[1120,800], samples=16))
     # Recompose the booklet without ray tracing again when CAD, views and renderer are identical.
     renderer = ROOT / "working_render_scene.py"
@@ -93,7 +93,7 @@ def build(**kwargs):
     book = dict(cover_title=recipe["title"], cover_subtitle=f'{part["width"]} × {part["height"]} OOBB grid / {part["depth"]} mm deep',
                 project_name=REPO, project_url=GITHUB, logo_svg="source_file/assembly/oomlout-LOGO-unshaded-vector.svg",
                 logo_symbol_subpaths=3, details_title="Print and assembly",
-                details=["Print the horn halves flange-down, the two jaws on edge and the translucent sheet flat.",
+                details=["Print the horn halves flange-down, the two jaws flat on their bulb-end faces and the translucent sheet flat.",
                          *[step["action"] for step in steps],
                          "The bulb illustration shows its measured rim. Physical print, fit and thermal performance remain untested.",
                          "Hardware catalogue records: " + " · ".join(catalogue_links),

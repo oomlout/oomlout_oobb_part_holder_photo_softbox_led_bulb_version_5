@@ -55,7 +55,7 @@ def main(**kwargs):
                 sources.append(source.relative_to(ROOT).as_posix())
                 slots.append(3 if name == "diffuser" else 1 if name.startswith("clamp_") else 2)
         plates.append(SummaryPlate(folder.name, f'MR16 {part["width"]}x{part["height"]} softbox', pieces, sources,
-                      "Print the horns flange-down, the jaws on edge and the sheet flat. Load translucent PLA in slot 3.",
+                      "Print the horns flange-down, the jaws on their flat bulb-end faces and the sheet flat. Load translucent PLA in slot 3.",
                       filaments=slots, keep_layout=True))
     indexes = publish_print_projects(plates=plates, repo_root=ROOT, title="MR16 LED bulb softbox",
                                      template=template, full_catalogue=not selected)

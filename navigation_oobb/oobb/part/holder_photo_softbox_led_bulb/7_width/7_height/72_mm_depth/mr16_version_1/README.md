@@ -23,9 +23,9 @@ Full OOMP ID `oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_dep
 | Overall depth / diffuser | 72 mm / 0.5 mm |
 | Bulb groove | Ø51 mm pocket, Ø47 mm shoulders, 2 mm bulb lip |
 | Clamp tabs | 3 mm thick at the screw seats |
-| Clamp attachment | Two shared M3 × 16 mm screws through the bulb-end rail holes |
-| Jaw print orientation | On the side flat, rotated 45° about the bulb axis. The bulb axis is parallel to the bed. |
-| Bulb groove allowance / nominal jaw split | 0.2 mm axially / 0.3 mm |
+| Clamp attachment | Two shared M3 × 16 mm countersunk screws through the bulb-end rail holes |
+| Jaw print orientation | Place the flat bulb-end face on the bed with the tabs pointing up. |
+| Bulb groove allowance / nominal jaw split | 0.2 mm axially / 0 mm |
 
 [![Sections through the bulb seat and shared joining screw](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/thumbnails/clamp_section.png)](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/renders/clamp_section.png)
 
@@ -42,8 +42,7 @@ directory: parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_
 height: 7
 id: oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
 id_oobb: oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
-jaw_gap: 0.3
-jaw_print_angle: 45
+jaw_gap: 0
 kwargs:
   bulb_type: mr16_version_1
   clamp_diameter: 47
@@ -51,8 +50,7 @@ kwargs:
   depth: 72
   filter: ''
   height: 7
-  jaw_gap: 0.3
-  jaw_print_angle: 45
+  jaw_gap: 0
   lip_axial_play: 0.2
   lip_depth: 2
   modes:
@@ -62,8 +60,9 @@ kwargs:
   oomp_mode: project
   oomp_run: true
   overwrite: true
-  print_flat_depth: 2.1
+  rail_nut_recess: 1.6
   sheet_thickness: 0.5
+  shoulder_land: 0.25
   studio_renders: true
   tab_pocket_clearance: 0.25
   tab_thickness: 3
@@ -89,16 +88,16 @@ oobb_details:
   clearance_diameter: 51
   depth: 72
   height: 7
-  jaw_gap: 0.3
-  jaw_print_angle: 45
+  jaw_gap: 0
   lip_axial_play: 0.2
   lip_depth: 2
   neck_end_clearance: 0.3
   oobb_type: softbox
-  print_flat_depth: 2.1
+  rail_nut_recess: 1.6
   run_scad: true
   run_solidcraft: false
   sheet_thickness: 0.5
+  shoulder_land: 0.25
   tab_pocket_clearance: 0.25
   tab_thickness: 3
   taxonomy_1: oobb
@@ -111,7 +110,6 @@ oobb_details:
   width: 7
 oobb_name: softbox
 oobb_type: softbox
-print_flat_depth: 2.1
 project_name: oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5
 publication:
   credit: "The split bulb clamp and bolt-on diffuser follow Martin McDoozle\u2019\
@@ -141,14 +139,14 @@ publication:
     name: Diffuser sheet
     quantity: 1
   - catalogue: oomp_hardware_screw_version_5
-    id: hardware_screw_socket_cap_hex_head_black_m3_diameter_16_mm_length
+    id: hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length
     key: screw16
-    name: "M3 \xD7 16 socket screw"
+    name: "M3 \xD7 16 countersunk screw"
     quantity: 4
   - catalogue: oomp_hardware_screw_version_5
-    id: hardware_screw_socket_cap_hex_head_black_m3_diameter_8_mm_length
+    id: hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length
     key: screw8
-    name: "M3 \xD7 8 socket screw"
+    name: "M3 \xD7 8 countersunk screw"
     quantity: 4
   - catalogue: oomlout_oomp_version_1_messy
     id: hardware_nut_m3
@@ -166,9 +164,9 @@ publication:
     name: MR16 LED bulb
     quantity: 1
   steps:
-  - action: "Bring the horn halves together. Fit two M3 \xD7 16 mm screws and nuts\
-      \ in the seam holes nearest the diffuser. Leave the two holes nearest the bulb\
-      \ open."
+  - action: "Bring the horn halves together. Seat two M3 hex nuts in the shallow pockets\
+      \ and fit two M3 \xD7 16 mm countersunk screws in the seam holes nearest the\
+      \ diffuser. Leave the two holes nearest the bulb open."
     add:
     - horn_left
     - horn_right
@@ -199,7 +197,8 @@ publication:
     title: Position the bulb
   - action: "Bring a jaw around each side of the bulb lip and seat its tabs on the\
       \ rail flats. At each of the two open holes, pass one M3 \xD7 16 mm screw through\
-      \ a jaw tab, both horn halves and the opposite tab. Fit a nut and tighten evenly."
+      \ a jaw tab, both horn halves and the opposite tab. Seat the nut in the opposite\
+      \ pocket and tighten the two screws evenly."
     add:
     - clamp_left
     - clamp_right
@@ -219,9 +218,9 @@ publication:
       screw16: 2
     title: Fasten the jaws through the horn
     travel: 14
-  - action: "Lay the sheet on the flange. Use the four M3 half-pitch stations nearest\
-      \ the corners. Fit M3 \xD7 8 mm screws with washers against the sheet and nuts\
-      \ behind the flange."
+  - action: "Insert four M3 \xD7 8 mm countersunk screws from the horn side at the\
+      \ half-pitch holes nearest the corners. Slide the sheet over the screws, then\
+      \ fit a flat washer and nut against the outside of the sheet."
     add:
     - diffuser
     - face_bolts
@@ -243,7 +242,9 @@ publication:
     title: Bolt on the diffuser
     travel: 9
   title: MR16 LED bulb softbox
+rail_nut_recess: 1.6
 sheet_thickness: 0.5
+shoulder_land: 0.25
 tab_pocket_clearance: 0.25
 tab_thickness: 3
 taxonomy_1: oobb
@@ -276,8 +277,8 @@ Quantities are for one complete softbox.
 | Right horn half | 1 | [horn_right.stl](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/horn_right.stl) |
 | Clamp jaw | 2 | [clamp_left.stl](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/clamp_left.stl) · [clamp_right.stl](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/clamp_right.stl) |
 | Diffuser sheet | 1 | [diffuser.stl](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/diffuser.stl) |
-| M3 × 16 socket screw | 4 | [OOMP record](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_16_mm_length) · 9c4u5 |
-| M3 × 8 socket screw | 4 | [OOMP record](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_8_mm_length) · 6kasl |
+| M3 × 16 countersunk screw | 4 | [OOMP record](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length) · 5j422 |
+| M3 × 8 countersunk screw | 4 | [OOMP record](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length) · 93f5s |
 | M3 hex nut | 8 | [OOMP record](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3) · 3vb5b |
 | M3 flat washer | 4 | [OOMP record](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_washer_m3) · 4ggc6 |
 | MR16 LED bulb | 1 | Supply a bulb matching the rim dimensions above. |
@@ -290,11 +291,11 @@ Quantities are for one complete softbox.
 
 [Open the assembly guide](https://oomlout.github.io/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/) · [Download PDF](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/assembly_instructions.pdf?raw=1) · [Download offline HTML](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/assembly_instructions.html?raw=1)
 
-Use the matching horn halves supplied here. Their narrow rail flats make room for the tabs within the original M3 × 16 mm screw length. The diffuser and its face hardware carry over from the previous design.
+The seam screws seat in countersinks. Each opposite tab or rail has a shallow hex pocket that holds its nut while you tighten the screw. The diffuser screws seat in the horn flange and the washers spread the load on the sheet.
 
-Print the horns flange-down, the jaws on their side flats and the translucent diffuser flat. The supplied P1S plate has supports turned off. Check the bulb rim against the stated dimensions. Physical fit and thermal performance have yet to be tested.
+Print the horns flange-down, the jaws on their flat bulb-end faces and the translucent diffuser flat. The supplied P1S plate has supports turned off. Check the bulb rim against the stated dimensions. Physical fit and thermal performance have yet to be tested.
 
-1. **Join the horn at the wide end.** Bring the horn halves together. Fit two M3 × 16 mm screws and nuts in the seam holes nearest the diffuser. Leave the two holes nearest the bulb open.
+1. **Join the horn at the wide end.** Bring the horn halves together. Seat two M3 hex nuts in the shallow pockets and fit two M3 × 16 mm countersunk screws in the seam holes nearest the diffuser. Leave the two holes nearest the bulb open.
 
    [![CAD assembly step 1](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/thumbnails/step_01.png)](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/cards/step_01.png)
 
@@ -302,10 +303,10 @@ Print the horns flange-down, the jaws on their side flats and the translucent di
 
    [![CAD assembly step 2](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/thumbnails/step_02.png)](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/cards/step_02.png)
 
-3. **Fasten the jaws through the horn.** Bring a jaw around each side of the bulb lip and seat its tabs on the rail flats. At each of the two open holes, pass one M3 × 16 mm screw through a jaw tab, both horn halves and the opposite tab. Fit a nut and tighten evenly.
+3. **Fasten the jaws through the horn.** Bring a jaw around each side of the bulb lip and seat its tabs on the rail flats. At each of the two open holes, pass one M3 × 16 mm screw through a jaw tab, both horn halves and the opposite tab. Seat the nut in the opposite pocket and tighten the two screws evenly.
 
    [![CAD assembly step 3](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/thumbnails/step_03.png)](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/cards/step_03.png)
 
-4. **Bolt on the diffuser.** Lay the sheet on the flange. Use the four M3 half-pitch stations nearest the corners. Fit M3 × 8 mm screws with washers against the sheet and nuts behind the flange.
+4. **Bolt on the diffuser.** Insert four M3 × 8 mm countersunk screws from the horn side at the half-pitch holes nearest the corners. Slide the sheet over the screws, then fit a flat washer and nut against the outside of the sheet.
 
    [![CAD assembly step 4](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/thumbnails/step_04.png)](../../../../../../../../parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/cards/step_04.png)

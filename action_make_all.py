@@ -26,5 +26,8 @@ def main(**kwargs):
     working.run(**kwargs)
 
 if __name__ == '__main__':
-    kwargs = {}
-    main(**kwargs)
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--no-native", dest="run_solidcraft", action="store_false", default=argparse.SUPPRESS)
+    parser.add_argument("--slice", dest="slice_profiles", action=argparse.BooleanOptionalAction, default=argparse.SUPPRESS)
+    main(**vars(parser.parse_args()))

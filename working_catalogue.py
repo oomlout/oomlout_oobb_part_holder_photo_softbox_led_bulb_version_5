@@ -18,4 +18,6 @@ def records(**kwargs):
             continue
         folder = ROOT / "parts" / part_id
         part = yaml.safe_load((folder / "working.yaml").read_bytes())
+        if part["id"] != part_id or any(part.get(key) != value for key, value in option.items()):
+            raise ValueError(f"Stale metadata for {part_id}. Rerun action_make_all.py.")
         yield folder, part

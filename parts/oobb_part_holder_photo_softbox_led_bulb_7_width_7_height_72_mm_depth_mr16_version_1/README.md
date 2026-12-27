@@ -6,6 +6,8 @@ AI-generated CAD images and instructions. Errors possible.
 
 A printable photographic softbox that clamps onto the lip of an MR16 LED bulb and carries a bolt-on translucent diffuser.
 
+[Read online](https://oomlout.github.io/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/) · [PDF](assembly/assembly_instructions.pdf?raw=1) · [Offline HTML](assembly/assembly_instructions.html?raw=1) · [Parts CSV](assembly/parts.csv)
+
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
 [![CAD view of the round MR16 softbox with split collar](thumbnails/assembly.png)](3dpr_presentation.png)
@@ -34,6 +36,7 @@ Full OOMP ID `oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_dep
 <details><summary>Full part metadata</summary>
 
 ```yaml
+bip_39_4_word_underscore: purse_cherry_sound_pink
 bulb_type: mr16_version_1
 clamp_diameter: 47
 clearance_diameter: 51
@@ -79,7 +82,8 @@ link_github: https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_l
 lip_axial_play: 0.2
 lip_depth: 2
 md5: ae84ef3f528d46341525a0f9bf4d80e8
-md5_6_alpha: 6t52n
+md5_6: ae84ef
+md5_6_alpha: 6t52ns
 name: MR16 LED bulb softbox
 neck_end_clearance: 0.3
 oobb_details:
@@ -117,36 +121,60 @@ publication:
   description: A printable photographic softbox that clamps onto the lip of an MR16
     LED bulb and carries a bolt-on translucent diffuser.
   inventory:
-  - files:
+  - filament: 2
+    files:
     - horn_left
+    index: 1
     key: horn_left
+    material: Teal PLA
     name: Left horn half
     quantity: 1
-  - files:
+    step: 1
+  - filament: 2
+    files:
     - horn_right
+    index: 2
     key: horn_right
+    material: Teal PLA
     name: Right horn half
     quantity: 1
-  - files:
+    step: 1
+  - filament: 1
+    files:
     - clamp_left
+    index: 3
+    key: clamp_left
+    material: Black PLA
+    name: Clamp jaw 1
+    quantity: 1
+    step: 3
+  - filament: 1
+    files:
     - clamp_right
-    key: jaw
-    name: Clamp jaw
-    quantity: 2
-  - files:
+    index: 4
+    key: clamp_right
+    material: Black PLA
+    name: Clamp jaw 2
+    quantity: 1
+    step: 3
+  - filament: 3
+    files:
     - diffuser
+    index: 5
     key: diffuser
+    material: Translucent PLA
     name: Diffuser sheet
     quantity: 1
+    step: 4
   - catalogue: oomp_hardware_screw_version_5
     id: hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length
     key: screw16
-    name: "M3 \xD7 16 countersunk screw"
+    name: "M3 \xD7 16 countersunk hex screw"
     quantity: 4
   - catalogue: oomp_hardware_screw_version_5
     id: hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length
     key: screw8
-    name: "M3 \xD7 8 countersunk screw"
+    name: "M3 \xD7 8 countersunk hex screw"
     quantity: 4
   - catalogue: oomlout_oomp_version_1_messy
     id: hardware_nut_m3
@@ -213,7 +241,8 @@ publication:
       - 0
       - 0
     loose_parts:
-      jaw: 2
+      clamp_left: 1
+      clamp_right: 1
       nut: 2
       screw16: 2
     title: Fasten the jaws through the horn
@@ -269,19 +298,23 @@ width: 7
 
 ## Parts
 
-Quantities are for one complete softbox.
+Print both jaws. They have the same shape and fit opposite sides of the bulb.
 
-| Item | Qty | File or catalogue record |
+| Preview | Printed piece | Plate / slot | Material | Files |
+| --- | --- | --- | --- | --- |
+| [<img src="part_1/3dpr.png" width="95" alt="Left horn half">](part_1/) | Left horn half [6t52ns_1](part_1/) | 1 / 2 | Teal PLA | [STL](part_1/3dpr.stl) · [OpenSCAD](part_1/3dpr.scad) |
+| [<img src="part_2/3dpr.png" width="95" alt="Right horn half">](part_2/) | Right horn half [6t52ns_2](part_2/) | 1 / 2 | Teal PLA | [STL](part_2/3dpr.stl) · [OpenSCAD](part_2/3dpr.scad) |
+| [<img src="part_3/3dpr.png" width="95" alt="Clamp jaw 1">](part_3/) | Clamp jaw 1 [6t52ns_3](part_3/) | 1 / 1 | Black PLA | [STL](part_3/3dpr.stl) · [OpenSCAD](part_3/3dpr.scad) |
+| [<img src="part_4/3dpr.png" width="95" alt="Clamp jaw 2">](part_4/) | Clamp jaw 2 [6t52ns_4](part_4/) | 1 / 1 | Black PLA | [STL](part_4/3dpr.stl) · [OpenSCAD](part_4/3dpr.scad) |
+| [<img src="part_5/3dpr.png" width="95" alt="Diffuser sheet">](part_5/) | Diffuser sheet [6t52ns_5](part_5/) | 1 / 3 | Translucent PLA | [STL](part_5/3dpr.stl) · [OpenSCAD](part_5/3dpr.scad) |
+
+| Additional item | Qty | Record |
 | --- | ---: | --- |
-| Left horn half | 1 | [horn_left.stl](horn_left.stl) |
-| Right horn half | 1 | [horn_right.stl](horn_right.stl) |
-| Clamp jaw | 2 | [clamp_left.stl](clamp_left.stl) · [clamp_right.stl](clamp_right.stl) |
-| Diffuser sheet | 1 | [diffuser.stl](diffuser.stl) |
-| M3 × 16 countersunk screw | 4 | [OOMP record](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length) · [5j422](https://oom.lt/a/5j422) |
-| M3 × 8 countersunk screw | 4 | [OOMP record](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length) · [93f5s](https://oom.lt/a/93f5s) |
-| M3 hex nut | 8 | [OOMP record](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3) · [3vb5b](https://oom.lt/a/3vb5b) |
-| M3 flat washer | 4 | [OOMP record](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_washer_m3) · [4ggc6](https://oom.lt/a/4ggc6) |
-| MR16 LED bulb | 1 | Supply a bulb matching the rim dimensions above. |
+| M3 × 16 countersunk hex screw | 4 | [5j422v](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length) |
+| M3 × 8 countersunk hex screw | 4 | [93f5sr](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length) |
+| M3 hex nut | 8 | [3vb5bz](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3) |
+| M3 flat washer | 4 | [4ggc6a](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_washer_m3) |
+| MR16 LED bulb | 1 | [3agxgb](https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/light_bulb_led_mr16_version_1) |
 
 [Combined print STL](3dpr.stl) · [OpenSCAD](3dpr.scad) · [Assembled CAD](assembly.scad) · [Kit 3MF](working.3mf)
 
@@ -309,16 +342,24 @@ Print the horns flange-down, the jaws on their flat bulb-end faces and the trans
 
 1. **Join the horn at the wide end.** Bring the horn halves together. Seat two M3 hex nuts in the shallow pockets and fit two M3 × 16 mm countersunk screws in the seam holes nearest the diffuser. Leave the two holes nearest the bulb open.
 
+   1 × [Left horn half](https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_1) · 1 × [Right horn half](https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_2) · 2 × [M3 hex nut](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3) · 2 × [M3 × 16 countersunk hex screw](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length)
+
    [![CAD assembly step 1](thumbnails/step_01.png)](assembly/cards/step_01.png)
 
 2. **Position the bulb.** Centre the bulb over the round throat with its light-emitting face toward the diffuser. Hold it there while you fit the jaws.
+
+   1 × [MR16 LED bulb](https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/light_bulb_led_mr16_version_1)
 
    [![CAD assembly step 2](thumbnails/step_02.png)](assembly/cards/step_02.png)
 
 3. **Fasten the jaws through the horn.** Bring a jaw around each side of the bulb lip and seat its tabs on the rail flats. At each of the two open holes, pass one M3 × 16 mm screw through a jaw tab, both horn halves and the opposite tab. Seat the nut in the opposite pocket and tighten the two screws evenly.
 
+   1 × [Clamp jaw 1](https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_3) · 1 × [Clamp jaw 2](https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_4) · 2 × [M3 hex nut](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3) · 2 × [M3 × 16 countersunk hex screw](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length)
+
    [![CAD assembly step 3](thumbnails/step_03.png)](assembly/cards/step_03.png)
 
 4. **Bolt on the diffuser.** Insert four M3 × 8 mm countersunk screws from the horn side at the half-pitch holes nearest the corners. Slide the sheet over the screws, then fit a flat washer and nut against the outside of the sheet.
+
+   1 × [Diffuser sheet](https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_5) · 4 × [M3 hex nut](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3) · 4 × [M3 × 8 countersunk hex screw](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length) · 4 × [M3 flat washer](https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_washer_m3)
 
    [![CAD assembly step 4](thumbnails/step_04.png)](assembly/cards/step_04.png)

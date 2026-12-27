@@ -113,7 +113,7 @@ def load_model(**kwargs):
         obj.data.set_sharp_from_angle(angle=math.radians(22))
         obj.location = pose["pos"]
         obj.rotation_euler = [math.radians(angle) for angle in pose["rot"]]
-        obj["bom"] = "jaw" if name.startswith("clamp_") else name
+        obj["bom"] = name
         objects.append((obj, name))
     if job.get("book"):
         # Show only the measured rim and adjacent neck of the owner-supplied bulb.

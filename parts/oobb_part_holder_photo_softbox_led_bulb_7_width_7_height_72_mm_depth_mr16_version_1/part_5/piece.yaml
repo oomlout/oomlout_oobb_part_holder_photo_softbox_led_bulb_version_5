@@ -1,0 +1,19 @@
+parent: oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
+index: 5
+role: diffuser
+name: Diffuser sheet
+folder: part_5
+step: 4
+links:
+  a: https://oom.lt/a/6t52ns_5
+  bip: https://oom.lt/bip/purse_cherry_sound_pink_5
+  md5: https://oom.lt/md5/ae84ef_5
+  oomp: https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_5
+scad_sha256: ec47a29af2b08780ffa42c3d20447b174ceb938eaaa1c93105ef50f3373dc127
+stl_sha256: 94e249cd878e275998e43ca613cf8f9d4dad2f7919f72b2898f783632fe49bec
+png_sha256: f1be799c6153c67ff4f26d29303039e0d61b9cded55bc64d0141b9f3d65981b9
+plate: 1
+filament: 3
+material: Translucent PLA
+usage: Print the 0.5 mm sheet flat using translucent filament. Use slot 3 for Translucent
+  PLA.

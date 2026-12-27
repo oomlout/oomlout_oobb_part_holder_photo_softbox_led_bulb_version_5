@@ -8,3 +8,7 @@
 # These self-contained viewers are checksummed as delivered.
 **/assembly_instructions.html binary
 docs/*/index.html binary
+
+*.scad text eol=lf
+parts/*/assembly/parts.csv text eol=lf
+bip_39_wordlist.txt text eol=lf

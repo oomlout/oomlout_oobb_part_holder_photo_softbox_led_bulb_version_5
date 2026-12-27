@@ -1,0 +1,26 @@
+{
+  "hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length": {
+    "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
+    "md5": "8dc04ae0424362764ab344c4d6c2d0ef",
+    "bip_39_4_word_underscore": "miss_across_retreat_loyal",
+    "catalogue": "oomp_hardware_screw_version_5"
+  },
+  "hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length": {
+    "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length",
+    "md5": "e91880b617c6f217bb01f9803b4bc21d",
+    "bip_39_4_word_underscore": "trouble_series_collect_convince",
+    "catalogue": "oomp_hardware_screw_version_5"
+  },
+  "hardware_nut_m3": {
+    "id": "hardware_nut_m3",
+    "md5": "632d2f1cf592d38bafebf6dcced02499",
+    "bip_39_4_word_underscore": "nasty_dog_guess_horse",
+    "catalogue": "oomlout_oomp_version_1_messy"
+  },
+  "hardware_washer_m3": {
+    "id": "hardware_washer_m3",
+    "md5": "723ab6c63a09d9a8c4eb81703da86eb6",
+    "bip_39_4_word_underscore": "strategy_payment_burst_blade",
+    "catalogue": "oomlout_oomp_version_1_messy"
+  }
+}

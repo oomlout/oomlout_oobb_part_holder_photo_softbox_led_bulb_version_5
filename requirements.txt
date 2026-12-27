@@ -4,4 +4,7 @@ matplotlib
 PyMuPDF
 reportlab
 svglib
+manifold3d
+rtree
+playwright
 

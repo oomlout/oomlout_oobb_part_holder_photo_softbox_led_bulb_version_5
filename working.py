@@ -39,6 +39,7 @@ def run(**kwargs):
     kwargs_2 = copy.deepcopy(kwargs)
     #pop run and generate variables from kwargs
     pop_values = ["run_oomp_populate", "run_oomp", "run_scad", "run_action", "generate_stl", "run_svg", "run_solidcraft", "solidcraft_context"]
+    pop_values.append("slice_profiles")
     for key in pop_values:
         kwargs_2.pop(key, None)
 

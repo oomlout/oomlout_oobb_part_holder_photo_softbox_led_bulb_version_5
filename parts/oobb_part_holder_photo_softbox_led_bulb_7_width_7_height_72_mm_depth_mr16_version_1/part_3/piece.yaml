@@ -1,0 +1,19 @@
+parent: oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
+index: 3
+role: clamp_left
+name: Clamp jaw 1
+folder: part_3
+step: 3
+links:
+  a: https://oom.lt/a/6t52ns_3
+  bip: https://oom.lt/bip/purse_cherry_sound_pink_3
+  md5: https://oom.lt/md5/ae84ef_3
+  oomp: https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_3
+scad_sha256: 133b1e8cd9741b55b341857940c0e6ddd1dfb5a482984d4ab3b10edeac095ce4
+stl_sha256: 4f8ae94c190254624a80240b6d7447cccd35d806bdef4b801fdd3f09d7c2d653
+png_sha256: 05908652896f65a1369232305cbfaf85c00c31211e89d2a47c5dd394dcdb21cf
+plate: 1
+filament: 1
+material: Black PLA
+usage: Print one of each jaw. They share the same shape and face opposite directions
+  in the assembly. Place the flat bulb end down. Use slot 1 for Black PLA.

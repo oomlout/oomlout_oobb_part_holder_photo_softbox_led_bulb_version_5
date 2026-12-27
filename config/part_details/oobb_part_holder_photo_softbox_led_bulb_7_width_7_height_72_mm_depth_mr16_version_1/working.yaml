@@ -1,0 +1,16 @@
+# Flange dimensions use OOBB grid units. Fit dimensions use millimetres.
+width: 7
+height: 7
+depth: 72
+bulb_type: mr16_version_1
+clearance_diameter: 51
+clamp_diameter: 47
+lip_depth: 2
+sheet_thickness: 0.5
+tab_thickness: 3
+tab_pocket_clearance: 0.25
+neck_end_clearance: 0.3
+rail_nut_recess: 1.6
+shoulder_land: 0.25
+jaw_gap: 0
+lip_axial_play: 0.2

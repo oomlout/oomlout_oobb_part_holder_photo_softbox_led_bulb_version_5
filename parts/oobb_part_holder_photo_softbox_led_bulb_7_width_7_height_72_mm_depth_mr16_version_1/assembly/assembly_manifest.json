@@ -1,4 +1,66 @@
 {
+  "source_hashes": {
+    "working.py": "304299cd541d777cf2895056c38ee46ad0ad596f58a0cab3de57a07303668c86",
+    "working_3mf.py": "23042c94753be2607d9626d21fb1241a43ff3ccb3718b80daeb0fa1de51c40c3",
+    "working_action.py": "ede0c6df44d868da167e614d11d038cf69c93f141362f6482a1b1c5509ae0bce",
+    "working_assembly.py": "4170c8bdc3757a0400ed2d3f23e3c5fbb947d0f51eb7b337f369dce0c67a78a1",
+    "working_bulb_clamp.py": "445adcf8e0a1ccfcbdca7cf78192526f92241585278d5f71b533f7f26ef61391",
+    "working_cad.py": "7075f9ca0a82793ef6594e6987269e665e056cc282a00d55779aeac84a02d650",
+    "working_catalogue.py": "23b1db406bc9d94079536d435adeb6a14a5a3b9e31239b8843c353576934a017",
+    "working_delete.py": "6cbda3d6a8af04272d00231ac7a6f1abdc835642ee279c534351a287878f444b",
+    "working_fit_section.py": "d03461b82d3d7e87afa8fbcc80498be443dc1f8c719bd38738dada06229c30c0",
+    "working_navigation.py": "0f783ec19786f754df156d8df0ab2c0d3b69ce6768931ee20e9387726b535954",
+    "working_oomp.py": "774a886d398252d7807fa8efb221b60c125b15b22c8d1f957b6c63730e12f409",
+    "working_oomp_populate.py": "1f3b27dad9e84b376487a65e469d011356902971b43fd266c36633b96de81ea5",
+    "working_oomp_populate_extra_detail.py": "d5701837c5137d4794f9d68df23af3d1963e720eae96c8c762881f0538247a36",
+    "working_pieces.py": "0d398da61bcfb693f3ef844fdbca75b1c1b4f3e115f2a7d544a8d0acb7ff3e12",
+    "working_populate.py": "ce01cab9c5e99dcf6095b82e2a97e487aa6ada611200df935a30d5f49e3d5bcb",
+    "working_printed_pieces.py": "f328f641ec66866524e99db3796042ac84792d81d238743495af32ac6b2e7ed6",
+    "working_publication.py": "719508c3159de66d162fe9bfab3ef2d68bcfa59576d3cc024eb49b1f926e253f",
+    "working_readmes.py": "f58680be5ec5446b54d576d30c5530227f9065ddfad543bfd7b164fc264da4dd",
+    "working_render_scene.py": "6bd94c61d33040c479221bfff6854cea2f7caedcf11f0b609fbc0e6f88484841",
+    "working_renders.py": "e19039092e0616e549d1831d4e301c94b8696345bf61f52354dcd66db847515a",
+    "working_scad.py": "a0f028b1d62487bf1fda684ce894872f7728fcaa3a3b27a69b9df1c305538196",
+    "working_softbox.py": "a063ae958e8196a6b8a245e1460df5f70b02d82eee362113ea51e19da2b997b2",
+    "working_solidcraft.py": "11361ca6326afc71da8924602724a5824b94be6f32b6840b2f2ba9f987319ebf",
+    "working_svg.py": "33c735cc330e0f080cc4fba7d2aa631fe243b749a39c9fea90ce8658e3299259",
+    "working_verify.py": "988c0a5952a05f48ddc2c65e7df85196f51db7aee898218977b35ed07053a975",
+    "action_make_all.py": "e67563378684a53dbe03f85b2cc3dc2fd51c952ab34ec3d9f1e4c3a424fce9ca",
+    "scad_help.py": "04594aeb1997ca6bdb7cc1ab02d099fe30e444038996a50691cd5b73a17565d3",
+    "bip_39_wordlist.txt": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda",
+    "oomp_labels.py": "5a30fbd4ab9be3597fb61661082be3aac1d9c2a879194afee2331295f8b3e5f1",
+    "presentation/assembly_booklet.py": "4b57da178e3bf2bacd0fbdf29a3bf958f864cf0d472d05da1315495aa89e2d63",
+    "presentation/assembly_offline.py": "bcd02fa9fd5cc009bff9b0597f7c2c275eee419426af68500f744fcb3ecedbd5",
+    "presentation/assembly_viewer.py": "241473d24a1a1a589a09f52e0e0a72da1c607ca7c71a8d5105324f095543dae9",
+    "presentation/assembly_viewer.html": "c901ad727cf12e0691f873818adcc3b70d8ac20b7f3a9bbb575bd6f6ac8aa590",
+    "presentation/scripts/lib/assembly_book_pages.py": "27b88518d3952c0c49505f22e83b645fd7ea8444160a0385e039877f92ab9369",
+    "presentation/scripts/lib/assembly_book_sheets.py": "ff36d760000169882bcb188530487438b4a36861bfc907051a72f3f76759284b",
+    "source_file/assembly/hardware.json": "6e196ba9ad489aaa830922809db96391a0b3b88630768bc417c201e7368b7d0c",
+    "source_file/assembly/oomlout-LOGO-unshaded-vector.svg": "f4e85602791944376889a7337718986695f4ee0fd99dfd3bf0ae73445ebdc3ef",
+    "source_file/print_profiles/softbox.3mf": "a05ea1295ee40b8337a74a3b4d7f3ea381a0a32e9fd801d0ab97b6cda6b30e3f",
+    "components/print_profiles/p1s_print_kit.py": "2acb6b1c0488749fcfdf2b62c8ee171f5b2dfe82cd97f0e7ad4f49d77a38d796",
+    "components/print_profiles/print_project_readmes.py": "0b8e1480cacfd293e571401771cc36abf45ec247b276529bec1055aa4c75e168",
+    "components/print_profiles/print_projects.py": "e6f3a20b9254cfab25ecb626c178a32d6a84cdff723415ba064bf91ac23ce0f7",
+    "components/print_profiles/project_summary.py": "852691a90203e40c32d61cf67eda5dd0f8e102d1b91e9bd8efcd33e1211df490",
+    "config/part_details/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/working.yaml": "7d7b79ecc463387b2fe1fdb7c2ea2bb761b01bea7b8fc64a3f4bdb19343bc81c",
+    "parts_source/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/working.yaml": "208bc5877d8e419b8df220fed6638ff392ad54f740f7b978a24a4a58fe0aff46",
+    "parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/working.yaml": "e1eb52fbbaf8ab2b3ba23d0815f4491015593e8139405d4a4f8f50a0ad762d62",
+    "parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/thing.yaml": "7c4d3e852540706f3175e450f7d1fac9f42df8003875673b5dbcbed9d18eaec7",
+    "parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/3dpr.stl": "af9dd05e9f0ed93d8de87205a006be1e6197d2c5d7ae9fedd63f9fd0a0ebb9b1",
+    "parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/3dpr.scad": "3ebf198d316d81f95dcf8db0a9be8b6768f54ee2e8072752b2182b56f320f832",
+    "parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/pieces.json": "aab75eeed9caa4a309db3f734328e1e40cbf70a02849776ad806eef97f918f99",
+    "parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/working.3mf": "dca03b54de77d37541ffaf389fc4b487a99e1de3815ab1f116c4aab7fc902da3",
+    "parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/horn_left.scad": "f135b0960ed66d4cad47e74789263083c27c003eb0c7977c686898bc2413a417",
+    "parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/horn_left.stl": "a03987120e95696fa2848c615eabefc655cc33910274e8e9ee39f0099b8568d6",
+    "parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/horn_right.scad": "1d782b0f2b41ee0ea81a8526d1865b34be810663ffff44a6cfdcb46f0187464d",
+    "parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/horn_right.stl": "b18abb6c9404a62b6c44562306bf6721c7bf414596c16e082ecc75e296800302",
+    "parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/clamp_left.scad": "133b1e8cd9741b55b341857940c0e6ddd1dfb5a482984d4ab3b10edeac095ce4",
+    "parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/clamp_left.stl": "4f8ae94c190254624a80240b6d7447cccd35d806bdef4b801fdd3f09d7c2d653",
+    "parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/clamp_right.scad": "133b1e8cd9741b55b341857940c0e6ddd1dfb5a482984d4ab3b10edeac095ce4",
+    "parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/clamp_right.stl": "4f8ae94c190254624a80240b6d7447cccd35d806bdef4b801fdd3f09d7c2d653",
+    "parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/diffuser.scad": "ec47a29af2b08780ffa42c3d20447b174ceb938eaaa1c93105ef50f3373dc127",
+    "parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/diffuser.stl": "94e249cd878e275998e43ca613cf8f9d4dad2f7919f72b2898f783632fe49bec"
+  },
   "configuration_title": "MR16 LED bulb softbox",
   "style": {
     "page_mm": [
@@ -25,6 +87,9 @@
     "cover_subtitle": "7 \u00d7 7 OOBB grid / 72 mm deep",
     "project_name": "oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5",
     "project_url": "https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5",
+    "parts_title": "Parts",
+    "viewer_url": "https://oomlout.github.io/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/",
+    "holder_url": "https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1",
     "logo_svg": "source_file/assembly/oomlout-LOGO-unshaded-vector.svg",
     "logo_symbol_subpaths": 3,
     "details_title": "Print and assembly",
@@ -35,7 +100,7 @@
       "Bring a jaw around each side of the bulb lip and seat its tabs on the rail flats. At each of the two open holes, pass one M3 \u00d7 16 mm screw through a jaw tab, both horn halves and the opposite tab. Seat the nut in the opposite pocket and tighten the two screws evenly.",
       "Insert four M3 \u00d7 8 mm countersunk screws from the horn side at the half-pitch holes nearest the corners. Slide the sheet over the screws, then fit a flat washer and nut against the outside of the sheet.",
       "The bulb illustration shows its measured rim. Physical print, fit and thermal performance remain untested.",
-      "Hardware catalogue records: <a href=\"https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length\"><u>M3 \u00d7 16 countersunk screw</u></a> \u00b7 <a href=\"https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length\"><u>M3 \u00d7 8 countersunk screw</u></a> \u00b7 <a href=\"https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3\"><u>M3 hex nut</u></a> \u00b7 <a href=\"https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_washer_m3\"><u>M3 flat washer</u></a>",
+      "Hardware catalogue records: <a href=\"https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length\"><u>M3 \u00d7 16 countersunk hex screw</u></a> \u00b7 <a href=\"https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length\"><u>M3 \u00d7 8 countersunk hex screw</u></a> \u00b7 <a href=\"https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3\"><u>M3 hex nut</u></a> \u00b7 <a href=\"https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_washer_m3\"><u>M3 flat washer</u></a>",
       "AI-generated CAD images and instructions. Errors possible."
     ],
     "summary_title": "Printed pieces",
@@ -48,69 +113,194 @@
   },
   "parts": {
     "horn_left": {
+      "filament": 2,
       "files": [
         "horn_left"
       ],
+      "index": 1,
       "key": "horn_left",
+      "material": "Teal PLA",
       "name": "Left horn half",
       "quantity": 1,
-      "id": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1__horn_left",
-      "identity_source": "Production STL in this part folder"
+      "step": 1,
+      "id": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_1",
+      "md5_6_alpha": "6t52ns_1",
+      "short_url": "https://oom.lt/a/6t52ns_1",
+      "short_label": "oom.lt/a/6t52ns_1",
+      "links": {
+        "a": "https://oom.lt/a/6t52ns_1",
+        "bip": "https://oom.lt/bip/purse_cherry_sound_pink_1",
+        "md5": "https://oom.lt/md5/ae84ef_1",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_1",
+      "plate": 1,
+      "md5": "ae84ef3f528d46341525a0f9bf4d80e8",
+      "bip_url": "https://oom.lt/bip/purse_cherry_sound_pink_1",
+      "md5_url": "https://oom.lt/md5/ae84ef_1",
+      "oomp_url": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_1",
+      "steps": [
+        1
+      ]
     },
     "horn_right": {
+      "filament": 2,
       "files": [
         "horn_right"
       ],
+      "index": 2,
       "key": "horn_right",
+      "material": "Teal PLA",
       "name": "Right horn half",
       "quantity": 1,
-      "id": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1__horn_right",
-      "identity_source": "Production STL in this part folder"
+      "step": 1,
+      "id": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_2",
+      "md5_6_alpha": "6t52ns_2",
+      "short_url": "https://oom.lt/a/6t52ns_2",
+      "short_label": "oom.lt/a/6t52ns_2",
+      "links": {
+        "a": "https://oom.lt/a/6t52ns_2",
+        "bip": "https://oom.lt/bip/purse_cherry_sound_pink_2",
+        "md5": "https://oom.lt/md5/ae84ef_2",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_2"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_2",
+      "plate": 1,
+      "md5": "ae84ef3f528d46341525a0f9bf4d80e8",
+      "bip_url": "https://oom.lt/bip/purse_cherry_sound_pink_2",
+      "md5_url": "https://oom.lt/md5/ae84ef_2",
+      "oomp_url": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_2",
+      "steps": [
+        1
+      ]
     },
-    "jaw": {
+    "clamp_left": {
+      "filament": 1,
       "files": [
-        "clamp_left",
+        "clamp_left"
+      ],
+      "index": 3,
+      "key": "clamp_left",
+      "material": "Black PLA",
+      "name": "Clamp jaw 1",
+      "quantity": 1,
+      "step": 3,
+      "id": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_3",
+      "md5_6_alpha": "6t52ns_3",
+      "short_url": "https://oom.lt/a/6t52ns_3",
+      "short_label": "oom.lt/a/6t52ns_3",
+      "links": {
+        "a": "https://oom.lt/a/6t52ns_3",
+        "bip": "https://oom.lt/bip/purse_cherry_sound_pink_3",
+        "md5": "https://oom.lt/md5/ae84ef_3",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_3"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_3",
+      "plate": 1,
+      "md5": "ae84ef3f528d46341525a0f9bf4d80e8",
+      "bip_url": "https://oom.lt/bip/purse_cherry_sound_pink_3",
+      "md5_url": "https://oom.lt/md5/ae84ef_3",
+      "oomp_url": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_3",
+      "steps": [
+        3
+      ]
+    },
+    "clamp_right": {
+      "filament": 1,
+      "files": [
         "clamp_right"
       ],
-      "key": "jaw",
-      "name": "Clamp jaw",
-      "quantity": 2,
-      "id": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1__jaw",
-      "identity_source": "Production STL in this part folder"
+      "index": 4,
+      "key": "clamp_right",
+      "material": "Black PLA",
+      "name": "Clamp jaw 2",
+      "quantity": 1,
+      "step": 3,
+      "id": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_4",
+      "md5_6_alpha": "6t52ns_4",
+      "short_url": "https://oom.lt/a/6t52ns_4",
+      "short_label": "oom.lt/a/6t52ns_4",
+      "links": {
+        "a": "https://oom.lt/a/6t52ns_4",
+        "bip": "https://oom.lt/bip/purse_cherry_sound_pink_4",
+        "md5": "https://oom.lt/md5/ae84ef_4",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_4"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_4",
+      "plate": 1,
+      "md5": "ae84ef3f528d46341525a0f9bf4d80e8",
+      "bip_url": "https://oom.lt/bip/purse_cherry_sound_pink_4",
+      "md5_url": "https://oom.lt/md5/ae84ef_4",
+      "oomp_url": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_4",
+      "steps": [
+        3
+      ]
     },
     "diffuser": {
+      "filament": 3,
       "files": [
         "diffuser"
       ],
+      "index": 5,
       "key": "diffuser",
+      "material": "Translucent PLA",
       "name": "Diffuser sheet",
       "quantity": 1,
-      "id": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1__diffuser",
-      "identity_source": "Production STL in this part folder"
+      "step": 4,
+      "id": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_5",
+      "md5_6_alpha": "6t52ns_5",
+      "short_url": "https://oom.lt/a/6t52ns_5",
+      "short_label": "oom.lt/a/6t52ns_5",
+      "links": {
+        "a": "https://oom.lt/a/6t52ns_5",
+        "bip": "https://oom.lt/bip/purse_cherry_sound_pink_5",
+        "md5": "https://oom.lt/md5/ae84ef_5",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_5"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_5",
+      "plate": 1,
+      "md5": "ae84ef3f528d46341525a0f9bf4d80e8",
+      "bip_url": "https://oom.lt/bip/purse_cherry_sound_pink_5",
+      "md5_url": "https://oom.lt/md5/ae84ef_5",
+      "oomp_url": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_5",
+      "steps": [
+        4
+      ]
     },
     "screw16": {
       "catalogue": "oomp_hardware_screw_version_5",
       "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
       "key": "screw16",
-      "name": "M3 \u00d7 16 countersunk screw",
+      "name": "M3 \u00d7 16 countersunk hex screw",
       "quantity": 4,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
       "md5": "8dc04ae0424362764ab344c4d6c2d0ef",
-      "md5_6_alpha": "5j422",
-      "short_label": "oom.lt/a/5j422",
-      "short_url": "https://oom.lt/a/5j422",
-      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length"
+      "md5_6_alpha": "5j422v",
+      "short_label": "oom.lt/a/5j422v",
+      "short_url": "https://oom.lt/a/5j422v",
+      "bip_url": "https://oom.lt/bip/miss_across_retreat_loyal",
+      "steps": [
+        1,
+        3
+      ],
+      "step": 1
     },
     "screw8": {
       "catalogue": "oomp_hardware_screw_version_5",
       "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length",
       "key": "screw8",
-      "name": "M3 \u00d7 8 countersunk screw",
+      "name": "M3 \u00d7 8 countersunk hex screw",
       "quantity": 4,
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length",
       "md5": "e91880b617c6f217bb01f9803b4bc21d",
-      "md5_6_alpha": "93f5s",
-      "short_label": "oom.lt/a/93f5s",
-      "short_url": "https://oom.lt/a/93f5s",
-      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length"
+      "md5_6_alpha": "93f5sr",
+      "short_label": "oom.lt/a/93f5sr",
+      "short_url": "https://oom.lt/a/93f5sr",
+      "bip_url": "https://oom.lt/bip/trouble_series_collect_convince",
+      "steps": [
+        4
+      ],
+      "step": 4
     },
     "nut": {
       "catalogue": "oomlout_oomp_version_1_messy",
@@ -118,11 +308,18 @@
       "key": "nut",
       "name": "M3 hex nut",
       "quantity": 8,
+      "identity_source": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3",
       "md5": "632d2f1cf592d38bafebf6dcced02499",
-      "md5_6_alpha": "3vb5b",
-      "short_label": "oom.lt/a/3vb5b",
-      "short_url": "https://oom.lt/a/3vb5b",
-      "identity_source": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3"
+      "md5_6_alpha": "3vb5bz",
+      "short_label": "oom.lt/a/3vb5bz",
+      "short_url": "https://oom.lt/a/3vb5bz",
+      "bip_url": "https://oom.lt/bip/nasty_dog_guess_horse",
+      "steps": [
+        1,
+        3,
+        4
+      ],
+      "step": 1
     },
     "washer": {
       "catalogue": "oomlout_oomp_version_1_messy",
@@ -130,11 +327,16 @@
       "key": "washer",
       "name": "M3 flat washer",
       "quantity": 4,
+      "identity_source": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_washer_m3",
       "md5": "723ab6c63a09d9a8c4eb81703da86eb6",
-      "md5_6_alpha": "4ggc6",
-      "short_label": "oom.lt/a/4ggc6",
-      "short_url": "https://oom.lt/a/4ggc6",
-      "identity_source": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_washer_m3"
+      "md5_6_alpha": "4ggc6a",
+      "short_label": "oom.lt/a/4ggc6a",
+      "short_url": "https://oom.lt/a/4ggc6a",
+      "bip_url": "https://oom.lt/bip/strategy_payment_burst_blade",
+      "steps": [
+        4
+      ],
+      "step": 4
     },
     "bulb": {
       "catalogue": null,
@@ -142,7 +344,16 @@
       "key": "bulb",
       "name": "MR16 LED bulb",
       "quantity": 1,
-      "identity_source": "Owner-supplied dimensional specification. CAD shows the rim and neck."
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/light_bulb_led_mr16_version_1",
+      "md5": "545734cbecc88e32655b316fe70993bb",
+      "md5_6_alpha": "3agxgb",
+      "short_label": "oom.lt/a/3agxgb",
+      "short_url": "https://oom.lt/a/3agxgb",
+      "bip_url": "https://oom.lt/bip/february_rifle_cream_sunset",
+      "steps": [
+        2
+      ],
+      "step": 2
     }
   },
   "steps": [
@@ -210,7 +421,8 @@
         ]
       },
       "loose_parts": {
-        "jaw": 2,
+        "clamp_left": 1,
+        "clamp_right": 1,
         "nut": 2,
         "screw16": 2
       },
@@ -253,7 +465,8 @@
   "printed_keys": [
     "horn_left",
     "horn_right",
-    "jaw",
+    "clamp_left",
+    "clamp_right",
     "diffuser"
   ],
   "physical_item_count": 26,
@@ -261,45 +474,159 @@
   "summary_inventory": {
     "printed": [
       {
+        "filament": 2,
         "files": [
           "horn_left"
         ],
+        "index": 1,
         "key": "horn_left",
+        "material": "Teal PLA",
         "name": "Left horn half",
         "quantity": 1,
-        "id": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1__horn_left",
-        "identity_source": "Production STL in this part folder"
+        "step": 1,
+        "id": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_1",
+        "md5_6_alpha": "6t52ns_1",
+        "short_url": "https://oom.lt/a/6t52ns_1",
+        "short_label": "oom.lt/a/6t52ns_1",
+        "links": {
+          "a": "https://oom.lt/a/6t52ns_1",
+          "bip": "https://oom.lt/bip/purse_cherry_sound_pink_1",
+          "md5": "https://oom.lt/md5/ae84ef_1",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_1",
+        "plate": 1,
+        "md5": "ae84ef3f528d46341525a0f9bf4d80e8",
+        "bip_url": "https://oom.lt/bip/purse_cherry_sound_pink_1",
+        "md5_url": "https://oom.lt/md5/ae84ef_1",
+        "oomp_url": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_1",
+        "steps": [
+          1
+        ]
       },
       {
+        "filament": 2,
         "files": [
           "horn_right"
         ],
+        "index": 2,
         "key": "horn_right",
+        "material": "Teal PLA",
         "name": "Right horn half",
         "quantity": 1,
-        "id": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1__horn_right",
-        "identity_source": "Production STL in this part folder"
+        "step": 1,
+        "id": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_2",
+        "md5_6_alpha": "6t52ns_2",
+        "short_url": "https://oom.lt/a/6t52ns_2",
+        "short_label": "oom.lt/a/6t52ns_2",
+        "links": {
+          "a": "https://oom.lt/a/6t52ns_2",
+          "bip": "https://oom.lt/bip/purse_cherry_sound_pink_2",
+          "md5": "https://oom.lt/md5/ae84ef_2",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_2"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_2",
+        "plate": 1,
+        "md5": "ae84ef3f528d46341525a0f9bf4d80e8",
+        "bip_url": "https://oom.lt/bip/purse_cherry_sound_pink_2",
+        "md5_url": "https://oom.lt/md5/ae84ef_2",
+        "oomp_url": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_2",
+        "steps": [
+          1
+        ]
       },
       {
+        "filament": 1,
         "files": [
-          "clamp_left",
+          "clamp_left"
+        ],
+        "index": 3,
+        "key": "clamp_left",
+        "material": "Black PLA",
+        "name": "Clamp jaw 1",
+        "quantity": 1,
+        "step": 3,
+        "id": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_3",
+        "md5_6_alpha": "6t52ns_3",
+        "short_url": "https://oom.lt/a/6t52ns_3",
+        "short_label": "oom.lt/a/6t52ns_3",
+        "links": {
+          "a": "https://oom.lt/a/6t52ns_3",
+          "bip": "https://oom.lt/bip/purse_cherry_sound_pink_3",
+          "md5": "https://oom.lt/md5/ae84ef_3",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_3"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_3",
+        "plate": 1,
+        "md5": "ae84ef3f528d46341525a0f9bf4d80e8",
+        "bip_url": "https://oom.lt/bip/purse_cherry_sound_pink_3",
+        "md5_url": "https://oom.lt/md5/ae84ef_3",
+        "oomp_url": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_3",
+        "steps": [
+          3
+        ]
+      },
+      {
+        "filament": 1,
+        "files": [
           "clamp_right"
         ],
-        "key": "jaw",
-        "name": "Clamp jaw",
-        "quantity": 2,
-        "id": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1__jaw",
-        "identity_source": "Production STL in this part folder"
+        "index": 4,
+        "key": "clamp_right",
+        "material": "Black PLA",
+        "name": "Clamp jaw 2",
+        "quantity": 1,
+        "step": 3,
+        "id": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_4",
+        "md5_6_alpha": "6t52ns_4",
+        "short_url": "https://oom.lt/a/6t52ns_4",
+        "short_label": "oom.lt/a/6t52ns_4",
+        "links": {
+          "a": "https://oom.lt/a/6t52ns_4",
+          "bip": "https://oom.lt/bip/purse_cherry_sound_pink_4",
+          "md5": "https://oom.lt/md5/ae84ef_4",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_4"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_4",
+        "plate": 1,
+        "md5": "ae84ef3f528d46341525a0f9bf4d80e8",
+        "bip_url": "https://oom.lt/bip/purse_cherry_sound_pink_4",
+        "md5_url": "https://oom.lt/md5/ae84ef_4",
+        "oomp_url": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_4",
+        "steps": [
+          3
+        ]
       },
       {
+        "filament": 3,
         "files": [
           "diffuser"
         ],
+        "index": 5,
         "key": "diffuser",
+        "material": "Translucent PLA",
         "name": "Diffuser sheet",
         "quantity": 1,
-        "id": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1__diffuser",
-        "identity_source": "Production STL in this part folder"
+        "step": 4,
+        "id": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_5",
+        "md5_6_alpha": "6t52ns_5",
+        "short_url": "https://oom.lt/a/6t52ns_5",
+        "short_label": "oom.lt/a/6t52ns_5",
+        "links": {
+          "a": "https://oom.lt/a/6t52ns_5",
+          "bip": "https://oom.lt/bip/purse_cherry_sound_pink_5",
+          "md5": "https://oom.lt/md5/ae84ef_5",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_5"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_5",
+        "plate": 1,
+        "md5": "ae84ef3f528d46341525a0f9bf4d80e8",
+        "bip_url": "https://oom.lt/bip/purse_cherry_sound_pink_5",
+        "md5_url": "https://oom.lt/md5/ae84ef_5",
+        "oomp_url": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_5",
+        "steps": [
+          4
+        ]
       }
     ],
     "hardware": [
@@ -307,25 +634,36 @@
         "catalogue": "oomp_hardware_screw_version_5",
         "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
         "key": "screw16",
-        "name": "M3 \u00d7 16 countersunk screw",
+        "name": "M3 \u00d7 16 countersunk hex screw",
         "quantity": 4,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length",
         "md5": "8dc04ae0424362764ab344c4d6c2d0ef",
-        "md5_6_alpha": "5j422",
-        "short_label": "oom.lt/a/5j422",
-        "short_url": "https://oom.lt/a/5j422",
-        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length"
+        "md5_6_alpha": "5j422v",
+        "short_label": "oom.lt/a/5j422v",
+        "short_url": "https://oom.lt/a/5j422v",
+        "bip_url": "https://oom.lt/bip/miss_across_retreat_loyal",
+        "steps": [
+          1,
+          3
+        ],
+        "step": 1
       },
       {
         "catalogue": "oomp_hardware_screw_version_5",
         "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length",
         "key": "screw8",
-        "name": "M3 \u00d7 8 countersunk screw",
+        "name": "M3 \u00d7 8 countersunk hex screw",
         "quantity": 4,
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length",
         "md5": "e91880b617c6f217bb01f9803b4bc21d",
-        "md5_6_alpha": "93f5s",
-        "short_label": "oom.lt/a/93f5s",
-        "short_url": "https://oom.lt/a/93f5s",
-        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length"
+        "md5_6_alpha": "93f5sr",
+        "short_label": "oom.lt/a/93f5sr",
+        "short_url": "https://oom.lt/a/93f5sr",
+        "bip_url": "https://oom.lt/bip/trouble_series_collect_convince",
+        "steps": [
+          4
+        ],
+        "step": 4
       },
       {
         "catalogue": "oomlout_oomp_version_1_messy",
@@ -333,11 +671,18 @@
         "key": "nut",
         "name": "M3 hex nut",
         "quantity": 8,
+        "identity_source": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3",
         "md5": "632d2f1cf592d38bafebf6dcced02499",
-        "md5_6_alpha": "3vb5b",
-        "short_label": "oom.lt/a/3vb5b",
-        "short_url": "https://oom.lt/a/3vb5b",
-        "identity_source": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_nut_m3"
+        "md5_6_alpha": "3vb5bz",
+        "short_label": "oom.lt/a/3vb5bz",
+        "short_url": "https://oom.lt/a/3vb5bz",
+        "bip_url": "https://oom.lt/bip/nasty_dog_guess_horse",
+        "steps": [
+          1,
+          3,
+          4
+        ],
+        "step": 1
       },
       {
         "catalogue": "oomlout_oomp_version_1_messy",
@@ -345,11 +690,16 @@
         "key": "washer",
         "name": "M3 flat washer",
         "quantity": 4,
+        "identity_source": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_washer_m3",
         "md5": "723ab6c63a09d9a8c4eb81703da86eb6",
-        "md5_6_alpha": "4ggc6",
-        "short_label": "oom.lt/a/4ggc6",
-        "short_url": "https://oom.lt/a/4ggc6",
-        "identity_source": "https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/hardware_washer_m3"
+        "md5_6_alpha": "4ggc6a",
+        "short_label": "oom.lt/a/4ggc6a",
+        "short_url": "https://oom.lt/a/4ggc6a",
+        "bip_url": "https://oom.lt/bip/strategy_payment_burst_blade",
+        "steps": [
+          4
+        ],
+        "step": 4
       },
       {
         "catalogue": null,
@@ -357,7 +707,16 @@
         "key": "bulb",
         "name": "MR16 LED bulb",
         "quantity": 1,
-        "identity_source": "Owner-supplied dimensional specification. CAD shows the rim and neck."
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/tree/main/parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/light_bulb_led_mr16_version_1",
+        "md5": "545734cbecc88e32655b316fe70993bb",
+        "md5_6_alpha": "3agxgb",
+        "short_label": "oom.lt/a/3agxgb",
+        "short_url": "https://oom.lt/a/3agxgb",
+        "bip_url": "https://oom.lt/bip/february_rifle_cream_sunset",
+        "steps": [
+          2
+        ],
+        "step": 2
       }
     ]
   },

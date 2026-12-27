@@ -1,4 +1,5 @@
 """Render the generated print meshes and lay out the two contact sheets."""
+import hashlib
 import json
 from pathlib import Path
 import shutil
@@ -78,6 +79,23 @@ def main(**kwargs):
         raise RuntimeError("Add Blender to PATH to regenerate the studio renders")
     destination = folder / "renders"
     destination.mkdir(exist_ok=True)
+    # Cache only a complete, byte-checked studio set generated from this CAD.
+    outputs = [v["name"] + ".png" for v in views] + ["assembly_contact_sheet.png", "parts_contact_sheet.png"]
+    inputs = [Path(__file__), Path(__file__).with_name("working_render_scene.py")]
+    inputs.extend(folder / (name + ".stl") for name in thing["print_pieces"])
+    key = hashlib.sha256(json.dumps([views, details, thing["assembly_poses"], thing["clamp_hardware"],
+                                     thing["face_hardware"]], sort_keys=True).encode())
+    for path in inputs:
+        key.update(path.read_bytes())
+    stamp = Path("build") / folder.name / "studio.json"
+    stamp.parent.mkdir(parents=True, exist_ok=True)
+    def signature():
+        return dict(source=key.hexdigest(), images={
+            name: hashlib.sha256((destination / name).read_bytes()).hexdigest()
+            for name in outputs if (destination / name).is_file()})
+    if stamp.is_file() and signature() == json.loads(stamp.read_bytes()) and len(signature()["images"]) == len(outputs):
+        print("Verified cached studio images")
+        return
     with TemporaryDirectory(dir=destination) as stage:
         stage = Path(stage)
         job = dict(part_folder=str(folder), output=str(stage), details=details, views=views,
@@ -99,6 +117,7 @@ def main(**kwargs):
         contact_sheet(folder=stage, details=details, views=views[4:], title="Parts and fit", filename="parts_contact_sheet.png")
         for png in stage.glob("*.png"):
             png.replace(destination / png.name)
+    stamp.write_text(json.dumps(signature()), encoding="utf-8")
 
 
 if __name__ == "__main__":

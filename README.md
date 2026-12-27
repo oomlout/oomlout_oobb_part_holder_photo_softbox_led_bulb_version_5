@@ -2,6 +2,8 @@
 
 A printable photographic softbox that clamps onto the lip of an MR16 LED bulb and carries a bolt-on translucent diffuser.
 
+[Read online](https://oomlout.github.io/oomlout_oobb_part_holder_photo_softbox_led_bulb_version_5/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/) · [PDF](parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/assembly_instructions.pdf?raw=1) · [Offline HTML](parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/assembly_instructions.html?raw=1) · [Parts CSV](parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/parts.csv)
+
 The split bulb clamp and bolt-on diffuser follow Martin McDoozle’s design brief. The flange and hole pattern use the [OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) by [oomlout](https://github.com/oomlout).
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
@@ -24,7 +26,7 @@ Each design also has its own printer files under `parts/<part-id>/`. The part fo
 
 ## Regeneration
 
-Edit the dimensions, hardware or steps in [populate](working_oomp_populate.py) and run `python action_make_all.py` from the project root. [Build setup](presentation/) · [OOBB navigation](navigation_oobb/)
+Edit [fit dimensions](config/part_details/) or change the hardware and steps in [populate](working_oomp_populate.py) and run `python action_make_all.py` from the project root. [Build setup](presentation/) · [Regeneration notes](README_AI.md) · [OOBB navigation](navigation_oobb/)
 
 ## Assembly
 

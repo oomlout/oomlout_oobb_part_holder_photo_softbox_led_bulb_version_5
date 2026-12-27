@@ -204,7 +204,7 @@ def publish(**kwargs):
             part["md5_6_alpha"], mono_bold, style["font_code_pt"]
         )
         pdf.linkURL(
-            part["short_url"],
+            part["identity_source"],
             (x, baseline - 1, end, baseline + style["font_code_pt"]),
             relative=0,
             thickness=0,

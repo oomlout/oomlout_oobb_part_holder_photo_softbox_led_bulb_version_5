@@ -22,7 +22,10 @@ def create_generic(**kwargs):
         #create it
         os.makedirs(directory_source)
     directories = os.listdir(directory_source)
+    selected = kwargs.get("filter", "")
     for directory  in directories:
+        if selected and selected not in directory:
+            continue
         directory_full = f"{directory_source}/{directory}"
         filenames = os.listdir(f"{directory_full}")
         for filename in filenames:
@@ -57,7 +60,9 @@ def create_generic(**kwargs):
             part["oobb_name"] = "softbox"
             part["link_github"] = f"{GITHUB}/tree/main/parts/{thing}"
             part["md5"] = hashlib.md5(thing.encode()).hexdigest()
-            part["md5_6_alpha"] = oomp.hex_to_base36(part["md5"][:6])
+            from oomp_labels import printed_codes
+            part["md5_6"] = part["md5"][:6]
+            part["md5_6_alpha"], part["bip_39_4_word_underscore"] = printed_codes(part)
             (folder / "working.yaml").write_text(yaml.safe_dump(part, allow_unicode=True, sort_keys=False), encoding="utf-8")
             continue
         import oomp_helper
@@ -262,5 +267,4 @@ def create_generic(**kwargs):
 
 if __name__ == "__main__":
     # run the function
-    load_parts()    
-    
+    load_parts()

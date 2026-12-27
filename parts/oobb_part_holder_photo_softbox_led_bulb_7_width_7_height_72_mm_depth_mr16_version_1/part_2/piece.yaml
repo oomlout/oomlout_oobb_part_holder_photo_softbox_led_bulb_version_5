@@ -1,0 +1,18 @@
+parent: oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1
+index: 2
+role: horn_right
+name: Right horn half
+folder: part_2
+step: 1
+links:
+  a: https://oom.lt/a/6t52ns_2
+  bip: https://oom.lt/bip/purse_cherry_sound_pink_2
+  md5: https://oom.lt/md5/ae84ef_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_2
+scad_sha256: 1d782b0f2b41ee0ea81a8526d1865b34be810663ffff44a6cfdcb46f0187464d
+stl_sha256: b18abb6c9404a62b6c44562306bf6721c7bf414596c16e082ecc75e296800302
+png_sha256: 61de31015ad3a51eb91272f3489a89b1e85dc9bc0b0adea2f6e05947453e1cba
+plate: 1
+filament: 2
+material: Teal PLA
+usage: Print with the wide flange against the build plate. Use slot 2 for Teal PLA.

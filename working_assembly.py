@@ -9,8 +9,9 @@ import shutil
 import subprocess
 
 import yaml
-from oomp import hex_to_base36
-from working_catalogue import ROOT, REPO, GITHUB, records
+import working_pieces
+from oomp_labels import printed_codes, digest_for
+from working_catalogue import ROOT, REPO, GITHUB, PAGES, records
 from presentation import assembly_booklet, assembly_viewer
 
 
@@ -25,6 +26,7 @@ def build(**kwargs):
     assembly.mkdir(exist_ok=True)
     thing = yaml.safe_load((folder / "thing.yaml").read_bytes())["thing"]
     recipe = part["publication"]
+    hardware = json.loads((ROOT / "source_file/assembly/hardware.json").read_bytes())
     inventory = {}
     printed = []
     views = []
@@ -34,16 +36,26 @@ def build(**kwargs):
         key = item["key"]
         if item.get("files"):
             printed.append(key)
-            item["id"] = folder.name + "__" + key
-            item["identity_source"] = "Production STL in this part folder"
-        elif item.get("catalogue"):
-            item["md5"] = hashlib.md5(item["id"].encode()).hexdigest()
-            item["md5_6_alpha"] = hex_to_base36(item["md5"][:6])
-            item["short_label"] = "oom.lt/a/" + item["md5_6_alpha"]
-            item["short_url"] = "https://" + item["short_label"]
-            item["identity_source"] = f"https://github.com/oomlout/{item['catalogue']}/tree/main/parts/{item['id']}"
         else:
-            item["identity_source"] = "Owner-supplied dimensional specification. CAD shows the rim and neck."
+            if item.get("catalogue"):
+                record = hardware[item["id"]]
+                if record["catalogue"] != item["catalogue"] or record["md5"] != digest_for(item["id"]):
+                    raise ValueError(f"Check the OOMP record for {key}")
+                item["identity_source"] = f"https://github.com/oomlout/{item['catalogue']}/tree/main/parts/{item['id']}"
+            else:
+                reference = assembly / item["id"]
+                reference.mkdir(exist_ok=True)
+                (reference / "README.md").write_text(
+                    f"# MR16 bulb reference\n\nThe illustration shows the rim and neck only. "
+                    f"The jaws have a {part['clearance_diameter']:g} mm pocket and {part['clamp_diameter']:g} mm shoulders "
+                    f"for a {part['lip_depth']:g} mm lip. This project-local reference identifies the fit. "
+                    "Supply a bulb separately. Physical fit and thermal performance are untested.\n", encoding="utf-8")
+                record = item
+                item["identity_source"] = f"{GITHUB}/tree/main/parts/{folder.name}/assembly/{item['id']}"
+            item["md5"] = digest_for(item["id"])
+            code, phrase = printed_codes(record)
+            item.update(md5_6_alpha=code, short_label="oom.lt/a/"+code,
+                        short_url="https://oom.lt/a/"+code, bip_url="https://oom.lt/bip/"+phrase)
         inventory[key] = item
         views.append(dict(name="part_"+key, single=key, show="book", pose=0, eye=eye, expected={key:1}))
     groups = []
@@ -71,8 +83,11 @@ def build(**kwargs):
     for name in thing["print_pieces"]:
         key_hash.update((folder/(name+".stl")).read_bytes())
     stamp = output / "render.sha256"
-    if (not stamp.is_file() or stamp.read_text() != key_hash.hexdigest() or not scene_file.is_file()
-            or not all((raw/(v["name"]+".png")).is_file() for v in views)):
+    paths = [scene_file] + [raw / (v["name"] + ".png") for v in views]
+    def signature():
+        return dict(key=key_hash.hexdigest(), images={p.name:working_pieces.digest(p) for p in paths})
+    if (not stamp.is_file() or not all(p.is_file() for p in paths)
+            or stamp.read_text() != json.dumps(signature())):
         if not blender:
             raise RuntimeError("Set BLENDER_EXE or add Blender to PATH")
         job_path = output / "scene.json"
@@ -82,7 +97,11 @@ def build(**kwargs):
                                      "--python", str(renderer), "--", str(job_path)], stdout=log, stderr=subprocess.STDOUT)
         if result.returncode:
             raise RuntimeError(f"See {output / 'blender.log'}")
-        stamp.write_text(key_hash.hexdigest())
+        stamp.write_text(json.dumps(signature()))
+    working_pieces.publish(folder=folder, part=part, raw=raw, inventory=inventory, steps=steps)
+    for key, item in inventory.items():
+        item["steps"] = [s["number"] for s in steps if key in s["loose_parts"]]
+        item["step"] = item["steps"][0]
     style = dict(page_mm=[297,210], columns=2, rows=2, margin_mm=6, gutter_mm=4, border="000000",
                  border_radius_mm=3, border_width_pt=3, component_border_width_pt=1.1, thumbnail_height_mm=8.5,
                  quantity_shift_mm=1, font_body_pt=7, font_code_pt=6.4, font_url_prefix_pt=4.8, quantity_pt=5.8)
@@ -91,7 +110,9 @@ def build(**kwargs):
         for item in inventory.values() if item.get("catalogue")
     ]
     book = dict(cover_title=recipe["title"], cover_subtitle=f'{part["width"]} × {part["height"]} OOBB grid / {part["depth"]} mm deep',
-                project_name=REPO, project_url=GITHUB, logo_svg="source_file/assembly/oomlout-LOGO-unshaded-vector.svg",
+                project_name=REPO, project_url=GITHUB, parts_title="Parts",
+                viewer_url=f"{PAGES}{folder.name}/", holder_url=f"{GITHUB}/tree/main/parts/{folder.name}",
+                logo_svg="source_file/assembly/oomlout-LOGO-unshaded-vector.svg",
                 logo_symbol_subpaths=3, details_title="Print and assembly",
                 details=["Print the horn halves flange-down, the two jaws flat on their bulb-end faces and the translucent sheet flat.",
                          *[step["action"] for step in steps],
@@ -100,13 +121,20 @@ def build(**kwargs):
                          "AI-generated CAD images and instructions. Errors possible."],
                 summary_title="Printed pieces", hardware_title="Bulb and hardware", summary_view="book_cover",
                 signature_pages=4, summary_step=True, viewer_layout="a4-landscape-four-step")
-    data = dict(configuration_title=recipe["title"], style=style, book=book, parts=inventory, steps=steps,
+    data = dict(source_hashes=working_pieces.source_hashes(folder), configuration_title=recipe["title"], style=style, book=book, parts=inventory, steps=steps,
                 printed_keys=printed, physical_item_count=sum(quantities.values()),
                 print_layout_sha256=hashlib.sha256((folder/"3dpr.stl").read_bytes()).hexdigest())
     assembly_booklet.publish(output=output, data=data)
     assembly_booklet.review_outputs(output=output, data=data)
+    with (output/"parts.csv").open("w", encoding="utf-8", newline="") as handle:
+        fields = ["key","name","quantity","id","md5","md5_6_alpha","short_url","identity_source",
+                  "index","plate","filament","material","step","steps","bip_url","md5_url","oomp_url"]
+        writer = csv.DictWriter(handle, fieldnames=fields, extrasaction="ignore", lineterminator="\n")
+        writer.writeheader()
+        for item in inventory.values():
+            writer.writerow(dict(item, steps=" ".join(str(i) for i in item["steps"])))
     assembly_viewer.publish(output=output, data=data)
-    for name in ("assembly_instructions.pdf", "assembly_instructions.html", "assembly_manifest.json", "contact_sheet.png", "validation.json"):
+    for name in ("assembly_instructions.pdf", "assembly_instructions.html", "assembly_manifest.json", "contact_sheet.png", "validation.json", "parts.csv"):
         shutil.copyfile(output/name, assembly/name)
     for directory in ("pages", "cards"):
         target = assembly/directory
@@ -115,11 +143,6 @@ def build(**kwargs):
         for previous in target.glob(pattern):
             if not (output/directory/previous.name).exists():
                 previous.unlink()
-    with (assembly/"parts.csv").open("w", encoding="utf-8", newline="") as handle:
-        fields = ["key","name","quantity","id","md5","md5_6_alpha","short_url","identity_source"]
-        writer = csv.DictWriter(handle, fieldnames=fields, extrasaction="ignore")
-        writer.writeheader()
-        writer.writerows(inventory.values())
 
 
 def main(**kwargs):

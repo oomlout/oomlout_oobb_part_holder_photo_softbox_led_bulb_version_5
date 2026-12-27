@@ -1,4 +1,5 @@
 from pathlib import Path
+from working_populate import definition
 
 from oomp_populate_helper import build_oomp_id, write_extras
 
@@ -33,12 +34,13 @@ def manual_part(option, index):
 def publication(**kwargs):
     title = kwargs.get("title", "MR16 LED bulb softbox")
     inventory = []
-    inventory.append(dict(key="horn_left", name="Left horn half", quantity=1, files=["horn_left"]))
-    inventory.append(dict(key="horn_right", name="Right horn half", quantity=1, files=["horn_right"]))
-    inventory.append(dict(key="jaw", name="Clamp jaw", quantity=2, files=["clamp_left", "clamp_right"]))
-    inventory.append(dict(key="diffuser", name="Diffuser sheet", quantity=1, files=["diffuser"]))
-    inventory.append(dict(key="screw16", name="M3 × 16 countersunk screw", quantity=4, id="hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length", catalogue="oomp_hardware_screw_version_5"))
-    inventory.append(dict(key="screw8", name="M3 × 8 countersunk screw", quantity=4, id="hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length", catalogue="oomp_hardware_screw_version_5"))
+    inventory.append(dict(key="horn_left", name="Left horn half", quantity=1, files=["horn_left"], index=1, step=1, filament=2, material="Teal PLA"))
+    inventory.append(dict(key="horn_right", name="Right horn half", quantity=1, files=["horn_right"], index=2, step=1, filament=2, material="Teal PLA"))
+    inventory.append(dict(key="clamp_left", name="Clamp jaw 1", quantity=1, files=["clamp_left"], index=3, step=3, filament=1, material="Black PLA"))
+    inventory.append(dict(key="clamp_right", name="Clamp jaw 2", quantity=1, files=["clamp_right"], index=4, step=3, filament=1, material="Black PLA"))
+    inventory.append(dict(key="diffuser", name="Diffuser sheet", quantity=1, files=["diffuser"], index=5, step=4, filament=3, material="Translucent PLA"))
+    inventory.append(dict(key="screw16", name="M3 × 16 countersunk hex screw", quantity=4, id="hardware_screw_countersunk_hex_head_black_m3_diameter_16_mm_length", catalogue="oomp_hardware_screw_version_5"))
+    inventory.append(dict(key="screw8", name="M3 × 8 countersunk hex screw", quantity=4, id="hardware_screw_countersunk_hex_head_black_m3_diameter_8_mm_length", catalogue="oomp_hardware_screw_version_5"))
     inventory.append(dict(key="nut", name="M3 hex nut", quantity=8, id="hardware_nut_m3", catalogue="oomlout_oomp_version_1_messy"))
     inventory.append(dict(key="washer", name="M3 flat washer", quantity=4, id="hardware_washer_m3", catalogue="oomlout_oomp_version_1_messy"))
     inventory.append(dict(key="bulb", name="MR16 LED bulb", quantity=1, id="light_bulb_led_mr16_version_1", catalogue=None))
@@ -52,7 +54,7 @@ def publication(**kwargs):
                       add=["bulb"], loose_parts=dict(bulb=1), lift={"bulb":[0,0,5]}))
     steps.append(dict(title="Fasten the jaws through the horn",
                       action="Bring a jaw around each side of the bulb lip and seat its tabs on the rail flats. At each of the two open holes, pass one M3 × 16 mm screw through a jaw tab, both horn halves and the opposite tab. Seat the nut in the opposite pocket and tighten the two screws evenly.",
-                      add=["clamp_left","clamp_right","shared_bolts"], loose_parts=dict(jaw=2,screw16=2,nut=2),
+                      add=["clamp_left","clamp_right","shared_bolts"], loose_parts=dict(clamp_left=1,clamp_right=1,screw16=2,nut=2),
                       lift={"clamp_left":[-8,0,0],"clamp_right":[8,0,0]}, travel=14))
     steps.append(dict(title="Bolt on the diffuser", action="Insert four M3 × 8 mm countersunk screws from the horn side at the half-pitch holes nearest the corners. Slide the sheet over the screws, then fit a flat washer and nut against the outside of the sheet.",
                       add=["diffuser","face_bolts"], loose_parts=dict(diffuser=1,screw8=4,washer=4,nut=4),
@@ -99,9 +101,9 @@ def softbox(**kwargs):
 
 
 def get_softboxes(**kwargs):
-    parts = []
-    parts.append(softbox(width=7, height=7, depth=72, bulb_type="mr16_version_1", clearance_diameter=51, clamp_diameter=47, lip_depth=2))
-    return parts
+    ddict_parts = []
+    ddict_parts.append(softbox(**definition(identity="oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1")))
+    return ddict_parts
 
 
 def main(**kwargs):

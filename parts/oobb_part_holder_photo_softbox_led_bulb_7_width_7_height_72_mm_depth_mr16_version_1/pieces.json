@@ -1,0 +1,107 @@
+[
+  {
+    "parent": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1",
+    "index": 1,
+    "role": "horn_left",
+    "name": "Left horn half",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/6t52ns_1",
+      "bip": "https://oom.lt/bip/purse_cherry_sound_pink_1",
+      "md5": "https://oom.lt/md5/ae84ef_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_1"
+    },
+    "scad_sha256": "f135b0960ed66d4cad47e74789263083c27c003eb0c7977c686898bc2413a417",
+    "stl_sha256": "a03987120e95696fa2848c615eabefc655cc33910274e8e9ee39f0099b8568d6",
+    "png_sha256": "6a2cb39c75c17163e0fe7e1d39fd114444e3cbcff1881e1e5064476675f8acbc",
+    "plate": 1,
+    "filament": 2,
+    "material": "Teal PLA",
+    "usage": "Print with the wide flange against the build plate. Use slot 2 for Teal PLA."
+  },
+  {
+    "parent": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1",
+    "index": 2,
+    "role": "horn_right",
+    "name": "Right horn half",
+    "folder": "part_2",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/6t52ns_2",
+      "bip": "https://oom.lt/bip/purse_cherry_sound_pink_2",
+      "md5": "https://oom.lt/md5/ae84ef_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_2"
+    },
+    "scad_sha256": "1d782b0f2b41ee0ea81a8526d1865b34be810663ffff44a6cfdcb46f0187464d",
+    "stl_sha256": "b18abb6c9404a62b6c44562306bf6721c7bf414596c16e082ecc75e296800302",
+    "png_sha256": "61de31015ad3a51eb91272f3489a89b1e85dc9bc0b0adea2f6e05947453e1cba",
+    "plate": 1,
+    "filament": 2,
+    "material": "Teal PLA",
+    "usage": "Print with the wide flange against the build plate. Use slot 2 for Teal PLA."
+  },
+  {
+    "parent": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1",
+    "index": 3,
+    "role": "clamp_left",
+    "name": "Clamp jaw 1",
+    "folder": "part_3",
+    "step": 3,
+    "links": {
+      "a": "https://oom.lt/a/6t52ns_3",
+      "bip": "https://oom.lt/bip/purse_cherry_sound_pink_3",
+      "md5": "https://oom.lt/md5/ae84ef_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_3"
+    },
+    "scad_sha256": "133b1e8cd9741b55b341857940c0e6ddd1dfb5a482984d4ab3b10edeac095ce4",
+    "stl_sha256": "4f8ae94c190254624a80240b6d7447cccd35d806bdef4b801fdd3f09d7c2d653",
+    "png_sha256": "05908652896f65a1369232305cbfaf85c00c31211e89d2a47c5dd394dcdb21cf",
+    "plate": 1,
+    "filament": 1,
+    "material": "Black PLA",
+    "usage": "Print one of each jaw. They share the same shape and face opposite directions in the assembly. Place the flat bulb end down. Use slot 1 for Black PLA."
+  },
+  {
+    "parent": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1",
+    "index": 4,
+    "role": "clamp_right",
+    "name": "Clamp jaw 2",
+    "folder": "part_4",
+    "step": 3,
+    "links": {
+      "a": "https://oom.lt/a/6t52ns_4",
+      "bip": "https://oom.lt/bip/purse_cherry_sound_pink_4",
+      "md5": "https://oom.lt/md5/ae84ef_4",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_4"
+    },
+    "scad_sha256": "133b1e8cd9741b55b341857940c0e6ddd1dfb5a482984d4ab3b10edeac095ce4",
+    "stl_sha256": "4f8ae94c190254624a80240b6d7447cccd35d806bdef4b801fdd3f09d7c2d653",
+    "png_sha256": "85b4877f20f11107e7c2ac53890658c3448a26d1a16752a3bde86c845351a8d2",
+    "plate": 1,
+    "filament": 1,
+    "material": "Black PLA",
+    "usage": "Print one of each jaw. They share the same shape and face opposite directions in the assembly. Place the flat bulb end down. Use slot 1 for Black PLA."
+  },
+  {
+    "parent": "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1",
+    "index": 5,
+    "role": "diffuser",
+    "name": "Diffuser sheet",
+    "folder": "part_5",
+    "step": 4,
+    "links": {
+      "a": "https://oom.lt/a/6t52ns_5",
+      "bip": "https://oom.lt/bip/purse_cherry_sound_pink_5",
+      "md5": "https://oom.lt/md5/ae84ef_5",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1_5"
+    },
+    "scad_sha256": "ec47a29af2b08780ffa42c3d20447b174ceb938eaaa1c93105ef50f3373dc127",
+    "stl_sha256": "94e249cd878e275998e43ca613cf8f9d4dad2f7919f72b2898f783632fe49bec",
+    "png_sha256": "f1be799c6153c67ff4f26d29303039e0d61b9cded55bc64d0141b9f3d65981b9",
+    "plate": 1,
+    "filament": 3,
+    "material": "Translucent PLA",
+    "usage": "Print the 0.5 mm sheet flat using translucent filament. Use slot 3 for Translucent PLA."
+  }
+]

@@ -52,7 +52,7 @@ def main(**kwargs):
                 mesh.apply_translation(thing["print_layout"][name])
                 pieces.append((item["name"] if len(files) == 1 else f'{item["name"]} {number}', mesh))
                 sources.append(source.relative_to(ROOT).as_posix())
-                slots.append(3 if name == "diffuser" else 1 if name.startswith("clamp_") else 2)
+                slots.append(item["filament"])
         plates.append(SummaryPlate(folder.name, f'MR16 {part["width"]}x{part["height"]} softbox', pieces, sources,
                       "Print the horns flange-down, the jaws on their flat bulb-end faces and the sheet flat. Load translucent PLA in slot 3.",
                       filaments=slots, keep_layout=True))

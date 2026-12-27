@@ -1,6 +1,10 @@
 # MR16 LED bulb softbox
 
 <!-- workshop:start -->
+[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+
+**Before you print** — Measure the lamp rim and lip before making the clamp. Check the clearance between the light source, printed material and sheet.
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

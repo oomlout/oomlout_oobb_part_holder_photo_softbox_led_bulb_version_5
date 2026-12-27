@@ -54,7 +54,7 @@ for name in files:
 
 Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. See [the build entry point](../../action_make_all.py) for downstream stages. The project publisher also updates related records.
 
-**Check the result** — Compare the two horn halves, clamp diameter and diffuser thickness against the input. Check the mounting and heat exposure separately.
+**Check the result** — Compare the two horn halves, clamp diameter and diffuser thickness against the input. Check the mounting and heat exposure separately. Measure the lamp rim and lip before making the clamp. Check the clearance between the light source, printed material and sheet.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [Assembly PDF](assembly/assembly_instructions.pdf) · [First of 5 indexed pieces](part_1/)
 <!-- workshop:end -->

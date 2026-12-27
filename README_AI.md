@@ -54,13 +54,17 @@ for name in files:
 
 Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. See [the build entry point](action_make_all.py) for downstream stages. The project publisher also updates related records.
 
-**Check the result** — Compare the two horn halves, clamp diameter and diffuser thickness against the input. Check the mounting and heat exposure separately.
+**Check the result** — Compare the two horn halves, clamp diameter and diffuser thickness against the input. Check the mounting and heat exposure separately. Measure the lamp rim and lip before making the clamp. Check the clearance between the light source, printed material and sheet.
 
 [Layout SCAD](parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/3dpr.scad) · [Layout STL](parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/3dpr.stl) · [Printer project](parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/working.3mf) · [Plate assignments](parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/plates.yaml) · [Assembly PDF](parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/assembly/assembly_instructions.pdf) · [First of 5 indexed pieces](parts/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/part_1/)
 
 ## Rebuild the documentation
 
-Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
+Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.
+
+Edit [working_ai.yaml](working_ai.yaml) for descriptions, links and individual design notes. The [templates](showcase/templates/) control the layout. Install the documentation dependencies with `python -m pip install -r showcase/requirements.txt`.
+
+Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
 <!-- workshop:end -->
 
 Edit the [fit record](config/part_details/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/working.yaml) in millimetres. Width and height count 15 mm grid units. A change to width, height, depth or bulb type needs a matching folder ID and entry in working_oomp_populate.get_softboxes.

@@ -31,3 +31,5 @@ if __name__ == '__main__':
     parser.add_argument("--no-native", dest="run_solidcraft", action="store_false", default=argparse.SUPPRESS)
     parser.add_argument("--slice", dest="slice_profiles", action=argparse.BooleanOptionalAction, default=argparse.SUPPRESS)
     main(**vars(parser.parse_args()))
+    import working_showcase
+    working_showcase.main(render=True)

@@ -1,5 +1,64 @@
 # MR16 softbox regeneration
 
+<!-- workshop:start -->
+## Recreate this design
+
+[Design](README.md) · [Edit inputs](../../config/part_details/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/working.yaml) · [Resolved record](working.yaml) · [Populated record](../../parts_source/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/working.yaml) · [Project workflow](../../README_AI.md)
+
+Full ID `oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1`
+
+Input | Value
+---|---
+`width` | `7`
+`height` | `7`
+`depth` | `72`
+`bulb_type` | `mr16_version_1`
+`clearance_diameter` | `51`
+`clamp_diameter` | `47`
+`lip_depth` | `2`
+`sheet_thickness` | `0.5`
+`tab_thickness` | `3`
+`tab_pocket_clearance` | `0.25`
+`neck_end_clearance` | `0.3`
+`rail_nut_recess` | `1.6`
+`shoulder_land` | `0.25`
+`jaw_gap` | `0`
+
+Run from the repository root with Python 3.12 and OpenSCAD on PATH. The output goes to `build/recreate/` under this ID. This exports the committed geometry. Use the source workflow below after changing parameters.
+
+```python
+from pathlib import Path
+import subprocess
+import shutil
+
+part = Path("parts") / "oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1"
+output = Path("build") / "recreate" / part.name
+output.mkdir(parents=True, exist_ok=True)
+cad = shutil.which("openscad")
+if not cad:
+    raise FileNotFoundError("OpenSCAD")
+files = [
+    '3dpr.scad',
+    'part_1/3dpr.scad',
+    'part_2/3dpr.scad',
+    'part_3/3dpr.scad',
+    'part_4/3dpr.scad',
+    'part_5/3dpr.scad',
+]
+for name in files:
+    dst = output / Path(name).with_suffix(".stl")
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run([cad, "-o", str(dst), str(part / name)], check=True)
+    assert dst.stat().st_size > 84, dst
+```
+
+Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. See [the build entry point](../../action_make_all.py) for downstream stages. The project publisher also updates related records.
+
+**Check the result** — Compare the two horn halves, clamp diameter and diffuser thickness against the input. Check the mounting and heat exposure separately.
+
+[Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [Assembly PDF](assembly/assembly_instructions.pdf) · [First of 5 indexed pieces](part_1/)
+<!-- workshop:end -->
+
 Edit the [fit record](../../config/part_details/oobb_part_holder_photo_softbox_led_bulb_7_width_7_height_72_mm_depth_mr16_version_1/working.yaml) in millimetres. Width and height count 15 mm grid units. A change to width, height, depth or bulb type needs a matching folder ID and entry in working_oomp_populate.get_softboxes.
 
 The publication function declares the inventory, slots and steps. Populate writes parts_source, working_oomp creates the full ID folder and working_scad builds the CAD. The publication stage builds the printer projects, numbered piece folders, book and catalogue. Edit the source records and rerun the pipeline.
